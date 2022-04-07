@@ -1,0 +1,66 @@
+# Frequently Asked Questions (FAQ)
+
+Welcome to the Frequently Asked Questions page! Here is where we list answers to common questions we receive regarding mod installation, content, and so on.
+
+## Installation
+### How do I install the mod?
+Please refer to the instructions listed [here](#updating).
+
+### I downloaded and installed the mod files, but the game is still vanilla DDLC.
+Double check your installation - remember that mod files must be extracted/unzipped, as well as the DDLC base game files.
+
+### I downloaded and installed the mod files, but the game is nothing like the screenshots on the website.
+You may have installed the discontinued distribution of Just Natsuki: delete your installation and retry with the instructions above. Remember: the only official mod files are from GitHub!
+
+### Do I need to pay for the mod?
+**No** - and any websites (such as itch.io) requesting payment or donations on our behalf are a **scam**.
+
+Please report any findings of requests for payment to the team, and remember: the only official mod files are from GitHub!
+
+***
+
+## Updates
+### How do I update the mod?
+Please refer to the instructions listed [here](#updating). 
+
+### I downloaded and installed newer mod files, and now my game won't launch.
+You may need to delete your persistent file: make a backup first, delete the original, then try launching `DDLC.exe`.
+
+### Is there an automatic update function?
+Not yet - this is something we plan on adding prior to a complete release. For the time being, all updates must be performed manually.
+
+### How often are updates released?
+As a passion project, we do our best to deliver content as and when the schedule of the team allows - as such there is no set schedule for updates.
+
+Please remember that the team are people too, and have their own lives beyond working on the mod - don't message them directly for information!
+
+### Can I see what the team are working on?
+Yes! You can see what we have planned under _Issues_, and what is currently awaiting addition to the mod under _Pull requests_.
+
+***
+
+## Reporting bugs and making suggestions
+### How do I report a bug with the mod?
+Please log a bug report through the _Issues_ on GitHub, clicking _New issue_, then selecting _Report Bug_. Only **one** bug per report, please!
+
+### How do I request support for the mod?
+Please log a support request through the _Issues_ on GitHub, clicking _New issue_, then selecting _Support Request_. Only **one** item per request, please!
+
+### Where can I make suggestions for the mod?
+Please log a feature request through the _Issues_ on GitHub, clicking _New issue_, then selecting _Feature Request_. Please note we do not take suggestions from any other avenue of communication. Only **one** suggestion per request, please!
+
+***
+
+## Community
+
+### Can I join the team?
+Invitation to join our team is based on visible contributions to Just Natsuki and/or related DDLC mods, skillset, and participation in the DDLC community as judged by the team. Please do not ask to join directly!
+
+### Do you have a Discord server?
+Yes, we do! You can join us here:
+<br>
+<p align="center">
+    <a href="https://discord.gg/sFxdsCBh94">
+        <img src="https://discordapp.com/api/guilds/930206430148063242/widget.png?style=banner4"/>
+    </a>
+</p>
