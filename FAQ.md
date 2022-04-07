@@ -80,6 +80,9 @@ Yes! As an open-source project, we pride ourselves on transparency.
 
 You are free to view our codebase under the _Code_ tab; however we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
 
+### Do you support submods/external content?
+Submod support is something we are looking to introduce when time permits.
+
 ***
 
 ## Community
