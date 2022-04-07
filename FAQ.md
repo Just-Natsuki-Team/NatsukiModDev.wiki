@@ -51,6 +51,26 @@ Please log a feature request through the _Issues_ on GitHub, clicking _New issue
 
 ***
 
+## Mod content
+### How do I progress in the mod/unlock a specific feature?
+Simply put, all good things take time.
+
+Visit Natsuki often, explore all of your options and most importantly, treat her well!
+
+Please remember - this is a *long-term* mod, with relationship progression happening over weeks and months: if you are looking for instant romance, then this is not the mod for you.
+
+We release updates whenever we can, so be sure to check in and update often!
+
+### Natsuki isn't talking often.
+You may wish to adjust the random chatter frequency to have Natsuki talk more often: you may find this under the _Settings_ menu.
+
+### Natsuki isn't talking at all.
+If Natsuki isn't talking anymore, and the chat frequency is **not** set to _Never_, then she may have run out of things to talk to you about for the time being: she will mention this directly at least once to the player if this is the case. Bear in mind that more topics are unlocked as you spend time together, visit repeatedly and perform other activities within and outside of the mod, so be sure to keep up your visits!
+
+If you wish for Natsuki to keep talking, you may enable _Repeat Topics_ under the _Settings_ menu: Natsuki will then talk about whatever comes to her mind.
+
+***
+
 ## Community
 
 ### Can I join the team?
