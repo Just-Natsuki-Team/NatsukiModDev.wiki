@@ -63,20 +63,27 @@ Please remember - this is a *long-term* mod, with relationship progression happe
 
 We release updates whenever we can, so be sure to check in and update often!
 
-### Natsuki isn't talking often.
-You may wish to adjust the random chatter frequency to have Natsuki talk more often: you may find this under the _Settings_ menu.
+### Natsuki isn't talking often enough/Natsuki is talking too much.
+You may wish to adjust the random chatter frequency: you may find this under the _Settings_ menu in-game.
 
 ### Natsuki isn't talking at all.
 If Natsuki isn't talking anymore, and the chat frequency is **not** set to _Never_, then she may have run out of things to talk to you about for the time being: she will mention this directly at least once to the player if this is the case. Bear in mind that more topics are unlocked as you spend time together, visit repeatedly and perform other activities within and outside of the mod, so be sure to keep up your visits!
 
-If you wish for Natsuki to keep talking, you may enable _Repeat Topics_ under the _Settings_ menu: Natsuki will then talk about whatever comes to her mind.
+If you wish for Natsuki to keep talking, you may enable _Repeat Topics_ under the _Settings_ menu in-game: Natsuki will then talk about whatever comes to her mind.
+
+### I have security concerns about the mod. Can I view the source code?
+Yes! As an open-source project, we pride ourselves on transparency.
+
+You are free to view our codebase under the _Code_ tab; however we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
 
 ***
 
 ## Community
 
 ### Can I join the team?
-Invitation to join our team is based on visible contributions to Just Natsuki and/or related DDLC mods, skillset, and participation in the DDLC community as judged by the team. Please do not ask to join directly!
+Invitation to join our team is based on visible contributions to Just Natsuki and/or related DDLC mods, skillset, and participation in the DDLC community as judged by the team.
+
+Please do not ask to join directly!
 
 ### Do you have a Discord server?
 Yes, we do! You can join us here:
