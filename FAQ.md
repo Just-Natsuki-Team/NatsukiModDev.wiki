@@ -43,6 +43,11 @@ Yes! You can see what we have planned under _Issues_, and what is currently awai
 
 However we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
 
+### Will my progress be kept through updates, including release?
+Although we make every effort to prevent breaking saves, until the complete release of Just Natsuki we cannot guarantee saves will be valid between major updates.
+
+Upon release, regardless of whether game saves made during the heavy development phase of the project are valid, we would highly encourage all users to restart to enjoy the full extent of the mod.
+
 ***
 
 ## Reporting bugs and making suggestions
