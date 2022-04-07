@@ -15,6 +15,8 @@ You may have installed the discontinued distribution of Just Natsuki: delete you
 ### Do I need to pay for the mod?
 **No** - and any websites (such as itch.io) requesting payment or donations on our behalf are a **scam**.
 
+_Alongside this, there is no guarantee that any files hosted elsewhere will be up to date, or free from tampering by third parties._
+
 Please report any findings of requests for payment to the team, and remember: the only official mod files are from GitHub!
 
 ***
@@ -30,7 +32,7 @@ You may need to delete your persistent file: make a backup first, delete the ori
 Not yet - this is something we plan on adding prior to a complete release. For the time being, all updates must be performed manually.
 
 ### How often are updates released?
-As a passion project, we do our best to deliver content as and when the schedule of the team allows - as such there is no set schedule for updates.
+As a community-driven passion project, we work for free and do our best to deliver content as and when the schedule of the team allows - as such there is no set schedule for updates.
 
 Please remember that the team are people too, and have their own lives beyond working on the mod - don't message them directly for information!
 
