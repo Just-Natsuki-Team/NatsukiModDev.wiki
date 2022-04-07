@@ -4,7 +4,7 @@ Welcome to the Frequently Asked Questions page! Here is where we list answers to
 
 ## Installation
 ### How do I install the mod?
-Please refer to the instructions listed [here](#updating).
+Please refer to the instructions listed [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Installation).
 
 ### I downloaded and installed the mod files, but the game is still vanilla DDLC.
 Double check your installation - remember that mod files must be extracted/unzipped, as well as the DDLC base game files.
@@ -21,7 +21,7 @@ Please report any findings of requests for payment to the team, and remember: th
 
 ## Updates
 ### How do I update the mod?
-Please refer to the instructions listed [here](#updating). 
+Please refer to the instructions listed [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Updating). 
 
 ### I downloaded and installed newer mod files, and now my game won't launch.
 You may need to delete your persistent file: make a backup first, delete the original, then try launching `DDLC.exe`.
