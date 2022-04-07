@@ -1,6 +1,6 @@
 # Installation
 
-## Please follow the below steps to ensure a successful installation of Just Natsuki.
+Welcome to the installation guide for the mod! Please follow the below steps to ensure a successful installation of Just Natsuki.
 
 1. Download a fresh copy of DDLC from https://ddlc.moe.
 2. Extract/unzip DDLC.
