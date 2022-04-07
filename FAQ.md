@@ -1,6 +1,8 @@
 # Frequently Asked Questions (FAQ)
 
-Welcome to the Frequently Asked Questions page! Here is where we list answers to common questions we receive regarding mod installation, content, and so on.
+Welcome to the Frequently Asked Questions page!
+
+Here is where we list answers to common questions we receive regarding mod installation, content, and so on.
 
 ## Installation
 ### How do I install the mod?
@@ -34,10 +36,12 @@ Not yet - this is something we plan on adding prior to a complete release. For t
 ### How often are updates released?
 As a community-driven passion project, we work for free and do our best to deliver content as and when the schedule of the team allows - as such there is no set schedule for updates.
 
-Please remember that the team are people too, and have their own lives beyond working on the mod - don't message them directly for information!
+Please remember that the team are people too, and have their own lives beyond working on the project - don't message them directly for information!
 
 ### Can I see what the team are working on?
-Yes! You can see what we have planned under _Issues_, and what is currently awaiting addition to the mod under _Pull requests_.
+Yes! You can see what we have planned under _Issues_, and what is currently awaiting addition to the mod under _Pull requests_. 
+
+However we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
 
 ***
 
