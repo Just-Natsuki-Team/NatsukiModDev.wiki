@@ -21,6 +21,16 @@ _Alongside this, there is no guarantee that any files hosted elsewhere will be u
 
 Please report any findings of requests for payment to the team, and remember: the only official mod files are from GitHub!
 
+### What operating systems does the mod support?
+We offer support for all the major desktop operating system: Windows, Linux and Macintosh.
+
+Please be aware that due to limitations with the engine, not all side features are functional on all platforms. We do however aim to ensure that all major features work equally well across each platform.
+
+### Is there mobile support/a mobile port?
+There is no official mobile port, nor are there plans to introduce one at this time.
+
+Please be aware that any mobile port of the mod is unofficial and therefore not eligible for support by the Just Natsuki team.
+
 ***
 
 ## Updates
