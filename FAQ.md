@@ -49,7 +49,7 @@ As a community-driven passion project, we work for free and do our best to deliv
 Please remember that the team are people too, and have their own lives beyond working on the project - don't message them directly for information!
 
 ### Can I see what the team are working on?
-Yes! You can see what we have planned under _Issues_, and what is currently awaiting addition to the mod under _Pull requests_. 
+Yes! You can see what we have planned [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/issues), and what is currently awaiting addition to the mod [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/pulls). 
 
 However we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
 
