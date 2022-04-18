@@ -14,6 +14,8 @@ Affinity dictates the majority of actions the player can perform, as well as how
 
 Affinity is gained daily, and a cap exists on how much can be gained in a 24-hour period. Most means of gaining affection are subject to the cap, but some first-time actions are permitted to bypass this for higher than usual gains.
 
+The amount of affinity it is possible to gain in a 24-hour period is influenced by the amount of time the player has been in a relationship with Natsuki: the older the relationship, the higher the cap. This modifier is itself also capped, so players with an extremely old relationship don't experience dramatic gains.
+
 The affinity levels are as follows, from highest to lowest:
 
 * **LOVE**: Natsuki is completely head-over-heels for her player, and wants nothing more than their love. Things can't get any better!
@@ -100,7 +102,7 @@ To be able to request permission to take screenshots, the player must attempt to
 Failure to ask Natsuki permission incurs an unwanted screenshot strike, and a loss of affinity. On exceeding three strikes, in-game screenshot functionality is disabled - Natsuki will intervene to stop the player, and will refuse to give the player her permission.
 
 ### Nicknames
-Once the player has reached a HAPPY or higher affinity level with Natsuki, nicknames are unlocked: the topic to give Natsuki a nickname can be accessed via `Talk -> Let's talk about -> Can I give you a nickname?` , and allow the player to give Natsuki a nickname that will be used in menus and dialogue.
+Once the player has reached an ENAMORED or higher affinity level with Natsuki, nicknames are unlocked: the topic to give Natsuki a nickname can be accessed via `Talk -> Let's talk about -> Can I give you a nickname?` , and allow the player to give Natsuki a nickname that will be used in menus and dialogue.
 
 Nicknames are checked to ensure they:
 * Are not a profanity, or contain a profanity
@@ -109,5 +111,20 @@ Nicknames are checked to ensure they:
 Nicknames that break these constraints incur a bad nickname strike - these are **persistent** across game sessions - as well as a loss of affinity. Upon exceeding three strikes, Natsuki will _permanently_ remove the ability to assign her a nickname: **this cannot be undone**.
 
 ### Custom music
+Once the player has reached a HAPPY or higher affinity level with Natsuki, custom music is unlocked: this can be accessed via `Music`, and allows the player and Natsuki to listen to music together in place of the normal game BGM.
+
+When custom music is unlocked, Natsuki will spark a one-time-only conversation, where she finds a music player in her desk and explains how custom music works. Following this, the player may change the music at any time, assuming they remain at or above the HAPPY affinity level.
+
+Custom music must be added to the `custom_music` folder in the main directory, and all tracks must be in one of the following formats to be found by Natsuki:
+* MP3 (.mp3, .MP3)
+* OGG (.ogg, .OGG)
+* WAV (.wav, .WAV)
+
+If the folder did not already exist, Natsuki will create it automatically. If the player's `Music` setting is currently at zero, Natsuki will inform them of this before proceeding.
+
+Alongside any tracks the player added to the `custom_music` folder, the player may also choose from the following:
+* Default: Resume playing the standard BGM.
+* You pick!: Natsuki will pick one of the player's music tracks at random.
+* No music: Natsuki will stop any music currently playing, leaving silence.
 
 ### Minigames
