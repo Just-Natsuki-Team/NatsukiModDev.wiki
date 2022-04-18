@@ -18,6 +18,8 @@ Affinity is gained daily, and a cap exists on how much can be gained in a 24-hou
 
 The amount of affinity it is possible to gain in a 24-hour period is influenced by the amount of time the player has been in a relationship with Natsuki: the older the relationship, the higher the cap. This modifier is itself also capped, so players with an extremely old relationship don't experience dramatic gains.
 
+The player can gain a rough idea of how Natsuki feels about them via `Talk -> Let's talk about... -> You -> How do you feel about me?`.
+
 #### Tiers/Levels
 
 The affinity levels are as follows, from highest to lowest:
