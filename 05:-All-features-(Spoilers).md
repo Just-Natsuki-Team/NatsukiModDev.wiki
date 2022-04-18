@@ -61,6 +61,8 @@ Force-quitting the game is a painful experience for Natsuki: doing so will resul
 
 The player may choose to apologize for force-quitting the game to recover some affinity.
 
+Under some circumstances, force-quits are blocked: these include events, during menus and when the player is inputting text. This is intentional behaviour.
+
 ### Notifications
 Natsuki may alert the player when she has something to talk about: on Windows, she will flash the game window and play a notification sound. On Linux and OSX, she will just play a notification sound.
 
@@ -106,6 +108,13 @@ Possible events include:
 * _Writing a poem_: Natsuki reacts with surprise and fluster at being caught trying to write poems again.
 * _Relationship doubts_: Natsuki expresses her disbelief and frustration with the relationship, if she is unhappy.
 * _Fiddling with the code_: Natsuki reacts with surprise after being caught trying to mess with game code.
+
+### Admissions
+Once the player has reached a HAPPY or higher affinity level with Natsuki, admissions are unlocked: these can be accessed via `Talk -> I feel...` , and allow the player to share how they are currently feeling with Natsuki.
+
+Natsuki will respond based on what the player tells her they are feeling, their affinity level and any previous admissions they have made.
+
+Repeat admissions may result in Natsuki performing actions automatically in an attempt to watch over the health of her player: for example, a player repeatedly telling Natsuki they are tired may experience Natsuki forcibly closing the game so they can get some rest.
 
 ### Compliments
 Once the player has reached a HAPPY or higher affinity level with Natsuki, compliments are unlocked: these can be accessed via `Talk -> I want to tell you something...` , and allow the player to compliment Natsuki on various aspects of her personality, appearance and so on.
