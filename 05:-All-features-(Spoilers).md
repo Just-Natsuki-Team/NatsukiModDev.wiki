@@ -40,7 +40,7 @@ Affinity is gained through the following actions (not an exhaustive list):
 * Assigning positive nicknames to Natsuki
 * Complimenting Natsuki
 * Apologizing to Natsuki when an offence has been committed
-* Playing games - such as Snap - with Natsuki
+* Playing minigames - such as Snap - with Natsuki
 
 Affinity is lost through the following actions (not an exhaustive list):
 * Infrequent visits; long absences between visits
