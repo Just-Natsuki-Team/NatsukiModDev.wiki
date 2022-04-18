@@ -8,6 +8,8 @@ Please be considerate and spoiler tag any discussion of topics listed here if yo
 
 ### Affinity
 
+#### Overview
+
 Affinity is an internal value that determines how much Natsuki likes her player. It is not visible under normal gameplay, and this is intentional.
 
 Affinity dictates the majority of actions the player can perform, as well as how Natsuki will react to those actions: for example, a Natsuki in love with her player will respond much better to a joke than one on the verge of breaking down.
@@ -15,6 +17,8 @@ Affinity dictates the majority of actions the player can perform, as well as how
 Affinity is gained daily, and a cap exists on how much can be gained in a 24-hour period. Most means of gaining affection are subject to the cap, but some first-time actions are permitted to bypass this for higher than usual gains.
 
 The amount of affinity it is possible to gain in a 24-hour period is influenced by the amount of time the player has been in a relationship with Natsuki: the older the relationship, the higher the cap. This modifier is itself also capped, so players with an extremely old relationship don't experience dramatic gains.
+
+#### Tiers/Levels
 
 The affinity levels are as follows, from highest to lowest:
 
@@ -42,6 +46,11 @@ Affinity is lost through the following actions (not an exhaustive list):
 * Assigning insulting or profanity-laden nicknames to Natsuki
 * Choosing to have Natsuki call the player by insulting or profanity-laden names
 * Refusing to apologize directly to Natsuki when an offence has been committed
+
+#### Additional notes
+Affinity gain is generally _calculated_: this means a set amount is awarded based on the action, and then flexed (modified) based on relationship length and other factors. In effect, individual affinity gains are usually small.
+
+Affinity loss is generally _percentage-based_: this means that a percentage amount of the existing affinity value is deducted based on the action. In effect, individual affinity losses are more dramatic. A poor decision can lead to considerable affinity being deducted: you have been warned!
 
 ## Content
 
