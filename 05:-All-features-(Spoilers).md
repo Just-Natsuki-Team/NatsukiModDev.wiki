@@ -32,6 +32,8 @@ The affinity levels are as follows, from highest to lowest:
 * **BROKEN**: Natsuki is an obvious state of sadness and anger. She lacks confidence in herself, her player and their future.
 * **RUINED**: Natsuki is emotionally exhausted. She barely talks and holds nothing but hopelessness and resentment. Things can't get any worse.
 
+#### Ways to gain/lose affinity
+
 Affinity is gained through the following actions (not an exhaustive list):
 * Frequent visits; absences of less than a week between visits
 * Responding positively when given the chance in conversations to Natsuki
