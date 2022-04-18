@@ -180,3 +180,5 @@ If `Random Weather` is enabled under the `Settings`, the weather outside will ch
 Just Natsuki features a dynamic outfit system: Natsuki will change her outfit based on the time of day, the day of the week and her affinity with the player, so long as the `Auto Change` option is enabled under the `Settings`.
 
 Natsuki's outfit schedule follows that of a typical student: she will wear her uniform during school hours during the week, and switch to more casual clothing in the evening. On weekends, she will wear casual clothing throughout the day.
+
+At higher affinity levels, players may be treated to seeing Natsuki in her pyjamas during the late evening, or early morning.
