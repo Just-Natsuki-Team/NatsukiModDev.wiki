@@ -86,7 +86,7 @@ Once the player has reached a HAPPY or higher affinity level with Natsuki, compl
 Natsuki will respond based on how she feels about the player, as well as whether she's been complimented before, and other factors.
 
 ### Apologies
-The player may apologize to Natsuki for any wrongdoings they have inflicted on Natsuki (such as calling her a bad nickname), or perceived wrongdoings.
+The player may apologize to Natsuki for any wrongdoings they have inflicted on Natsuki (such as calling her a bad nickname), or perceived wrongdoings: these can be accessed via `Talk -> I want to say sorry...`.
 
 It should be noted that apologies to give to Natsuki build up as the player performs bad actions, as opposed to being freely selectable. For example, a player may not apologize to Natsuki for cheating at a game if they haven't actually cheated (or cheated, and have since apologized without re-offending).
 
