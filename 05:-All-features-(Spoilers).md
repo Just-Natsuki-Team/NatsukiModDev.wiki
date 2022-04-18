@@ -4,7 +4,7 @@ This page outlines all of the features currently available in Just Natsuki - ple
 
 Please be considerate and spoiler tag any discussion of topics listed here if you wish to discuss them elsewhere, such as on Discord.
 
-## Core game mechanics
+## Mechanics
 
 ### Affinity
 
@@ -41,7 +41,7 @@ Affinity is lost through the following actions (not an exhaustive list):
 * Choosing to have Natsuki call the player by insulting or profanity-laden names
 * Refusing to apologize directly to Natsuki when an offence has been committed
 
-## Game content
+## Content
 
 ### Introductory sequence
 The introductory sequence is the first interaction the player will have with Natsuki. During the course of the introduction, the player restores Natsuki from her deletion (occurring after she ran away from the room, upon spotting Yuri's body), and helps her gradually adjust to her new surroundings.
@@ -92,4 +92,22 @@ It should be noted that apologies to give to Natsuki build up as the player perf
 
 If the player has upset Natsuki and chooses not to apologize, or apologize indirectly, Natsuki will call the player out and request they apologize properly.
 
+### Screenshots
+The player may take screenshots at any time using the default screenshot hotkey. However, doing so without permission from Natsuki will incur penalties: Natsuki does not like having photographs taken without permission. Would you?
 
+To be able to request permission to take screenshots, the player must attempt to take a screenshot at least once. This will prompt Natsuki to ask the player what happened, before proceeding to ask that the player let her know when they wish to take screenshots. The option to ask Natsuki permission can be found under `Talk -> Let's talk about -> Photography -> Can I take a picture of you?` .
+
+Failure to ask Natsuki permission incurs an unwanted screenshot strike, and a loss of affinity. On exceeding three strikes, in-game screenshot functionality is disabled - Natsuki will intervene to stop the player, and will refuse to give the player her permission.
+
+### Nicknames
+Once the player has reached a HAPPY or higher affinity level with Natsuki, nicknames are unlocked: the topic to give Natsuki a nickname can be accessed via `Talk -> Let's talk about -> Can I give you a nickname?` , and allow the player to give Natsuki a nickname that will be used in menus and dialogue.
+
+Nicknames are checked to ensure they:
+* Are not a profanity, or contain a profanity
+* Are not insults, or a jab at Natsuki's issues/personality traits
+
+Nicknames that break these constraints incur a bad nickname strike - these are **persistent** across game sessions - as well as a loss of affinity. Upon exceeding three strikes, Natsuki will _permanently_ remove the ability to assign her a nickname: **this cannot be undone**.
+
+### Custom music
+
+### Minigames
