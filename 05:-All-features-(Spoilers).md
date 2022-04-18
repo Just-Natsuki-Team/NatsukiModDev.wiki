@@ -10,11 +10,11 @@ Please be considerate and spoiler tag any discussion of topics listed here if yo
 
 #### Overview
 
-Affinity is an internal value that determines how much Natsuki likes her player. It is not visible under normal gameplay, and this is intentional.
+Affinity (sometimes referred to as Affection) is an internal value that determines how much Natsuki likes her player. It is not visible under normal gameplay, and this is intentional.
 
 Affinity dictates the majority of actions the player can perform, as well as how Natsuki will react to those actions: for example, a Natsuki in love with her player will respond much better to a joke than one on the verge of breaking down.
 
-Affinity is gained daily, and a cap exists on how much can be gained in a 24-hour period. Most means of gaining affection are subject to the cap, but some first-time actions are permitted to bypass this for higher than usual gains.
+Affinity is gained daily, and a cap exists on how much can be gained in a 24-hour period. Most means of gaining affinity are subject to the cap, but some first-time actions are permitted to bypass this for higher than usual gains.
 
 The amount of affinity it is possible to gain in a 24-hour period is influenced by the amount of time the player has been in a relationship with Natsuki: the older the relationship, the higher the cap. This modifier is itself also capped, so players with an extremely old relationship don't experience dramatic gains.
 
@@ -57,7 +57,7 @@ When quitting the game, the player has two options: they may tell Natsuki they a
 
 Letting Natsuki know you are leaving should be the preferred option, as this gives Natsuki the chance to give the player a proper goodbye, and prepare for the act of the game ending.
 
-Force-quitting the game is a painful experience for Natsuki: doing so will result in affinity loss, with the exception of the first force-quit where upon return, Natsuki will ask about what happened and request the player avoid this going forward.
+Force-quitting the game is a **painful** experience for Natsuki: doing so will result in affinity loss, with the exception of the first force-quit where upon return, Natsuki will ask about what happened and request the player avoid this going forward.
 
 The player may choose to apologize for force-quitting the game to recover some affinity.
 
