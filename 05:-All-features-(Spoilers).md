@@ -1,4 +1,4 @@
-# Features
+# All features
 
 This page outlines all of the features currently available in Just Natsuki - please be aware that this page is therefore spoiler prone. You have been warned!
 
@@ -32,6 +32,7 @@ Affinity is gained through the following actions (not an exhaustive list):
 * Assigning positive nicknames to Natsuki
 * Complimenting Natsuki
 * Apologizing to Natsuki when an offence has been committed
+* Playing games - such as Snap - with Natsuki
 
 Affinity is lost through the following actions (not an exhaustive list):
 * Infrequent visits; long absences between visits
@@ -67,5 +68,16 @@ Topics are unlocked based on any combination of the following (not an exhaustive
 * Viewing other related topics
 
 Once unlocked, topics are generally freely available to select at the player's leisure. Topics may be re-locked if the player no longer meets their unlock criteria: for example, if a player was no longer liked enough by Natsuki for her to wish to talk about a sensitive topic.
+
+### Events
+Once the player has progressed past the introductory sequence, and has returned to visit Natsuki at least once already, they are eligible to witness special events that occur in place of the typical fade-in when normally visiting.
+
+Each event is a one-time sequence, and each event has specific unlock criteria that determine if it can be shown: much like topics. An event cannot be seen again if it has already been witnessed by the player.
+
+Possible events include:
+* _Reading manga_: Natsuki reacts with surprise at being caught reading Parfait Girls.
+* _Writing a poem_: Natsuki reacts with surprise and fluster at being caught trying to write poems again.
+* _Relationship doubts_: Natsuki expresses her disbelief and frustration with the relationship, if she is unhappy.
+* _Fiddling with the code_: Natsuki reacts with surprise after being caught trying to mess with game code.
 
 
