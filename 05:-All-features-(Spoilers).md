@@ -80,4 +80,16 @@ Possible events include:
 * _Relationship doubts_: Natsuki expresses her disbelief and frustration with the relationship, if she is unhappy.
 * _Fiddling with the code_: Natsuki reacts with surprise after being caught trying to mess with game code.
 
+### Compliments
+Once the player has reached a HAPPY or higher affinity level with Natsuki, compliments are unlocked: these can be accessed via `Talk -> I want to tell you something...` , and allow the player to compliment Natsuki on various aspects of her personality, appearance and so on.
+
+Natsuki will respond based on how she feels about the player, as well as whether she's been complimented before, and other factors.
+
+### Apologies
+The player may apologize to Natsuki for any wrongdoings they have inflicted on Natsuki (such as calling her a bad nickname), or perceived wrongdoings.
+
+It should be noted that apologies to give to Natsuki build up as the player performs bad actions, as opposed to being freely selectable. For example, a player may not apologize to Natsuki for cheating at a game if they haven't actually cheated (or cheated, and have since apologized without re-offending).
+
+If the player has upset Natsuki and chooses not to apologize, or apologize indirectly, Natsuki will call the player out and request they apologize properly.
+
 
