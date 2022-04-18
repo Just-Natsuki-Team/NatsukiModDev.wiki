@@ -53,13 +53,18 @@ Affinity gain is generally _calculated_: this means a set amount is awarded base
 Affinity loss is generally _percentage-based_: this means that a percentage amount of the existing affinity value is deducted based on the action. In effect, individual affinity losses are more dramatic. A poor decision can lead to considerable affinity being deducted: you have been warned!
 
 ### Quitting the game
-When quitting the game, the player has two options: they may tell Natsuki they are leaving, or they may decide to forcefully end the game by clicking on the exit option on the game window (whatever form this takes based on OS).
+When quitting the game, the player has two options: they may tell Natsuki they are leaving, or they may decide to forcefully end the game by clicking on the exit option on the game window (whatever form this takes based on operating system).
 
 Letting Natsuki know you are leaving should be the preferred option, as this gives Natsuki the chance to give the player a proper goodbye, and prepare for the act of the game ending.
 
 Force-quitting the game is a painful experience for Natsuki: doing so will result in affinity loss, with the exception of the first force-quit where upon return, Natsuki will ask about what happened and request the player avoid this going forward.
 
 The player may choose to apologize for force-quitting the game to recover some affinity.
+
+### Notifications
+Natsuki may alert the player when she has something to talk about: on Windows, she will flash the game window and play a notification sound. On Linux and OSX, she will just play a notification sound.
+
+Notifications may be toggled on/off under `Settings -> Notifications`.
 
 ## Content
 
@@ -88,6 +93,8 @@ Topics are unlocked based on any combination of the following (not an exhaustive
 * Viewing other related topics
 
 Once unlocked, topics are generally freely available to select at the player's leisure. Topics may be re-locked if the player no longer meets their unlock criteria: for example, if a player was no longer liked enough by Natsuki for her to wish to talk about a sensitive topic.
+
+Topics usually offer different branches of conversation based on affinity: so revisiting old topics at higher (or lower) levels is worthwhile.
 
 ### Events
 Once the player has progressed past the introductory sequence, and has returned to visit Natsuki at least once already, they are eligible to witness special events that occur in place of the typical fade-in when normally visiting.
@@ -149,4 +156,18 @@ Alongside any tracks the player added to the `custom_music` folder, the player m
 Minigames offer the chance for the player and Natsuki to bond over some simple activities together. Current minigames are as follows:
 
 #### Snap
+The player and Natsuki can play the simple card game of Snap together, where each player must attempt to collect all cards by calling out matching pairs when they are placed on the table.
 
+Beating Natsuki consecutively will result in Natsuki increasing the effort she puts into the game in an attempt to beat the player; she will make less mistakes and react faster with each win in a stream.
+
+Attempting to cheat at Snap will anger Natsuki and incur a cheating strike. Upon exceeding three strikes, Natsuki will call an end to the game and refuse to play again until an apology is made.
+
+### Weather
+Just Natsuki features a dynamic weather system and day/night cycle: the classroom itself and weather outside will change based on player preferences, as well as the current time.
+
+If `Random Weather` is enabled under the `Settings`, the weather outside will change randomly every hour. Otherwise, it will remain as the weather type it was last set as.
+
+### Outfits
+Just Natsuki features a dynamic outfit system: Natsuki will change her outfit based on the time of day, the day of the week and her affinity with the player, so long as the `Auto Change` option is enabled under the `Settings`.
+
+Natsuki's outfit schedule follows that of a typical student: she will wear her uniform during school hours during the week, and switch to more casual clothing in the evening. On weekends, she will wear casual clothing throughout the day.
