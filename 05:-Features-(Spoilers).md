@@ -1,0 +1,59 @@
+# Features
+
+This page outlines all of the features currently available in Just Natsuki - please be aware that this page is therefore spoiler prone. You have been warned!
+
+Please be considerate and spoiler tag any discussion of topics listed here if you wish to discuss them elsewhere, such as on Discord.
+
+***
+
+## Core game mechanics
+
+### Affinity
+
+Affinity is an internal value that determines how much Natsuki likes her player. It is not visible under normal gameplay, and this is intentional.
+
+Affinity dictates the majority of actions the player can perform, as well as how Natsuki will react to those actions: for example, a Natsuki in love with her player will respond much better to a joke than one on the verge of breaking down.
+
+Affinity is gained daily, and a cap exists on how much can be gained in a 24-hour period. Most means of gaining affection are subject to the cap, but some first-time actions are permitted to bypass this for higher than usual gains.
+
+The affinity levels are as follows, from highest to lowest:
+
+* LOVE: Natsuki is completely head-over-heels for her player, and wants nothing more than their love. Things can't get any better!
+* ENAMORED: Natsuki clearly has feelings for her player, and she tentatively expresses them.
+* AFFECTIONATE: Natsuki is always glad to see her player, and feelings are beginning to obviously stir!
+* HAPPY: Natsuki is chipper and friendly, but still not particularly affectionate. Some teasing.
+* NORMAL: Natsuki is generally cordial, but not particularly affectionate. This is the default state.
+* UPSET: Natsuki isn't particularly happy; generally to the point and somewhat cold.
+* DISTRESSED: Natsuki is clearly and visibly unhappy. She is distant, impersonal and frustrated.
+* BROKEN: Natsuki is an obvious state of sadness and anger. She lacks confidence in herself, her player and their future.
+* RUINED: Natsuki is emotionally exhausted. She barely talks and holds nothing but hopelessness. Things can't get any worse.
+
+Affinity is gained through the following actions (not an exhaustive list):
+* Frequent visits; absences of less than a week between visits
+* Responding positively when given the chance in conversations
+* Assigning positive nicknames
+* Complimenting Natsuki
+* Apologizing to Natsuki when an offence has been committed
+
+Affinity is lost through the following actions (not an exhaustive list):
+* Infrequent visits; long absences between visits
+* Responding negatively, or rudely when given the chance in conversations
+* Assigning insulting or profanity-laden nicknames
+* Choosing to have Natsuki call the player by insulting or profanity-laden names
+* Refusing to apologize directly to Natsuki when an offence has been committed
+
+## Game content
+
+### Topics
+The player may talk to Natsuki about any number of topics. The player can either directly ask Natsuki about something via `Talk -> Let's talk about...` , ask Natsuki to go over something she has already discussed via `Talk -> Tell me again about...` , or wait for Natsuki to bring up something herself (if she hasn't run out of things to say).
+
+Topics are unlocked based on any combination of the following (not an exhaustive list):
+* Affinity, or how much Natsuki likes the player
+* Total time spent with Natsuki
+* Total individual visits to see Natsuki
+* Game/program/app activity detected by Natsuki
+* Viewing other related topics
+
+Once unlocked, topics are generally freely available to select at the player's leisure. Topics may be re-locked if the player no longer meets their unlock criteria: for example, if a player was no longer liked enough by Natsuki for her to wish to talk about a sensitive topic.
+
+
