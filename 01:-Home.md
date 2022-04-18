@@ -6,6 +6,7 @@
 # Welcome to the Just Natsuki wiki!
 We currently offer the following articles:
 
-* [Frequently Asked Questions (FAQ)](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/FAQ)
-* [Installation](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Installation)
-* [Updating](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Updating)
+* [Installation](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/02:-Installation)
+* [Updating](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/03:-Updating)
+* [Frequently Asked Questions](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ
+* [All features (Spoilers)](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/05:-All-features-(Spoilers))
