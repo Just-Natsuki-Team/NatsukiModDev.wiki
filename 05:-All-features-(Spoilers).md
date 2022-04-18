@@ -52,6 +52,15 @@ Affinity gain is generally _calculated_: this means a set amount is awarded base
 
 Affinity loss is generally _percentage-based_: this means that a percentage amount of the existing affinity value is deducted based on the action. In effect, individual affinity losses are more dramatic. A poor decision can lead to considerable affinity being deducted: you have been warned!
 
+### Quitting the game
+When quitting the game, the player has two options: they may tell Natsuki they are leaving, or they may decide to forcefully end the game by clicking on the exit option on the game window (whatever form this takes based on OS).
+
+Letting Natsuki know you are leaving should be the preferred option, as this gives Natsuki the chance to give the player a proper goodbye, and prepare for the act of the game ending.
+
+Force-quitting the game is a painful experience for Natsuki: doing so will result in affinity loss, with the exception of the first force-quit where upon return, Natsuki will ask about what happened and request the player avoid this going forward.
+
+The player may choose to apologize for force-quitting the game to recover some affinity.
+
 ## Content
 
 ### Introductory sequence
@@ -132,8 +141,12 @@ Custom music must be added to the `custom_music` folder in the main directory, a
 If the folder did not already exist, Natsuki will create it automatically. If the player's `Music` setting is currently at zero, Natsuki will inform them of this before proceeding.
 
 Alongside any tracks the player added to the `custom_music` folder, the player may also choose from the following:
-* Default: Resume playing the standard BGM.
-* You pick!: Natsuki will pick one of the player's music tracks at random.
-* No music: Natsuki will stop any music currently playing, leaving silence.
+* **Default**: Resume playing the standard BGM.
+* **You pick!**: Natsuki will pick one of the player's music tracks at random.
+* **No music**: Natsuki will stop any music currently playing, leaving silence.
 
 ### Minigames
+Minigames offer the chance for the player and Natsuki to bond over some simple activities together. Current minigames are as follows:
+
+#### Snap
+
