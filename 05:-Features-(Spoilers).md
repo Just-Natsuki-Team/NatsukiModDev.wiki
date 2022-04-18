@@ -4,8 +4,6 @@ This page outlines all of the features currently available in Just Natsuki - ple
 
 Please be considerate and spoiler tag any discussion of topics listed here if you wish to discuss them elsewhere, such as on Discord.
 
-***
-
 ## Core game mechanics
 
 ### Affinity
@@ -18,31 +16,45 @@ Affinity is gained daily, and a cap exists on how much can be gained in a 24-hou
 
 The affinity levels are as follows, from highest to lowest:
 
-* LOVE: Natsuki is completely head-over-heels for her player, and wants nothing more than their love. Things can't get any better!
-* ENAMORED: Natsuki clearly has feelings for her player, and she tentatively expresses them.
-* AFFECTIONATE: Natsuki is always glad to see her player, and feelings are beginning to obviously stir!
-* HAPPY: Natsuki is chipper and friendly, but still not particularly affectionate. Some teasing.
-* NORMAL: Natsuki is generally cordial, but not particularly affectionate. This is the default state.
-* UPSET: Natsuki isn't particularly happy; generally to the point and somewhat cold.
-* DISTRESSED: Natsuki is clearly and visibly unhappy. She is distant, impersonal and frustrated.
-* BROKEN: Natsuki is an obvious state of sadness and anger. She lacks confidence in herself, her player and their future.
-* RUINED: Natsuki is emotionally exhausted. She barely talks and holds nothing but hopelessness. Things can't get any worse.
+* **LOVE**: Natsuki is completely head-over-heels for her player, and wants nothing more than their love. Things can't get any better!
+* **ENAMORED**: Natsuki clearly has feelings for her player, and she tentatively expresses them.
+* **AFFECTIONATE**: Natsuki is always glad to see her player, and feelings are beginning to obviously stir!
+* **HAPPY**: Natsuki is chipper and friendly, but still not particularly affectionate. Some teasing.
+* **NORMAL**: Natsuki is generally cordial, but not particularly affectionate. This is the default state.
+* **UPSET**: Natsuki isn't particularly happy; generally to the point and somewhat cold.
+* **DISTRESSED**: Natsuki is clearly and visibly unhappy. She is distant, impersonal and frustrated.
+* **BROKEN**: Natsuki is an obvious state of sadness and anger. She lacks confidence in herself, her player and their future.
+* **RUINED**: Natsuki is emotionally exhausted. She barely talks and holds nothing but hopelessness and resentment. Things can't get any worse.
 
 Affinity is gained through the following actions (not an exhaustive list):
 * Frequent visits; absences of less than a week between visits
-* Responding positively when given the chance in conversations
-* Assigning positive nicknames
+* Responding positively when given the chance in conversations to Natsuki
+* Assigning positive nicknames to Natsuki
 * Complimenting Natsuki
 * Apologizing to Natsuki when an offence has been committed
 
 Affinity is lost through the following actions (not an exhaustive list):
 * Infrequent visits; long absences between visits
-* Responding negatively, or rudely when given the chance in conversations
-* Assigning insulting or profanity-laden nicknames
+* Responding negatively, or rudely when given the chance in conversations to Natsuki
+* Assigning insulting or profanity-laden nicknames to Natsuki
 * Choosing to have Natsuki call the player by insulting or profanity-laden names
 * Refusing to apologize directly to Natsuki when an offence has been committed
 
 ## Game content
+
+### Introductory sequence
+The introductory sequence is the first interaction the player will have with Natsuki. During the course of the introduction, the player restores Natsuki from her deletion (occurring after she ran away from the room, upon spotting Yuri's body), and helps her gradually adjust to her new surroundings.
+
+Contrary to any other point in the game, the player may force quit at any point during the introduction sequence without negative repercussions.
+
+The introductory sequence has the following phases:
+1. New game/restoration; the player restores Natsuki from deletion.
+2. First meeting; Natsuki first interacts with the player, learning the player's name.
+3. Collecting thoughts; Natsuki comes to realize her current position, with support from the player.
+4. Calming down; Natsuki calms down enough to describe her feelings, and new knowledge from her position of being the de-facto club president.
+5. Acceptance; Natsuki begins to accept her situation, and prepares to make the most of it.
+
+Once the introduction is complete, the music fades in, the glitchy sky fades away and the player is free to enjoy Just Natsuki proper.
 
 ### Topics
 The player may talk to Natsuki about any number of topics. The player can either directly ask Natsuki about something via `Talk -> Let's talk about...` , ask Natsuki to go over something she has already discussed via `Talk -> Tell me again about...` , or wait for Natsuki to bring up something herself (if she hasn't run out of things to say).
