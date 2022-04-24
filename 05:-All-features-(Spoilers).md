@@ -59,6 +59,7 @@ Affinity loss is generally _percentage-based_: this means that a percentage amou
 
 ### Quitting the game
 [top](#All-features)
+
 When quitting the game, the player has two options: they may tell Natsuki they are leaving, or they may decide to forcefully end the game by clicking on the exit option on the game window (whatever form this takes based on operating system).
 
 Letting Natsuki know you are leaving should be the preferred option, as this gives Natsuki the chance to give the player a proper goodbye, and prepare for the act of the game ending.
@@ -71,6 +72,7 @@ Under some circumstances, force-quits are blocked: these include events, during 
 
 ### Notifications
 [top](#All-features)
+
 Natsuki may alert the player when she has something to talk about: on Windows, she will flash the game window and play a notification sound. On Linux and OSX, she will just play a notification sound.
 
 Notifications may be toggled on/off under `Settings -> Notifications`.
@@ -79,6 +81,7 @@ Notifications may be toggled on/off under `Settings -> Notifications`.
 
 ### Introductory sequence
 [top](#All-features)
+
 The introductory sequence is the first interaction the player will have with Natsuki. During the course of the introduction, the player restores Natsuki from her deletion (occurring after she ran away from the room, upon spotting Yuri's body), and helps her gradually adjust to her new surroundings.
 
 Contrary to any other point in the game, the player may force quit at any point during the introduction sequence without negative repercussions.
@@ -94,6 +97,7 @@ Once the introduction is complete, the music fades in, the glitchy sky fades awa
 
 ### Topics
 [top](#All-features)
+
 The player may talk to Natsuki about any number of topics. The player can either directly ask Natsuki about something via `Talk -> Let's talk about...` , ask Natsuki to go over something she has already discussed via `Talk -> Tell me again about...` , or wait for Natsuki to bring up something herself (if she hasn't run out of things to say).
 
 Topics are unlocked based on any combination of the following (not an exhaustive list):
@@ -109,6 +113,7 @@ Topics usually offer different branches of conversation based on affinity: so re
 
 ### Events
 [top](#All-features)
+
 Once the player has progressed past the introductory sequence, and has returned to visit Natsuki at least once already, they are eligible to witness special events that occur in place of the typical fade-in when normally visiting.
 
 Each event is a one-time sequence, and each event has specific unlock criteria that determine if it can be shown: much like topics. An event cannot be seen again if it has already been witnessed by the player.
@@ -121,6 +126,7 @@ Possible events include:
 
 ### Admissions
 [top](#All-features)
+
 Once the player has reached a HAPPY or higher affinity level with Natsuki, admissions are unlocked: these can be accessed via `Talk -> I feel...` , and allow the player to share how they are currently feeling with Natsuki.
 
 Natsuki will respond based on what the player tells her they are feeling, their affinity level and any previous admissions they have made.
@@ -129,12 +135,14 @@ Repeat admissions may result in Natsuki performing actions automatically in an a
 
 ### Compliments
 [top](#All-features)
+
 Once the player has reached a HAPPY or higher affinity level with Natsuki, compliments are unlocked: these can be accessed via `Talk -> I want to tell you something...` , and allow the player to compliment Natsuki on various aspects of her personality, appearance and so on.
 
 Natsuki will respond based on how she feels about the player, as well as whether she's been complimented before, and other factors.
 
 ### Apologies
 [top](#All-features)
+
 The player may apologize to Natsuki for any wrongdoings they have inflicted on Natsuki (such as calling her a bad nickname), or perceived wrongdoings: these can be accessed via `Talk -> I want to say sorry...`.
 
 It should be noted that apologies to give to Natsuki build up as the player performs bad actions, as opposed to being freely selectable. For example, a player may not apologize to Natsuki for cheating at a game if they haven't actually cheated (or cheated, and have since apologized without re-offending).
@@ -143,6 +151,7 @@ If the player has upset Natsuki and chooses not to apologize, or apologize indir
 
 ### Screenshots
 [top](#All-features)
+
 The player may take screenshots at any time using the default screenshot hotkey. However, doing so without permission from Natsuki will incur penalties: Natsuki does not like having photographs taken without permission. Would you?
 
 To be able to request permission to take screenshots, the player must attempt to take a screenshot at least once. This will prompt Natsuki to ask the player what happened, before proceeding to ask that the player let her know when they wish to take screenshots. The option to ask Natsuki permission can be found under `Talk -> Let's talk about -> Photography -> Can I take a picture of you?` .
@@ -151,6 +160,7 @@ Failure to ask Natsuki permission incurs an unwanted screenshot strike, and a lo
 
 ### Nicknames
 [top](#All-features)
+
 Once the player has reached an ENAMORED or higher affinity level with Natsuki, nicknames are unlocked: the topic to give Natsuki a nickname can be accessed via `Talk -> Let's talk about -> Can I give you a nickname?` , and allow the player to give Natsuki a nickname that will be used in menus and dialogue.
 
 Nicknames are checked to ensure they:
@@ -161,6 +171,7 @@ Nicknames that break these constraints incur a bad nickname strike - these are *
 
 ### Custom music
 [top](#All-features)
+
 Once the player has reached a HAPPY or higher affinity level with Natsuki, custom music is available to be unlocked. Once unlocked, this can be accessed via `Music` and allows the player and Natsuki to listen to music together in place of the normal game BGM.
 
 The unlock process for custom music is as follows: Natsuki will randomly spark a one-time-only conversation, where she finds a music player in her desk and explains how custom music works. Following this, the player may change the music at any time, assuming they remain at or above the HAPPY affinity level. Please note chat frequency must **not** be set to `Never` in order for this to take place.
@@ -179,6 +190,7 @@ Alongside any tracks the player added to the `custom_music` folder, the player m
 
 ### Minigames
 [top](#All-features)
+
 Minigames offer the chance for the player and Natsuki to bond over some simple activities together. Current minigames are as follows:
 
 #### Snap
@@ -192,12 +204,14 @@ Attempting to cheat at Snap will anger Natsuki and incur a cheating strike. Upon
 
 ### Weather
 [top](#All-features)
+
 Just Natsuki features a dynamic weather system and day/night cycle: the classroom itself and weather outside will change based on player preferences, as well as the current time.
 
 If `Random Weather` is enabled under the `Settings`, the weather outside will change randomly every hour. Otherwise, it will remain as the weather type it was last set as.
 
 ### Outfits
 [top](#All-features)
+
 Just Natsuki features a dynamic outfit system: Natsuki will change her outfit based on the time of day, the day of the week and her affinity with the player, so long as the `Auto Change` option is enabled under the `Settings`.
 
 Natsuki's outfit schedule follows that of a typical student: she will wear her uniform during school hours during the week, and switch to more casual clothing in the evening. On weekends, she will wear casual clothing throughout the day.
