@@ -7,6 +7,7 @@ Please be considerate and spoiler tag any discussion of topics listed here if yo
 ## Mechanics
 
 ### Affinity
+[top](#All-features)
 
 #### Overview
 
