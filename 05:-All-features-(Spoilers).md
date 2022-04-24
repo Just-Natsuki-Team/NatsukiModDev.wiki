@@ -149,9 +149,9 @@ Nicknames are checked to ensure they:
 Nicknames that break these constraints incur a bad nickname strike - these are **persistent** across game sessions - as well as a loss of affinity. Upon exceeding three strikes, Natsuki will _permanently_ remove the ability to assign her a nickname: **this cannot be undone**.
 
 ### Custom music
-Once the player has reached a HAPPY or higher affinity level with Natsuki, custom music is unlocked: this can be accessed via `Music`, and allows the player and Natsuki to listen to music together in place of the normal game BGM.
+Once the player has reached a HAPPY or higher affinity level with Natsuki, custom music is available to be unlocked. Once unlocked, this can be accessed via `Music` and allows the player and Natsuki to listen to music together in place of the normal game BGM.
 
-When custom music is unlocked, Natsuki will spark a one-time-only conversation, where she finds a music player in her desk and explains how custom music works. Following this, the player may change the music at any time, assuming they remain at or above the HAPPY affinity level.
+The unlock process for custom music is as follows: Natsuki will randomly spark a one-time-only conversation, where she finds a music player in her desk and explains how custom music works. Following this, the player may change the music at any time, assuming they remain at or above the HAPPY affinity level. Please note chat frequency must **not** be set to `Never` in order for this to take place.
 
 Custom music must be added to the `custom_music` folder in the main directory, and all tracks must be in one of the following formats to be found by Natsuki:
 * MP3 (.mp3, .MP3)
@@ -170,6 +170,8 @@ Minigames offer the chance for the player and Natsuki to bond over some simple a
 
 #### Snap
 The player and Natsuki can play the simple card game of Snap together, where each player must attempt to collect all cards by calling out matching pairs when they are placed on the table.
+
+Unlocking Snap requires the player has access to the _Admissions_ feature: Snap is unlocked after the player tells Natsuki they're feeling bored using the admissions menu.
 
 Beating Natsuki consecutively will result in Natsuki increasing the effort she puts into the game in an attempt to beat the player; she will make less mistakes and react faster with each win in a stream.
 
