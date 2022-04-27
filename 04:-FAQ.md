@@ -60,6 +60,14 @@ Upon release, regardless of whether game saves made during the heavy development
 
 ***
 
+## Backups and restores
+### Can I back up my save data?
+Yes! You will first need to locate your persistent; this will differ based on the operating system you are using. Instructions on how to find your persistent can be found [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Updating).
+
+Once you have located the persistent file, this should be **copied** and saved to a separate location: we recommend a backup strategy using multiple locations (for example, a USB drive as well as cloud storage) with multiple copies of the persistent on each backup location, just in case.
+
+***
+
 ## Reporting bugs and making suggestions
 ### How do I report a bug with the mod?
 Please log a bug report through the _Issues_ on GitHub, clicking _New issue_, then selecting _Report Bug_. Only **one** bug per report, please!
