@@ -98,10 +98,14 @@ If Natsuki isn't talking anymore, and the chat frequency is **not** set to _Neve
 
 If you wish for Natsuki to keep talking, you may enable _Repeat Topics_ under the _Settings_ menu in-game: Natsuki will then talk about whatever comes to her mind.
 
-### I have security concerns about the mod. Can I view the source code?
+### I have security concerns about the mod. Can I view and/or edit the source code?
 Yes! As an open-source project, we pride ourselves on transparency.
 
 You are free to view our codebase under the _Code_ tab; however we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
+
+**Please also note that the team retains the right to deny technical support to users we suspect to have been cheating.**
+
+Cheating includes actions/measures designed to bypass, defeat or eliminate intended game mechanics; including but not limited to affection/trust gain/loss, locked content, consequences for in-game actions and time travelling. Assisting other users in performing the actions listed previously is also considered cheating, and as such is liable to the withdrawal of support.
 
 ### Do you support submods/external content?
 Submod support is something we are looking to introduce when time permits.
