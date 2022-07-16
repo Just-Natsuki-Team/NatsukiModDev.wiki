@@ -61,8 +61,8 @@ Upon release, regardless of whether game saves made during the heavy development
 ***
 
 ## Backups and restores
-### Can I back up my save data?
-Yes! You will first need to locate your persistent; this will differ based on the operating system you are using.
+### Can I back up my save data? / How do I find my persistent?
+You will first need to locate your persistent; this will differ based on the operating system you are using.
 
 To locate your persistent:
 * Windows: %APPDATA%/Roaming/RenPy/JustNatsuki
