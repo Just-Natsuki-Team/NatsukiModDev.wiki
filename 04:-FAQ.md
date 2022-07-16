@@ -62,7 +62,12 @@ Upon release, regardless of whether game saves made during the heavy development
 
 ## Backups and restores
 ### Can I back up my save data?
-Yes! You will first need to locate your persistent; this will differ based on the operating system you are using. Instructions on how to find your persistent can be found [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Updating).
+Yes! You will first need to locate your persistent; this will differ based on the operating system you are using.
+
+To locate your persistent:
+* Windows: %APPDATA%/Roaming/RenPy/JustNatsuki
+* OSX: ~/Library/RenPy/JustNatsuki
+* Linux: ~/.renpy/JustNatsuki
 
 Once you have located the persistent file, this should be **copied** and saved to a separate location: we recommend a backup strategy using multiple locations (for example, a USB drive as well as cloud storage) with multiple copies of the persistent on each backup location, just in case.
 
