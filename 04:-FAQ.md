@@ -14,6 +14,11 @@ Double check your installation - remember that mod files must be extracted/unzip
 ### I downloaded and installed the mod files, but the game is nothing like the screenshots on the website.
 You may have installed the discontinued distribution of Just Natsuki: delete your installation and retry with the instructions above. Remember: the only official mod files are from GitHub!
 
+### I downloaded the mod, but not from GitHub. Is it legitimate?
+**No** - we never distribute our mod outside of GitHub. Any distributions or downloads of our mod that are not from the official JN GitHub are not recognized by the team, and action may be taken where we deem necessary to remove such files.
+
+There is no way to guarantee the safety or how up to date any unofficial distribution is, so we **strongly recommend** all users only download mod files from the official JN GitHub.
+
 ### Do I need to pay for the mod?
 **No** - and any websites (such as itch.io) requesting payment or donations on our behalf are a **scam**.
 
