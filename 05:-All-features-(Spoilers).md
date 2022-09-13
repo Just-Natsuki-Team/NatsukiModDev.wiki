@@ -152,6 +152,8 @@ If the player has upset Natsuki and chooses not to apologize, or apologize indir
 ### Screenshots
 [top](#All-features)
 
+**Please note that screenshot reactions are due to be retired in an upcoming update, and are no longer supported**
+
 The player may take screenshots at any time using the default screenshot hotkey. However, doing so without permission from Natsuki will incur penalties: Natsuki does not like having photographs taken without permission. Would you?
 
 To be able to request permission to take screenshots, the player must attempt to take a screenshot at least once. This will prompt Natsuki to ask the player what happened, before proceeding to ask that the player let her know when they wish to take screenshots. The option to ask Natsuki permission can be found under `Talk -> Let's talk about -> Photography -> Can I take a picture of you?` .
@@ -180,6 +182,8 @@ Custom music must be added to the `custom_music` folder in the main directory, a
 * MP3 (.mp3, .MP3)
 * OGG (.ogg, .OGG)
 * WAV (.wav, .WAV)
+
+**Please note that any music files must be converted to the above formats using a conversion tool: simply renaming the file will not work.**
 
 If the folder did not already exist, Natsuki will create it automatically. If the player's `Music` setting is currently at zero, Natsuki will inform them of this before proceeding.
 
