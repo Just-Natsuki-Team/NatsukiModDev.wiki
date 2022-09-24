@@ -8,7 +8,7 @@ Writing dialogue for Natsuki may seem intimidating, but it all comes down to a f
 ## Ren'Py and dialogue
 
 ### The basics
-In almost all cases, any dialogue written will be under some kind of label: a label is simply a point in Ren'Py code to which we can move to in execution through the call or jump statements.
+In almost all cases, any dialogue written will be under some kind of label: a label is simply a point in Ren'Py code to which we can move to in execution through the `call` or `jump` statements.
 
 Within a label, we can tell Ren'Py to display a line of dialogue for Natsuki with the following statement:
 
@@ -30,7 +30,7 @@ This is where tags and the `extend` statement come in!
 The `extend` statements works much like the `n` prefix: however, `extend` tells Ren'Py specifically to continue the previous line of dialogue. The advantage is that we can combine this with a new spritecode to make Natsuki change expressions mid-sentence!
 
 An example of using the extend statement would be:
-`n 1uchgnledz "This is exactly what I was talking about!"`
+`n 1uchgnledz "This is exactly what I was talking about!"`  
 `extend 1fcsbgl " Now, follow me!"`
 
 It's important to note that when we use the `extend` statement, Ren'Py takes it **very** literally and will concatenate (join) the extended line to the first: it won't automatically add a space! So to avoid sentences being merged, we must always remember to add a space on the extended line before our dialogue, as seen above.
