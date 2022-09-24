@@ -15,14 +15,17 @@ Within a label, we can tell Ren'Py to display a line of dialogue for Natsuki wit
 `n [spritecode] "This is exactly what I was talking about!"`
 
 `n` identifies the character we want Ren'Py to display dialogue for - as you may have guessed, `n` stands for Natsuki!
-`[spritecode]` is a code that the sprite system we have uses to determine what expression to show on Natsuki! The [expression previewer](https://just-natsuki-team.github.io/Expression-Previewer/) should always be used when generating sprite codes, as this prevents errors resulting from trying to guess codes manually - it also makes development far quicker!
+`[spritecode]` is a code that the sprite system we have uses to determine what expression to show on Natsuki! 
+
+The [expression previewer](https://just-natsuki-team.github.io/Expression-Previewer/) should always be used when generating sprite codes, as this prevents errors resulting from trying to guess codes manually - it also makes development far quicker!
+
 The quotation marks are what Natsuki will actually say!
 
 An example of a complete line of dialogue therefore would be:
 
 `n 1uchgnledz "This is exactly what I was talking about!"`
 
-### Extending dialogue and using tags
+### Dialogue flow and pacing using extend and tags
 Of course, part of what makes dialogue interesting to read is an understanding of dialogue flow and emphasis on what we want the reader to pay attention to: although we can have a lot of dialogue on a single line, writing like this can make reading what Natsuki has to say feel like a chore.
 
 This is where tags and the `extend` statement come in!
@@ -35,6 +38,24 @@ An example of using the extend statement would be:
 `extend 1fcsbgl " Now, follow me!"`
 
 It's important to note that when we use the `extend` statement, Ren'Py takes it **very** literally and will concatenate (join) the extended line to the first: it won't automatically add a space! So to avoid sentences being merged, we must always remember to add a space on the extended line before our dialogue, as seen above.
+
+Apart from the `extend` statement, the other tool we have for managing the flow of dialogue is tags - most importantly, the **wait tag**!
+
+The purpose of the wait tag is to introduce a mandatory pause when Ren'Py is displaying dialogue on the screen: we use this to represent Natsuki doing things a person would do when they speak, such as:
+
+* Taking a moment to breath between sentences
+* Pausing briefly when in thought
+* Stuttering
+
+When we want to use a wait tag, we insert it at the point we want Natsuki to pause, with the format:
+
+`{w=X}`, where x is a number representing how long we want Natsuki to pause for (in seconds)
+
+For example:
+
+`n 1kcsemesisbr "Oh man...{w=1.5} I can't believe you took so long!"`
+
+In this dialogue, Natsuki would stop talking for a second and a half between the two parts of the sentence split by the tag: in this case, to show her exasperation!
 
 ***
 
