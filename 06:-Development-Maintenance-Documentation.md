@@ -1,3 +1,26 @@
+# Writing dialogue
+Writing dialogue for Natsuki may seem intimidating, but it all comes down to a few things:
+* Understanding Ren'Py's handling of character dialogue, and dialogue flow
+* Having an understanding of Natsuki as a character, and her quirks, habits and thinking patterns
+* Mastery of sprite codes and the expression previewer tool
+
+## Ren'Py and dialogue
+In almost all cases, any dialogue written will be under some kind of label: a label is simply a point in Ren'Py code to which we can move to in execution through the call or jump statements.
+
+Within a label, we can tell Ren'Py to display a line of dialogue for Natsuki with the following statement:
+
+`n [spritecode] "This is exactly what I was talking about!"`
+
+`n` identifies the character we want Ren'Py to display dialogue for - as you may have guessed, `n` stands for Natsuki!
+`[spritecode]` is a code that the sprite system we have uses to determine what expression to show on Natsuki! The [expression previewer](https://just-natsuki-team.github.io/Expression-Previewer/) should always be used when generating sprite codes, as this prevents errors resulting from trying to guess codes manually - it also makes development far quicker!
+The quotation marks are what Natsuki will actually say!
+
+An example of a complete line of dialogue therefore would be:
+
+`n 1uchgnledz "This is exactly what I was talking about!"`
+
+***
+
 # Data Migration Scripts
 Creating migrations is a simple process, the key thing to keep in mind is that there are __only__ **2** levels at which we run updates:
 1. `init 10`
