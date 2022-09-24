@@ -29,7 +29,7 @@ This is where tags and the `extend` statement come in!
 
 The `extend` statements works much like the `n` prefix: however, `extend` tells Ren'Py specifically to continue the previous line of dialogue. The advantage is that we can combine this with a new spritecode to make Natsuki change expressions mid-sentence!
 
-An example of using the extend statement would be:
+An example of using the extend statement would be:  
 `n 1uchgnledz "This is exactly what I was talking about!"`  
 `extend 1fcsbgl " Now, follow me!"`
 
