@@ -82,12 +82,12 @@ When we use an extend, we should aim to use the following:
 #### The no-wait tag
 Contrary to the wait tag, we also have the no-wait tag: as you might have guessed, this performs the opposite function: when we use the no-wait tag, we tell Ren'Py to immediately display the next line of dialogue (whether it begins with `n` or `extend`):
 
-`n 1kbkwredr "I was super scare-{nw}"`  
+`n 1kbkwredr "I was super scare-{w=0.25}{nw}"`  
 `n 1fcspofess "I totally wasn't scared!"`
 
 In this example, we use the no-wait tag to immediately skip to the line where Natsuki says she isn't scared as soon as she's about to admit she was scared.
 
-The no-wait tag is usually seen in combination with an `extend` statement, as you'll see shortly.
+The no-wait tag is usually seen in combination with an `extend` statement to automatically advance text, but this doesn't have to be the case! It's also possible to use each independently: for example, we can use `extend` **without** a no-wait or wait tag to make the user have to click to see the extended line!
 
 #### Decorating text
 Sometimes, we'll want to add some extra emphasis on what Natsuki is saying: the tools we have to do this are the italicize and embolden tags!
