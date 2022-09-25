@@ -210,6 +210,15 @@ _"Well duh I love anime. Are you KIDDING ME?! You'd have to be an IDIOT not to l
 * Pacing: we're immediately presenting the player with a pile of thoughts, without any leadup or flow into it. It doesn't look like Natsuki is responding to a question, or musing: she's just talking **at** the player!
 * Natsuki is being too judgemental: she totally gets that people have their own interests and hobbies; it isn't in-character for Natsuki to jump right to labelling people for simply not enjoying something she likes.
 
+**Adjusted dialogue**
+_"Eh? Anime?"_  
+_"Well, duh! Of course I love anime!"_  
+_"I mean... can you blame me?"_  
+_"It's super varied! All those genres and stories to tell? Talk about a score!"_  
+_"And besides..."_  
+_"Good enough excuse to pig out on your favourite snacks and be lazy for an evening, right?"_  
+_"Ahaha."_  
+
 ***
 
 # Data Migration Scripts
