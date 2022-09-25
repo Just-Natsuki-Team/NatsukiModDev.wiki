@@ -186,6 +186,19 @@ Natsuki isn't afraid of showing when something bothers her. She shows this using
 
 _"W-wait, you're serious! Gross!"_  
 
+**Fluster**  
+Natsuki usually shows her fluster when she's embarrassed by something like:
+* Admitting something bothers her
+* Realizing her words could be taken in multiple ways, when she's explaining her point
+* Reacting to an implication she has made that she likes the player
+* Reacting to an implication the player has made that they like her
+
+Some words/phrases Natsuki uses to show fluster are:
+* _"Nnnnnn-!"_: A more aggressive fluster; Natsuki uses this when she'd be about to retort or exasperate.
+* _"Uuuuuuu-!"_: Similar to the above.
+* _"Mmmnnnnn-!_": Similar to the above.
+* _"Uuuuuu..."_: A more subdued fluster; Natsuki uses this when she's more sensitive, or feels guilty.  
+
 **Humour**  
 As mentioned, Natsuki has a strong sense of humour - we typically stick to a few different laughs:
 * _"Ahaha."_: A subdued laugh. Natsuki usually uses this when making a light-hearted point, or agreeing.
