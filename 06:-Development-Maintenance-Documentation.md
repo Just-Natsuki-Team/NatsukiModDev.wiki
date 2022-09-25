@@ -241,13 +241,12 @@ _"You know, I actually have no idea, ehehe. I think we'd bee best off taking thi
 * There's some spelling mistakes present - "overthink" and "be" are both misspelled. Spelling and grammar mistakes are big ways through which the player's experience can be disrupted: we must minimize these!
 * This is too long to be something we can seriously consider Natsuki saying: she doesn't really work with long, meandering thought lines as outlined previously.
 
-**Adjusted dialogue**
-```renpy
-"...You know what, [player]?"
-"I... actually have no idea! Ehehe..."
-"That being said!"
-"It's always best to take things like this slowly, right?"
-"You don't wanna overthink it!"```
+**Adjusted dialogue**  
+`"...You know what, [player]?"`  
+`"I... actually have no idea! Ehehe..."`  
+`"That being said!"`  
+`"It's always best to take things like this slowly, right?"`  
+`"You don't wanna overthink it!"`  
 
 ***
 
