@@ -137,6 +137,23 @@ Now, the issue is that Natsuki won't change expression at all here as she talks.
 
 It's usually best to save spritecodes till last, so you don't have to go back and forth adjusting/replacing these codes as you tweak the writing and get a more final picture for your dialogue.
 
+Let's finish the dialogue!
+
+`n 1ullaj "I don't know about you...{w=1}{nw}"`  
+`extend 1fcsbg " but I feel like we're {i}finally{/i} getting somewhere!"`  
+`n 1fspgs "Isn't that awesome?"`  
+`n 1fchgnedz  "Now you can write like a pro too!"`  
+`n 1nlrss "Well...{w=1.25}{nw}"`  
+`extend 1fsqsm " {i}almost{/i}."`  
+`n 1fchgn "Ehehe."` 
+
+And there we are - we've taken a boring pair of lines of script, and transformed it into something much closer resembling what Natsuki would say, and _how_ she would say it!
+
+### Natsuki's voice
+Now you have a cursive understanding of writing dialogue using the capabilities of Ren'Py, it's time to look at what makes Natsuki's writing actually feel like Natsuki!
+
+
+
 ***
 
 # Data Migration Scripts
