@@ -61,12 +61,28 @@ In this dialogue, Natsuki would stop talking for a second and a half between the
 #### The no-wait tag
 Contrary to the wait tag, we also have the no-wait tag: as you might have guessed, this performs the opposite function: when we use the no-wait tag, we tell Ren'Py to immediately display the next line of dialogue (whether it begins with `n` or `extend`):
 
-`n "I was super scare-{nw}"`  
-`n "I totally wasn't scared!"`
+`n 1kbkwredr "I was super scare-{nw}"`  
+`n 1fcspofess "I totally wasn't scared!"`
 
 In this example, we use the no-wait tag to immediately skip to the line where Natsuki says she isn't scared as soon as she's about to admit she was scared.
 
 The no-wait tag is usually seen in combination with an `extend` statement, as you'll see shortly.
+
+#### Decorating text
+Sometimes, we'll want to add some extra emphasis on what Natsuki is saying: the tools we have to do this are the italicize and embolden tags!
+
+These work exactly like making text italic/bold in something like Word; all we do is encapsulate (surround) the text we want to be italic or bold with the corresponding tags:
+
+`n 1nslemsbl "{i}I'm totally fine.{/i}"`
+`n 1fcswreansbl "{b}I'm totally fine!{/b}"`
+
+In these examples, the first line of dialogue would appear as:
+"_I'm totally fine._"
+
+And the second would appear as:
+"**I'm totally fine!**"
+
+Generally, we'd use italics to force the player's attention to a particular word, or a few words with a lower sense of urgency or emotion (like stressing a word in a statement, or to show disgust): meanwhile, we'd use bold to display a higher sense or urgency or emotion (like showing anger or frustration).
 
 ***
 
