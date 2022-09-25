@@ -6,6 +6,16 @@ Writing dialogue for Natsuki may seem intimidating, but it all comes down to a f
 * And finally, a healthy imagination!
 
 ## Ren'Py and dialogue
+### Tools of the trade
+Before you begin working on dialogue, you should have the following at the ready:
+* A professional text editor, such as Atom, Vim or Notepad++. We strongly recommend [VSC](https://code.visualstudio.com) (Visual Studio Code) with the [Ren'Py extension](https://marketplace.visualstudio.com/items?itemName=LuqueDaniel.languague-renpy)! This will be for viewing and modifying scripts.
+* GitHub Desktop, for managing your forked/cloned repository
+
+### The expression previewer
+The expression previewer is an extremely useful tool the team uses to construct images for any dialogue we write, as well as to examine sprite codes already in the game code to make sure they fit their context without having to run the game.
+
+You can find the expression previewer [here](https://just-natsuki-team.github.io/Expression-Previewer/)!
+
 ### The basics
 In almost all cases, any dialogue written will be under some kind of label: a label is simply a point in Ren'Py code to which we can move to in execution through the `call` or `jump` statements.
 
