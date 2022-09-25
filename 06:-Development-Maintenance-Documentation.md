@@ -73,7 +73,7 @@ Sometimes, we'll want to add some extra emphasis on what Natsuki is saying: the 
 
 These work exactly like making text italic/bold in something like Word; all we do is encapsulate (surround) the text we want to be italic or bold with the corresponding tags:
 
-`n 1nslemsbl "{i}I'm totally fine.{/i}"`
+`n 1nslemsbl "{i}I'm totally fine.{/i}"`  
 `n 1fcswreansbl "{b}I'm totally fine!{/b}"`
 
 In these examples, the first line of dialogue would appear as:  
