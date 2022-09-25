@@ -84,6 +84,17 @@ And the second would appear as:
 
 Generally, we'd use italics to force the player's attention to a particular word, or a few words with a lower sense of urgency or emotion (like stressing a word in a statement, or to show disgust): meanwhile, we'd use bold to display a higher sense or urgency or emotion (like showing anger or frustration).
 
+#### All together now!
+Now we have all the basic tools, we can look at combining them to produce dialogue that flows well, is exciting to read and keeps Natsuki looking/feeling dynamic to the audience!
+
+Let's look at the following script lines:
+"I don't know about you. But I feel like we're finally getting somewhere! Isn't that awesome? Now you can write like a pro too!"
+"Well... almost. Ehehe."
+
+Already, we can see that the first line is getting too long - it might end up being too long for the textbox, and nobody says such a long sentence all in one go, without any breaks or pauses!
+It's also very instantaneous - we can't keep the player guessing what will come next with moments of suspense, because everything is already there!
+Lastly, in this form, it would be quite dull to look at - with only two lines, Natsuki would be saying an awful lot while showing the same face: she isn't a robot!
+
 ***
 
 # Data Migration Scripts
