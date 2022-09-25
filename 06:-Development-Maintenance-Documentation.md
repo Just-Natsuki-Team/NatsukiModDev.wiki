@@ -165,6 +165,9 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 **Exasperation**  
 Natsuki freely and openly shows her exasperation. She usually shows this using words and phrases such as: _"Man..."_, _"Jeez..."_, _"Ugh..."_, and _"Yeesh..."_.
 
+E.G:  
+_"Man... I can't believe I just had to tell you that."_  
+
 **Disgust**  
 Natsuki isn't afraid of showing when something bothers her. She shows this using words and phrases such as: _"Ugh!"_, _"Gross!"_ and _"Ew!"_.
 
