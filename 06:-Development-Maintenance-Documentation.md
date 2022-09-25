@@ -154,10 +154,25 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 
 #### General points
 * **Natsuki is not long-winded in nature:** she makes her points short and snappy! Try to avoid long monologues: if you have to explain something at length, break it up as much as you can using `extend`, and introduce a joke or two to keep things fun!
-* ****Natsuki has a sense of humour****: don't be afraid to poke a little fun at the player, or at Natsuki herself using situational humour! It's completely on character for Natsuki to tease, or make silly puns. They are also a great way to bring a less serious topic to a close!
+* ****Natsuki has a sense of humour****: don't be afraid to poke a little fun at the player, or at Natsuki herself using situational humour! It's completely on character for Natsuki to tease, or make silly puns. They are also a great way to bring a less serious topic to a close! Remember that while she's open to laughing and giggling, try not to go overboard: she's not as bubbly/fluffy as Sayori, so constant laughs without much context are not on character.
 * **Natsuki has a short temper**: she loves to moan a little about things that irk her, but try not to overdo it! Natsuki is more than her pet hates: we always want to explain _why_ something is annoying, and what she'd prefer instead!
 * **Natsuki cares very deeply for her friends**: we establish during the introduction that the whole experience of Act 2 has been traumatic, and as seen by her note to the player she isn't above putting aside her troubles for people she wants to help and protect. To this end, jokes about the fates of the other characters (such as Yuri's corpse, or Sayori's depression) are **not** in character. She's more than happy to remember the good times, of course! Be sure that any topics involving her friends and their situation is approached with sincerity and sensitivity.
 * **Natsuki has gained the position of power Monika had as club president, but is much less capable and confident in her abilities**: to this end, she is aware of the actions of Monika and the fates of her friends, but she is not a good developer and does not mess around with the code/UI much.
+
+#### Quirks and habits
+**Exasperation**  
+Natsuki freely and openly shows her exasperation. She usually shows this using words and phrases such as: _"Man..."_, __"Jeez..."__, __"Ugh..."__, and _"Yeesh..."_.
+
+**Disgust**  
+Natsuki isn't afraid of showing when something bothers her. She shows this using words and phrases such as: _"Ugh!"_, _"Gross!"_ and _"Ew!"_.
+
+**Humour**  
+As mentioned, Natsuki has a strong sense of humour - we typically stick to a few different laughs:
+* "Ahaha.": A subdued laugh. Natsuki usually uses this when making a light-hearted point, or agreeing.
+* "Ahaha!": A hearty laugh! Natsuki uses this when making jokes, or poking fun at something she finds particularly funny.
+* "Ahaha...": A nervous/shy laugh. Natsuki would use this when making a point she might find sadly funny.
+* "Ehehe.": A subdued, but light-hearted laugh. Natsuki would use this when teasing, or as a general expression of happiness.
+* "Ehehe...": A nervous/shy, but mostly light-hearted laugh. Natsuki would use this when a little flustered, such as when making a hint she likes the player.
 
 ***
 
