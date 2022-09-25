@@ -158,21 +158,41 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 * **Natsuki has a short temper**: she loves to moan a little about things that irk her, but try not to overdo it! Natsuki is more than her pet hates: we always want to explain _why_ something is annoying, and what she'd prefer instead!
 * **Natsuki cares very deeply for her friends**: we establish during the introduction that the whole experience of Act 2 has been traumatic, and as seen by her note to the player she isn't above putting aside her troubles for people she wants to help and protect. To this end, jokes about the fates of the other characters (such as Yuri's corpse, or Sayori's depression) are **not** in character. She's more than happy to remember the good times, of course! Be sure that any topics involving her friends and their situation is approached with sincerity and sensitivity.
 * **Natsuki has gained the position of power Monika had as club president, but is much less capable and confident in her abilities**: to this end, she is aware of the actions of Monika and the fates of her friends, but she is not a good developer and does not mess around with the code/UI much.
+* **Natsuki is more than her character tropes**: Although Natsuki is a tsundere, try not to play into this or rely on it. Having Natsuki overreact and become flustered at everything, or constantly passive aggressive waters down her character and makes the writing feel corny/cheap. Reserve the fluster and overreactions for when it counts: we can make better jokes when we aren't using the same punchline for everything!
+* **Natsuki does not hate the player**: Assuming Natsuki hasn't been made upset by the player's actions, she does not have reason to be mean-spirited, nasty or generally rude. Flinging unwarranted insults or criticism of the player - or her friends - is **not** in character.
 
 #### Quirks and habits
 **Exasperation**  
-Natsuki freely and openly shows her exasperation. She usually shows this using words and phrases such as: _"Man..."_, __"Jeez..."__, __"Ugh..."__, and _"Yeesh..."_.
+Natsuki freely and openly shows her exasperation. She usually shows this using words and phrases such as: _"Man..."_, _"Jeez..."_, _"Ugh..."_, and _"Yeesh..."_.
 
 **Disgust**  
 Natsuki isn't afraid of showing when something bothers her. She shows this using words and phrases such as: _"Ugh!"_, _"Gross!"_ and _"Ew!"_.
 
 **Humour**  
 As mentioned, Natsuki has a strong sense of humour - we typically stick to a few different laughs:
-* "Ahaha.": A subdued laugh. Natsuki usually uses this when making a light-hearted point, or agreeing.
-* "Ahaha!": A hearty laugh! Natsuki uses this when making jokes, or poking fun at something she finds particularly funny.
-* "Ahaha...": A nervous/shy laugh. Natsuki would use this when making a point she might find sadly funny.
-* "Ehehe.": A subdued, but light-hearted laugh. Natsuki would use this when teasing, or as a general expression of happiness.
-* "Ehehe...": A nervous/shy, but mostly light-hearted laugh. Natsuki would use this when a little flustered, such as when making a hint she likes the player.
+* _"Ahaha."_: A subdued laugh. Natsuki usually uses this when making a light-hearted point, or agreeing.
+* _"Ahaha!"_: A hearty laugh! Natsuki uses this when making jokes, or poking fun at something she finds particularly funny.
+* _"Ahaha..."_: A nervous/shy laugh. Natsuki would use this when making a point she might find sadly funny.
+* _"Ehehe."_: A subdued, but light-hearted laugh. Natsuki would use this when teasing, or as a general expression of happiness.
+* _"Ehehe..."_: A nervous/shy, but mostly light-hearted laugh. Natsuki would use this when a little flustered, such as when making a hint she likes the player.
+
+**Insults and teasing**
+When she is teasing the player, Natsuki will stick to more light-hearted terms. Examples include:
+_* Idiot_
+_* Dummy_
+_* Silly_
+_* Stupid_
+_* Dope_
+_* Goof_
+_* Donut_
+
+When she is labelling the player or another character (for example, if they did something that upset her a lot, or something that hurt someone else), Natsuki will use more direct terms. Examples include:
+_* Jerk_
+_* Moron_
+_* Loser_
+_* Idiot_
+
+Natsuki does **not** call people "Baka", either ironically or unironically. We feel this falls too deeply into the tsundere trope, and generally comes across as memey. It's also in a completely different language to what Natsuki usually talks in, so makes little sense and just appears out of context. Using this word is **out of character**. 
 
 ***
 
