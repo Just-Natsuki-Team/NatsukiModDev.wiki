@@ -69,15 +69,15 @@ For example:
 In this dialogue, Natsuki would stop talking for a second and a half between the two parts of the sentence split by the tag: in this case, to show her exasperation!
 
 Generally, we'd want to use wait tags whenever we have punctuation in the dialogue. As a rule of thumb:
-* "," should be followed with a wait tag of {w=0.1} or {w=0.2}, if not at the end of a line with no extend.
-* "." should be followed with a wait tag of {w=0.2} or {w=0.3}, if not at the end of a line with no extend.
-* "..." should be followed with a wait tag of {w=0.3}, if not at the end of a line with no extend.
-* "!" and "?" should be followed with a wait tag of {w=0.3}, if not at the end of a line with no extend. 
+* _","_ should be followed with a wait tag of `{w=0.1}` or `{w=0.2}`, if not at the end of a line with no extend.
+* _"."_ should be followed with a wait tag of `{w=0.2}` or `{w=0.3}`, if not at the end of a line with no extend.
+* _"..."_ should be followed with a wait tag of `{w=0.3}`, if not at the end of a line with no extend.
+* _"!"_ and _"?"_ should be followed with a wait tag of `{w=0.3}`, if not at the end of a line with no extend. 
 
 When we use an extend, we should aim to use the following:
-* {w=0.5} if the extended line should follow quickly after the first (like if Natsuki is making a quick follo-up)
-* {w=1} if the extended line should have a brief pause after the first (like if Natsuki is following up a point)
-* {w=1.25} or {w=1.5} if the extended line should have a considerable pause after the first (like for sensitive topics)
+* `{w=0.5}` if the extended line should follow quickly after the first (like if Natsuki is making a quick follo-up)
+* `{w=1}` if the extended line should have a brief pause after the first (like if Natsuki is following up a point)
+* `{w=1.25}` or `{w=1.5}` if the extended line should have a considerable pause after the first (like for sensitive topics)
 
 #### The no-wait tag
 Contrary to the wait tag, we also have the no-wait tag: as you might have guessed, this performs the opposite function: when we use the no-wait tag, we tell Ren'Py to immediately display the next line of dialogue (whether it begins with `n` or `extend`):
