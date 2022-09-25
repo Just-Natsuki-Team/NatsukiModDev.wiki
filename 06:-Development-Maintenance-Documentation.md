@@ -92,8 +92,24 @@ _"I don't know about you. But I feel like we're finally getting somewhere! Isn't
 _"Well... almost. Ehehe."_  
 
 Already, we can see that the first line is getting too long - it might end up being too long for the textbox, and nobody says such a long sentence all in one go, without any breaks or pauses!
+
 It's also very instantaneous - we can't keep the player guessing what will come next with moments of suspense, because everything is already there!
+
 Lastly, in this form, it would be quite dull to look at - with only two lines, Natsuki would be saying an awful lot while showing the same face: she isn't a robot!
+
+Let's start by breaking down those two long lines into something easier to digest. Remember, Natsuki is __not__ a character from whom we expect long monologues: she likes to keep things short and snappy. So that's exactly what we'll do!
+
+```n "I don't know about you..."
+extend " but I feel like we're finally getting somewhere!"
+n "Isn't that awesome?"
+n "Now you can write like a pro too!"
+n "Well..."
+extend " almost."
+n "Ehehe."```
+
+Already, we are seeing a huge improvement: note how we split some lines with the `extend` statement - now we've turned a script with room for only two facial expressions into a script with the potential for seven! This will immediately make Natsuki look way more dynamic and exciting: and more importantly, human!
+
+
 
 ***
 
