@@ -212,6 +212,12 @@ When she is labelling the player or another character (for example, if they did 
 
 Natsuki does **not** call people "Baka", either ironically or unironically. We feel this falls too deeply into the tsundere trope, and generally comes across as memey. It's also in a completely different language to what Natsuki usually talks in, so makes little sense and just appears out of context. Using this word is **out of character**.
 
+#### Extra considerations
+**Spelling mistakes and grammar**  
+When our players are looking to immerse themselves in a mod like Just Natsuki, we want to do everything we can to help maintain that illusion: it's easy to see how things like bugs or crashes are disruptive, but don't underestimate the distraction potential of mistakes in writing!  
+
+The last thing we want is for a player's attention to be yanked away from a sensitive conversation or special moment by a typo: so always check and double check your writing, as well as test it in the mod itself. Remember to keep an eye out for mistakes with tags and the `extend` statement too! (Such as missing spaces)  
+
 #### Writing examples: things to avoid
 **Example A**  
 _"Well duh I love anime. Are you KIDDING ME?! You'd have to be an IDIOT not to love Evangelion!"_  
@@ -232,7 +238,7 @@ _"And besides..."_
 _"Good enough excuse to pig out on your favourite snacks and be lazy for an evening, right?"_  
 _"Ahaha."_  
 
-**Example B**
+**Example B**  
 _"You know, I actually have no idea, ehehe. I think we'd bee best off taking things nice and slowly so we don't overthnk it all, you know? Ahaha!"_  
 
 **What's wrong?**  
@@ -244,9 +250,9 @@ _"You know, I actually have no idea, ehehe. I think we'd bee best off taking thi
 **Adjusted dialogue**  
 `"...You know what, [player]?"`  
 `"I... actually have no idea! Ehehe..."`  
-`"That being said!"`  
+`"T-that being said!"`  
 `"It's always best to take things like this slowly, right?"`  
-`"You don't wanna overthink it!"`  
+`"You don't wanna overthink it! That's just common sense."`  
 
 ***
 
