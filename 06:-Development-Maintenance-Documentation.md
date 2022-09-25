@@ -163,13 +163,14 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 
 #### Quirks and habits
 **Exasperation**  
-Natsuki freely and openly shows her exasperation. She usually shows this using words and phrases such as: _"Man..."_, _"Jeez..."_, _"Ugh..."_, and _"Yeesh..."_.
+Natsuki freely and openly shows her exasperation. She usually shows this using words and phrases such as: _"Man..."_, _"Jeez..."_, _"Ugh..."_, and _"Yeesh..."_.  
 
-E.G:  
 _"Man... I can't believe I just had to tell you that."_  
 
 **Disgust**  
-Natsuki isn't afraid of showing when something bothers her. She shows this using words and phrases such as: _"Ugh!"_, _"Gross!"_ and _"Ew!"_.
+Natsuki isn't afraid of showing when something bothers her. She shows this using words and phrases such as: _"Ugh!"_, _"Gross!"_ and _"Ew!"_.  
+
+_"W-wait, you're serious! Gross!"_  
 
 **Humour**  
 As mentioned, Natsuki has a strong sense of humour - we typically stick to a few different laughs:
@@ -195,7 +196,12 @@ When she is labelling the player or another character (for example, if they did 
 * _Loser_
 * _Idiot_
 
-Natsuki does **not** call people "Baka", either ironically or unironically. We feel this falls too deeply into the tsundere trope, and generally comes across as memey. It's also in a completely different language to what Natsuki usually talks in, so makes little sense and just appears out of context. Using this word is **out of character**. 
+Natsuki does **not** call people "Baka", either ironically or unironically. We feel this falls too deeply into the tsundere trope, and generally comes across as memey. It's also in a completely different language to what Natsuki usually talks in, so makes little sense and just appears out of context. Using this word is **out of character**.
+
+#### Writing examples: things to avoid
+#####Example A
+
+
 
 ***
 
