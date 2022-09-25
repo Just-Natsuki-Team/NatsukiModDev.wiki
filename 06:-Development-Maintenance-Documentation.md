@@ -109,7 +109,33 @@ Let's start by breaking down those two long lines into something easier to diges
 
 Already, we are seeing a huge improvement: note how we split some lines with the `extend` statement - now we've turned a script with room for only two facial expressions into a script with the potential for seven! This will immediately make Natsuki look way more dynamic and exciting: and more importantly, human!
 
+Now we have a basic structure, we should look at introducing some tags to help us with controlling the pacing of the dialogue! Currently, any extended lines would be seen immediately - rendering the use of `extend` much less effective. Let's add some **wait** (`{w=X}`) and **no-wait** (`{nw}`) tags!
 
+`n "I don't know about you...{w=1}{nw}"`  
+`extend " but I feel like we're finally getting somewhere!"`  
+`n "Isn't that awesome?"`  
+`n "Now you can write like a pro too!"`  
+`n "Well...{w=1.25}{nw}"`  
+`extend " almost."`  
+`n "Ehehe."`  
+
+Now, Natsuki will pause appropriately on the first and fifth lines before continuing her statements: much better!
+
+We can also look at adding some extra tags for emphasis: Natsuki is a little impatient and hot-headed, so perhaps we should have her exaggerate some words that mark this trait:
+
+`n "I don't know about you...{w=1}{nw}"`  
+`extend " but I feel like we're {i}finally{/i} getting somewhere!"`  
+`n "Isn't that awesome?"`  
+`n "Now you can write like a pro too!"`  
+`n "Well...{w=1.25}{nw}"`  
+`extend " {i}almost{/i}."`  
+`n "Ehehe."` 
+
+By italicizing "finally", we make Natsuki sound like she's more relieved at the player - while the emphasis on "almost" helps stress that she was teasing the player. It's all coming together!
+
+Now, the issue is that Natsuki won't change expression at all here as she talks. That's because we need to add the next big thing - spritecodes!
+
+It's usually best to save spritecodes till last, so you don't have to go back and forth adjusting/replacing these codes as you tweak the writing and get a more final picture for your dialogue.
 
 ***
 
