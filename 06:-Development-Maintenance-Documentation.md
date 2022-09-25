@@ -99,13 +99,13 @@ Lastly, in this form, it would be quite dull to look at - with only two lines, N
 
 Let's start by breaking down those two long lines into something easier to digest. Remember, Natsuki is __not__ a character from whom we expect long monologues: she likes to keep things short and snappy. So that's exactly what we'll do!
 
-```n "I don't know about you..."
-extend " but I feel like we're finally getting somewhere!"
-n "Isn't that awesome?"
-n "Now you can write like a pro too!"
-n "Well..."
-extend " almost."
-n "Ehehe."```
+`n "I don't know about you..."`  
+`extend " but I feel like we're finally getting somewhere!"`  
+`n "Isn't that awesome?"`  
+`n "Now you can write like a pro too!"`  
+`n "Well..."`  
+`extend " almost."`  
+`n "Ehehe."`  
 
 Already, we are seeing a huge improvement: note how we split some lines with the `extend` statement - now we've turned a script with room for only two facial expressions into a script with the potential for seven! This will immediately make Natsuki look way more dynamic and exciting: and more importantly, human!
 
