@@ -76,10 +76,10 @@ These work exactly like making text italic/bold in something like Word; all we d
 `n 1nslemsbl "{i}I'm totally fine.{/i}"`
 `n 1fcswreansbl "{b}I'm totally fine!{/b}"`
 
-In these examples, the first line of dialogue would appear as:
-"_I'm totally fine._"
+In these examples, the first line of dialogue would appear as:  
+"_I'm totally fine._"  
 
-And the second would appear as:
+And the second would appear as:  
 "**I'm totally fine!**"
 
 Generally, we'd use italics to force the player's attention to a particular word, or a few words with a lower sense of urgency or emotion (like stressing a word in a statement, or to show disgust): meanwhile, we'd use bold to display a higher sense or urgency or emotion (like showing anger or frustration).
