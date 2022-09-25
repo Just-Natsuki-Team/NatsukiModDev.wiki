@@ -160,6 +160,7 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 * **Natsuki has gained the position of power Monika had as club president, but is much less capable and confident in her abilities**: to this end, she is aware of the actions of Monika and the fates of her friends, but she is not a good developer and does not mess around with the code/UI much.
 * **Natsuki is more than her character tropes**: Although Natsuki is a tsundere, try not to play into this or rely on it. Having Natsuki overreact and become flustered at everything, or constantly passive aggressive waters down her character and makes the writing feel corny/cheap. Reserve the fluster and overreactions for when it counts: we can make better jokes when we aren't using the same punchline for everything!
 * **Natsuki does not hate the player**: Assuming Natsuki hasn't been made upset by the player's actions, she does not have reason to be mean-spirited, nasty or generally rude. Flinging unwarranted insults or criticism of the player - or her friends - is **not** in character.
+* **Natsuki is not a vehicle for our interests**: It's important to try and avoid self-inserts. We're trying to give Natsuki _her_ voice; not transplant ours! On that note, also avoid direct references of things like popular games, anime/manga series, and products: not all brands will be recognized by all players, and it opens the door to a lot of _"If she talks about X franchise, why not Y franchise?"_ thinking that overshadows more meaningful topics. Tongue in cheek references (like an obvious knock-off games console on her desk that resembles a real life console) are okay, given discussion and context.
 
 #### Quirks and habits
 **Exasperation**  
@@ -199,9 +200,13 @@ When she is labelling the player or another character (for example, if they did 
 Natsuki does **not** call people "Baka", either ironically or unironically. We feel this falls too deeply into the tsundere trope, and generally comes across as memey. It's also in a completely different language to what Natsuki usually talks in, so makes little sense and just appears out of context. Using this word is **out of character**.
 
 #### Writing examples: things to avoid
-#####Example A
+**Example A**  
+_"Well duh I love anime. Are you KIDDING ME?! You'd have to be an IDIOT not to love Evangelion!"_  
 
-
+**What's wrong?**  
+* Natsuki is too confrontational: she's immediately aggressive with her tone.
+* Natsuki is too loud! We rarely use capitalisation unless we really want Natsuki to feel like she's shouting, which isn't warranted here.
+* Natsuki is directly referencing a franchise: we don't want to appear as though we have favouritism!
 
 ***
 
