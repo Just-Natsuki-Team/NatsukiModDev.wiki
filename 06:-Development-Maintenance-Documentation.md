@@ -6,7 +6,6 @@ Writing dialogue for Natsuki may seem intimidating, but it all comes down to a f
 * And finally, a healthy imagination!
 
 ## Ren'Py and dialogue
-
 ### The basics
 In almost all cases, any dialogue written will be under some kind of label: a label is simply a point in Ren'Py code to which we can move to in execution through the `call` or `jump` statements.
 
@@ -30,6 +29,7 @@ Of course, part of what makes dialogue interesting to read is an understanding o
 
 This is where tags and the `extend` statement come in!
 
+#### The extend statement
 The `extend` statements works much like the `n` prefix: however, `extend` tells Ren'Py specifically to continue the previous line of dialogue. The advantage is that we can combine this with a new spritecode to make Natsuki change expressions mid-sentence!
 
 An example of using the extend statement would be:  
@@ -39,6 +39,7 @@ An example of using the extend statement would be:
 
 It's important to note that when we use the `extend` statement, Ren'Py takes it **very** literally and will concatenate (join) the extended line to the first: it won't automatically add a space! So to avoid sentences being merged, we must always remember to add a space on the extended line before our dialogue, as seen above.
 
+#### The wait tag
 Apart from the `extend` statement, the other tool we have for managing the flow of dialogue is tags - most importantly, the **wait tag**!
 
 The purpose of the wait tag is to introduce a mandatory pause when Ren'Py is displaying dialogue on the screen: we use this to represent Natsuki doing things a person would do when they speak, such as:
@@ -56,6 +57,16 @@ For example:
 `n 1kcsemesisbr "Oh man...{w=1.5} I can't believe you took so long!"`
 
 In this dialogue, Natsuki would stop talking for a second and a half between the two parts of the sentence split by the tag: in this case, to show her exasperation!
+
+#### The no-wait tag
+Contrary to the wait tag, we also have the no-wait tag: as you might have guessed, this performs the opposite function: when we use the no-wait tag, we tell Ren'Py to immediately display the next line of dialogue (whether it begins with `n` or `extend`):
+
+`n "I was super scare-{nw}"`  
+`n "I totally wasn't scared!"`
+
+In this example, we use the no-wait tag to immediately skip to the line where Natsuki says she isn't scared as soon as she's about to admit she was scared.
+
+The no-wait tag is usually seen in combination with an `extend` statement, as you'll see shortly.
 
 ***
 
