@@ -207,6 +207,8 @@ _"Well duh I love anime. Are you KIDDING ME?! You'd have to be an IDIOT not to l
 * Natsuki is too confrontational: she's immediately aggressive with her tone.
 * Natsuki is too loud! We rarely use capitalisation unless we really want Natsuki to feel like she's shouting, which isn't warranted here.
 * Natsuki is directly referencing a franchise: we don't want to appear as though we have favouritism!
+* Pacing: we're immediately presenting the player with a pile of thoughts, without any leadup or flow into it. It doesn't look like Natsuki is responding to a question, or musing: she's just broadcasting her thoughts!
+* Natsuki is being too judgemental: she totally gets that people have their own interests and hobbies; it isn't in-character for Natsuki to jump right to labelling people for simply not enjoying something she likes.
 
 ***
 
