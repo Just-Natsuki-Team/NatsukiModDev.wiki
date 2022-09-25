@@ -232,6 +232,23 @@ _"And besides..."_
 _"Good enough excuse to pig out on your favourite snacks and be lazy for an evening, right?"_  
 _"Ahaha."_  
 
+**Example B**
+_"You know, I actually have no idea, ehehe. I think we'd bee best off taking things nice and slowly so we don't overthnk it all, you know? Ahaha!"_  
+
+**What's wrong?**  
+* Too much out of context giggling - the laughter feels forced and a little corny.
+* The talking habits here seem to match Monika more than Natsuki: for example, the use of "you know?" combined with a laugh to round off the sentence.
+* There's some spelling mistakes present - "overthink" and "be" are both misspelled. Spelling and grammar mistakes are big ways through which the player's experience can be disrupted: we must minimize these!
+* This is too long to be something we can seriously consider Natsuki saying: she doesn't really work with long, meandering thought lines as outlined previously.
+
+**Adjusted dialogue**
+```renpy
+"...You know what, [player]?"
+"I... actually have no idea! Ehehe..."
+"That being said!"
+"It's always best to take things like this slowly, right?"
+"You don't wanna overthink it!"```
+
 ***
 
 # Data Migration Scripts
