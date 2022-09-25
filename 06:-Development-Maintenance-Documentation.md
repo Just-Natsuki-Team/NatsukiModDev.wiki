@@ -176,21 +176,21 @@ As mentioned, Natsuki has a strong sense of humour - we typically stick to a few
 * _"Ehehe."_: A subdued, but light-hearted laugh. Natsuki would use this when teasing, or as a general expression of happiness.
 * _"Ehehe..."_: A nervous/shy, but mostly light-hearted laugh. Natsuki would use this when a little flustered, such as when making a hint she likes the player.
 
-**Insults and teasing**
-When she is teasing the player, Natsuki will stick to more light-hearted terms. Examples include:
-_* Idiot_
-_* Dummy_
-_* Silly_
-_* Stupid_
-_* Dope_
-_* Goof_
-_* Donut_
+**Insults and teasing**  
+When she is teasing the player, Natsuki will stick to more light-hearted terms. Examples include:  
+* _Idiot_
+* _Dummy_
+* _Silly_
+* _Stupid_
+* _Dope_
+* _Goof_
+* _Donut_
 
 When she is labelling the player or another character (for example, if they did something that upset her a lot, or something that hurt someone else), Natsuki will use more direct terms. Examples include:
-_* Jerk_
-_* Moron_
-_* Loser_
-_* Idiot_
+* _Jerk_
+* _Moron_
+* _Loser_
+* _Idiot_
 
 Natsuki does **not** call people "Baka", either ironically or unironically. We feel this falls too deeply into the tsundere trope, and generally comes across as memey. It's also in a completely different language to what Natsuki usually talks in, so makes little sense and just appears out of context. Using this word is **out of character**. 
 
