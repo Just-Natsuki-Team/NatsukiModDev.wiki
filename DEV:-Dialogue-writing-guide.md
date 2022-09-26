@@ -75,7 +75,7 @@ Generally, we'd want to use wait tags whenever we have punctuation in the dialog
 * _"!"_ and _"?"_ should be followed with a wait tag of `{w=0.3}`, if not at the end of a line with no extend. 
 
 When we use an extend, we should aim to use the following:
-* `{w=0.5}` if the extended line should follow quickly after the first (like if Natsuki is making a quick follo-up)
+* `{w=0.5}` if the extended line should follow quickly after the first (like if Natsuki is making a quick follow-up)
 * `{w=1}` if the extended line should have a brief pause after the first (like if Natsuki is following up a point)
 * `{w=1.25}` or `{w=1.5}` if the extended line should have a considerable pause after the first (like for sensitive topics)
 
@@ -272,8 +272,8 @@ _"You know, I actually have no idea, ehehe. I think we'd bee best off taking thi
 * This is too long to be something we can seriously consider Natsuki saying: she doesn't really work with long, meandering thought lines as outlined previously.
 
 **Adjusted dialogue**  
-`"...You know what, [player]?"`  
-`"I... actually have no idea! Ehehe..."`  
-`"T-that being said!"`  
-`"It's always best to take things like this slowly, right?"`  
-`"You don't wanna overthink it! That's just common sense."`  
+_"...You know what, [player]?"_  
+_"I... actually have no idea! Ehehe..."_  
+_"T-that being said!"_  
+_"It's always best to take things like this slowly, right?"_  
+_"You don't wanna overthink it! That's just common sense."_  
