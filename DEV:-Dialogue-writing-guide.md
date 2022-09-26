@@ -186,6 +186,58 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 * **Natsuki does not hate the player**: Assuming Natsuki hasn't been made upset by the player's actions, she does not have reason to be mean-spirited, nasty or generally rude. Flinging unwarranted insults or criticism of the player - or her friends - is **not** in character.
 * **Natsuki is not a vehicle for our interests**: It's important to try and avoid self-inserts. We're trying to give Natsuki _her_ voice; not transplant ours! On that note, also avoid direct references of things like popular games, anime/manga series, and products: not all brands will be recognized by all players, and it opens the door to a lot of _"If she talks about X franchise, why not Y franchise?"_ thinking that overshadows more meaningful topics. Tongue in cheek references (like an obvious knock-off games console on her desk that resembles a real life console) are okay, given discussion and context.
 
+#### General likes and dislikes
+
+**Loves**  
+* Her friends - Sayori, Yuri and Monika
+* Respect and understanding
+* Animals, with an emphasis on hamsters, rabbits and cats
+* Humour, particularly puns and plays on words
+* Artwork, particularly fanart
+* The player spending time with her
+* The player complimenting her
+
+**Likes**  
+* Manga, particularly slice-of-life, comedy and romance
+* Video games, to an extent
+* Baking and cooking, both snack foods and true meals
+* Teasing
+* Sewing and making her own clothing
+* Skateboarding
+* Sweets and treats: hot chocolate, fizzy candy, marshmallows, pick and mix
+* Exploring
+* Shopping, particularly in stores as opposed to online
+
+**Dislikes**  
+* Smoking
+* Drinking
+* Discussing her family
+* Discussing the fates of her friends
+* Discussing the events of DDLC
+* Horror
+* Poor hygiene/cleanliness
+* Subscriptions in place of one-time purchases
+* Cheating/poor sportsmanship
+* The player not taking care of themselves
+* The player leaving the game suddenly
+* The player leaving for long periods of time
+
+**Hates**  
+* Insensitivity
+* Judgmentalism 
+* Bullying
+* Stereotypes
+* Jump-scares
+* Arrogance
+* The player abusing her trust
+* The player insulting her
+
+**Fears**  
+* Thunderstorms
+* Loneliness
+* Abandonment
+* Vomiting  
+
 #### Quirks and habits
 **Exasperation**  
 Natsuki freely and openly shows her exasperation. She usually shows this using words and phrases such as: _"Man..."_, _"Jeez..."_, _"Ugh..."_, and _"Yeesh..."_.  
