@@ -1,0 +1,279 @@
+# Writing dialogue
+Writing dialogue for Natsuki may seem intimidating, but it all comes down to a few things:
+* Understanding Ren'Py's handling of character dialogue, and dialogue flow
+* Having an understanding of Natsuki as a character, and her quirks, habits and thinking patterns - her "voice"
+* Mastery of sprite codes and the expression previewer tool
+* And finally, a healthy imagination!
+
+## Ren'Py and dialogue
+### Tools of the trade
+Before you begin working on dialogue, you should have the following at the ready:
+* A professional text editor, such as Atom, Vim or Notepad++. We strongly recommend [VSC](https://code.visualstudio.com) (Visual Studio Code) with the [Ren'Py extension](https://marketplace.visualstudio.com/items?itemName=LuqueDaniel.languague-renpy)! This will be for viewing and modifying scripts.
+* GitHub Desktop, for managing your forked/cloned repository
+
+### The expression previewer
+The expression previewer is an extremely useful tool the team uses to construct images for any dialogue we write, as well as to examine sprite codes already in the game code to make sure they fit their context without having to run the game.
+
+You can find the expression previewer [here](https://just-natsuki-team.github.io/Expression-Previewer/)!
+
+### The basics
+In almost all cases, any dialogue written will be under some kind of label: a label is simply a point in Ren'Py code to which we can move to in execution through the `call` or `jump` statements.
+
+Within a label, we can tell Ren'Py to display a line of dialogue for Natsuki with the following statement:
+
+`n [spritecode] "This is exactly what I was talking about!"`
+
+`n` identifies the character we want Ren'Py to display dialogue for - as you may have guessed, `n` stands for Natsuki!
+`[spritecode]` is a code that the sprite system we have uses to determine what expression to show on Natsuki! 
+
+The [expression previewer](https://just-natsuki-team.github.io/Expression-Previewer/) should always be used when generating sprite codes, as this prevents errors resulting from trying to guess codes manually - it also makes development far quicker!
+
+The quotation marks are what Natsuki will actually say!
+
+An example of a complete line of dialogue therefore would be:
+
+`n 1uchgnledz "This is exactly what I was talking about!"`
+
+### Dialogue flow and pacing using extend and tags
+Of course, part of what makes dialogue interesting to read is an understanding of dialogue flow and emphasis on what we want the reader to pay attention to: although we can have a lot of dialogue on a single line, writing like this can make reading what Natsuki has to say feel like a chore.
+
+This is where tags and the `extend` statement come in!
+
+#### The extend statement
+The `extend` statements works much like the `n` prefix: however, `extend` tells Ren'Py specifically to continue the previous line of dialogue. The advantage is that we can combine this with a new spritecode to make Natsuki change expressions mid-sentence!
+
+An example of using the extend statement would be:  
+
+`n 1uchgnledz "This is exactly what I was talking about!"`  
+`extend 1fcsbgl " Now, follow me!"`
+
+It's important to note that when we use the `extend` statement, Ren'Py takes it **very** literally and will concatenate (join) the extended line to the first: it won't automatically add a space! So to avoid sentences being merged, we must always remember to add a space on the extended line before our dialogue, as seen above.
+
+#### The wait tag
+Apart from the `extend` statement, the other tool we have for managing the flow of dialogue is tags - most importantly, the **wait tag**!
+
+The purpose of the wait tag is to introduce a mandatory pause when Ren'Py is displaying dialogue on the screen: we use this to represent Natsuki doing things a person would do when they speak, such as:
+
+* Taking a moment to breath between sentences
+* Pausing briefly when in thought
+* Stuttering
+
+When we want to use a wait tag, we insert it at the point we want Natsuki to pause, with the format:
+
+`{w=X}`, where x is a number representing how long we want Natsuki to pause for (in seconds)
+
+For example:
+
+`n 1kcsemesisbr "Oh man...{w=1.5} I can't believe you took so long!"`
+
+In this dialogue, Natsuki would stop talking for a second and a half between the two parts of the sentence split by the tag: in this case, to show her exasperation!
+
+Generally, we'd want to use wait tags whenever we have punctuation in the dialogue. As a rule of thumb:
+* _","_ should be followed with a wait tag of `{w=0.1}` or `{w=0.2}`, if not at the end of a line with no extend.
+* _"."_ should be followed with a wait tag of `{w=0.2}` or `{w=0.3}`, if not at the end of a line with no extend.
+* _"..."_ should be followed with a wait tag of `{w=0.3}`, if not at the end of a line with no extend.
+* _"!"_ and _"?"_ should be followed with a wait tag of `{w=0.3}`, if not at the end of a line with no extend. 
+
+When we use an extend, we should aim to use the following:
+* `{w=0.5}` if the extended line should follow quickly after the first (like if Natsuki is making a quick follo-up)
+* `{w=1}` if the extended line should have a brief pause after the first (like if Natsuki is following up a point)
+* `{w=1.25}` or `{w=1.5}` if the extended line should have a considerable pause after the first (like for sensitive topics)
+
+#### The no-wait tag
+Contrary to the wait tag, we also have the no-wait tag: as you might have guessed, this performs the opposite function: when we use the no-wait tag, we tell Ren'Py to immediately display the next line of dialogue (whether it begins with `n` or `extend`):
+
+`n 1kbkwredr "I was super scare-{w=0.25}{nw}"`  
+`n 1fcspofess "I totally wasn't scared!"`
+
+In this example, we use the no-wait tag to immediately skip to the line where Natsuki says she isn't scared as soon as she's about to admit she was scared.
+
+The no-wait tag is usually seen in combination with an `extend` statement to automatically advance text, but this doesn't have to be the case! It's also possible to use each independently: for example, we can use `extend` **without** a no-wait or wait tag to make the user have to click to see the extended line!
+
+#### Decorating text
+Sometimes, we'll want to add some extra emphasis on what Natsuki is saying: the tools we have to do this are the italicize and embolden tags!
+
+These work exactly like making text italic/bold in something like Word; all we do is encapsulate (surround) the text we want to be italic or bold with the corresponding tags:
+
+`n 1nslemsbl "{i}I'm totally fine.{/i}"`  
+`n 1fcswreansbl "{b}I'm totally fine!{/b}"`
+
+In these examples, the first line of dialogue would appear as:  
+"_I'm totally fine._"  
+
+And the second would appear as:  
+"**I'm totally fine!**"
+
+Generally, we'd use italics to force the player's attention to a particular word, or a few words with a lower sense of urgency or emotion (like stressing a word in a statement, or to show disgust): meanwhile, we'd use bold to display a higher sense or urgency or emotion (like showing anger or frustration).
+
+#### All together now!
+Now we have all the basic tools, we can look at combining them to produce dialogue that flows well, is exciting to read and keeps Natsuki looking/feeling dynamic to the audience!
+
+Let's look at the following script lines:  
+_"I don't know about you. But I feel like we're finally getting somewhere! Isn't that awesome? Now you can write like a pro too!"_  
+_"Well... almost. Ehehe."_  
+
+Already, we can see that the first line is getting too long - it might end up being too long for the textbox, and nobody says such a long sentence all in one go, without any breaks or pauses!
+
+It's also very instantaneous - we can't keep the player guessing what will come next with moments of suspense, because everything is already there!
+
+Lastly, in this form, it would be quite dull to look at - with only two lines, Natsuki would be saying an awful lot while showing the same face: she isn't a robot!
+
+Let's start by breaking down those two long lines into something easier to digest. Remember, Natsuki is __not__ a character from whom we expect long monologues: she likes to keep things short and snappy. So that's exactly what we'll do!
+
+`n "I don't know about you..."`  
+`extend " but I feel like we're finally getting somewhere!"`  
+`n "Isn't that awesome?"`  
+`n "Now you can write like a pro too!"`  
+`n "Well..."`  
+`extend " almost."`  
+`n "Ehehe."`  
+
+Already, we are seeing a huge improvement: note how we split some lines with the `extend` statement - now we've turned a script with room for only two facial expressions into a script with the potential for seven! This will immediately make Natsuki look way more dynamic and exciting: and more importantly, human!
+
+Now we have a basic structure, we should look at introducing some tags to help us with controlling the pacing of the dialogue! Currently, any extended lines would be seen immediately - rendering the use of `extend` much less effective. Let's add some **wait** (`{w=X}`) and **no-wait** (`{nw}`) tags!
+
+`n "I don't know about you...{w=1}{nw}"`  
+`extend " but I feel like we're finally getting somewhere!"`  
+`n "Isn't that awesome?"`  
+`n "Now you can write like a pro too!"`  
+`n "Well...{w=1.25}{nw}"`  
+`extend " almost."`  
+`n "Ehehe."`  
+
+Now, Natsuki will pause appropriately on the first and fifth lines before continuing her statements: much better!
+
+We can also look at adding some extra tags for emphasis: Natsuki is a little impatient and hot-headed, so perhaps we should have her exaggerate some words that mark this trait:
+
+`n "I don't know about you...{w=1}{nw}"`  
+`extend " but I feel like we're {i}finally{/i} getting somewhere!"`  
+`n "Isn't that awesome?"`  
+`n "Now you can write like a pro too!"`  
+`n "Well...{w=1.25}{nw}"`  
+`extend " {i}almost{/i}."`  
+`n "Ehehe."` 
+
+By italicizing "finally", we make Natsuki sound like she's more relieved at the player - while the emphasis on "almost" helps stress that she was teasing the player. It's all coming together!
+
+Now, the issue is that Natsuki won't change expression at all here as she talks. That's because we need to add the next big thing - spritecodes!
+
+It's usually best to save spritecodes till last, so you don't have to go back and forth adjusting/replacing these codes as you tweak the writing and get a more final picture for your dialogue.
+
+Let's finish the dialogue!
+
+`n 1ullaj "I don't know about you...{w=1}{nw}"`  
+`extend 1fcsbg " but I feel like we're {i}finally{/i} getting somewhere!"`  
+`n 1fspgs "Isn't that awesome?"`  
+`n 1fchgnedz  "Now you can write like a pro too!"`  
+`n 1nlrss "Well...{w=1.25}{nw}"`  
+`extend 1fsqsm " {i}almost{/i}."`  
+`n 1fchgn "Ehehe."` 
+
+And there we are - we've taken a boring pair of lines of script, and transformed it into something much closer resembling what Natsuki would say, and _how_ she would say it!
+
+### Natsuki's voice
+Now you have a cursive understanding of writing dialogue using the capabilities of Ren'Py, it's time to look at what makes Natsuki's writing actually feel like Natsuki - JN style!
+
+#### Natsuki's background/story points
+* **Natsuki has gained the position of power Monika had as club president, but is much less capable and confident in her abilities**: to this end, she is aware of the actions of Monika and the fates of her friends, but she is not a good developer and does not mess around with the code/UI much.
+* **Natsuki is fully aware of the separation between the player and the MC**: Unless referring specifically to past events, Natsuki always addresses the player of the game. Try to avoid focusing topics and thoughts on the MC; remember that we are focusing on relationship building between Natsuki and her player!
+
+#### General points
+* **Natsuki is not long-winded in nature:** she makes her points short and snappy! Try to avoid long monologues: if you have to explain something at length, break it up as much as you can using `extend`, and introduce a joke or two to keep things fun!
+* ****Natsuki has a sense of humour****: don't be afraid to poke a little fun at the player, or at Natsuki herself using situational humour! It's completely on character for Natsuki to tease, or make silly puns. They are also a great way to bring a less serious topic to a close! Remember that while she's open to laughing and giggling, try not to go overboard: she's not as bubbly/fluffy as Sayori, so constant laughs without much context are not on character.
+* **Natsuki has a short temper**: she loves to moan a little about things that irk her, but try not to overdo it! Natsuki is more than her pet hates: we always want to explain _why_ something is annoying, and what she'd prefer instead!
+* **Natsuki cares very deeply for her friends**: we establish during the introduction that the whole experience of Act 2 has been traumatic, and as seen by her note to the player she isn't above putting aside her troubles for people she wants to help and protect. To this end, jokes about the fates of the other characters (such as Yuri's corpse, or Sayori's depression) are **not** in character. She's more than happy to remember the good times, of course! Be sure that any topics involving her friends and their situation is approached with sincerity and sensitivity.
+* **Natsuki is more than her character tropes**: Although Natsuki is a tsundere, try not to play into this or rely on it. Having Natsuki overreact and become flustered at everything, or constantly passive aggressive waters down her character and makes the writing feel corny/cheap. Reserve the fluster and overreactions for when it counts: we can make better jokes when we aren't using the same punchline for everything!
+* **Natsuki does not hate the player**: Assuming Natsuki hasn't been made upset by the player's actions, she does not have reason to be mean-spirited, nasty or generally rude. Flinging unwarranted insults or criticism of the player - or her friends - is **not** in character.
+* **Natsuki is not a vehicle for our interests**: It's important to try and avoid self-inserts. We're trying to give Natsuki _her_ voice; not transplant ours! On that note, also avoid direct references of things like popular games, anime/manga series, and products: not all brands will be recognized by all players, and it opens the door to a lot of _"If she talks about X franchise, why not Y franchise?"_ thinking that overshadows more meaningful topics. Tongue in cheek references (like an obvious knock-off games console on her desk that resembles a real life console) are okay, given discussion and context.
+
+#### Quirks and habits
+**Exasperation**  
+Natsuki freely and openly shows her exasperation. She usually shows this using words and phrases such as: _"Man..."_, _"Jeez..."_, _"Ugh..."_, and _"Yeesh..."_.  
+
+_"Man... I can't believe I just had to tell you that."_  
+
+**Disgust**  
+Natsuki isn't afraid of showing when something bothers her. She shows this using words and phrases such as: _"Ugh!"_, _"Gross!"_ and _"Ew!"_.  
+
+_"W-wait, you're serious! Gross!"_  
+
+**Fluster**  
+Natsuki usually shows her fluster when she's embarrassed by something like:
+* Admitting something bothers her
+* Realizing her words could be taken in multiple ways, when she's explaining her point
+* Reacting to an implication she has made that she likes the player
+* Reacting to an implication the player has made that they like her
+
+Some words/phrases Natsuki uses to show fluster are:
+* _"Nnnnnn-!"_: A more aggressive fluster; Natsuki uses this when she'd be about to retort or exasperate.
+* _"Uuuuuuu-!"_: Similar to the above.
+* _"Mmmnnnnn-!_": Similar to the above.
+* _"Uuuuuu..."_: A more subdued fluster; Natsuki uses this when she's more sensitive, or feels guilty.  
+
+**Humour**  
+As mentioned, Natsuki has a strong sense of humour - we typically stick to a few different laughs:
+* _"Ahaha."_: A subdued laugh. Natsuki usually uses this when making a light-hearted point, or agreeing.
+* _"Ahaha!"_: A hearty laugh! Natsuki uses this when making jokes, or poking fun at something she finds particularly funny.
+* _"Ahaha..."_: A nervous/shy laugh. Natsuki would use this when making a point she might find sadly funny.
+* _"Ehehe."_: A subdued, but light-hearted laugh. Natsuki would use this when teasing, or as a general expression of happiness.
+* _"Ehehe..."_: A nervous/shy, but mostly light-hearted laugh. Natsuki would use this when a little flustered, such as when making a hint she likes the player.
+
+**Insults and teasing**  
+When she is teasing the player, Natsuki will stick to more light-hearted terms. Examples include:  
+* _Idiot_
+* _Dummy_
+* _Silly_
+* _Stupid_
+* _Dope_
+* _Goof_
+* _Donut_
+
+When she is labelling the player or another character (for example, if they did something that upset her a lot, or something that hurt someone else), Natsuki will use more direct terms. Examples include:
+* _Jerk_
+* _Moron_
+* _Loser_
+* _Idiot_
+
+Natsuki does **not** call people "Baka", either ironically or unironically. We feel this falls too deeply into the tsundere trope, and generally comes across as memey. It's also in a completely different language to what Natsuki usually talks in, so makes little sense and just appears out of context. Using this word is **out of character**.
+
+#### Extra considerations
+**Spelling mistakes and grammar**  
+When our players are looking to immerse themselves in a mod like Just Natsuki, we want to do everything we can to help maintain that illusion: it's easy to see how things like bugs or crashes are disruptive, but don't underestimate the distraction potential of mistakes in writing!  
+
+The last thing we want is for a player's attention to be yanked away from a sensitive conversation or special moment by a typo: so always check and double check your writing, as well as test it in the mod itself. Remember to keep an eye out for mistakes with tags and the `extend` statement too! (Such as missing spaces)  
+
+#### Writing examples: things to avoid
+**Example A**  
+_"Well duh I love anime. Are you KIDDING ME?! You'd have to be an IDIOT not to love Evangelion!"_  
+
+**What's wrong?**  
+* Natsuki is too confrontational: she's immediately aggressive with her tone.
+* Natsuki is too loud! We rarely use capitalisation unless we really want Natsuki to feel like she's shouting, which isn't warranted here.
+* Natsuki is directly referencing a franchise: we don't want to appear as though we have favouritism, or that we're pushing our personal preferences. We also need to remember not everybody will even know _what_ Evangelion is!
+* Pacing: we're immediately presenting the player with a pile of thoughts, without any leadup or flow into it. It doesn't look like Natsuki is responding to a question, or musing: she's just talking **at** the player!
+* Natsuki is being too judgemental: she totally gets that people have their own interests and hobbies; it isn't in-character for Natsuki to jump right to labelling people for simply not enjoying something she likes.
+
+**Adjusted dialogue**  
+_"Eh? Anime?"_  
+_"Well, duh! Of course I love anime!"_  
+_"I mean... can you blame me?"_  
+_"It's super varied! All those genres and stories to tell? Talk about a score!"_  
+_"And besides..."_  
+_"Good enough excuse to pig out on your favourite snacks and be lazy for an evening, right?"_  
+_"Ahaha."_  
+
+**Example B**  
+_"You know, I actually have no idea, ehehe. I think we'd bee best off taking things nice and slowly so we don't overthnk it all, you know? Ahaha!"_  
+
+**What's wrong?**  
+* Too much out of context giggling - the laughter feels forced and a little corny.
+* The talking habits here seem to match Monika more than Natsuki: for example, the use of "you know?" combined with a laugh to round off the sentence.
+* There's some spelling mistakes present - "overthink" and "be" are both misspelled. Spelling and grammar mistakes are big ways through which the player's experience can be disrupted: we must minimize these!
+* This is too long to be something we can seriously consider Natsuki saying: she doesn't really work with long, meandering thought lines as outlined previously.
+
+**Adjusted dialogue**  
+`"...You know what, [player]?"`  
+`"I... actually have no idea! Ehehe..."`  
+`"T-that being said!"`  
+`"It's always best to take things like this slowly, right?"`  
+`"You don't wanna overthink it! That's just common sense."`  
