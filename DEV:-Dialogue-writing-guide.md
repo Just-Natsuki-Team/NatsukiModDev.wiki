@@ -186,7 +186,7 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 * **Natsuki does not hate the player**: Assuming Natsuki hasn't been made upset by the player's actions, she does not have reason to be mean-spirited, nasty or generally rude. Flinging unwarranted insults or criticism of the player - or her friends - is **not** in character.
 * **Natsuki is not a vehicle for our interests**: It's important to try and avoid self-inserts. We're trying to give Natsuki _her_ voice; not transplant ours! On that note, also avoid direct references of things like popular games, anime/manga series, and products: not all brands will be recognized by all players, and it opens the door to a lot of _"If she talks about X franchise, why not Y franchise?"_ thinking that overshadows more meaningful topics. Tongue in cheek references (like an obvious knock-off games console on her desk that resembles a real life console) are okay, given discussion and context.
 
-#### General likes and dislikes
+#### General likes and dislikes (not exhaustive)
 
 **Loves**  
 * Her friends - Sayori, Yuri and Monika
@@ -207,6 +207,7 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 * Sweets and treats: hot chocolate, fizzy candy, marshmallows, pick and mix
 * Exploring
 * Shopping, particularly in stores as opposed to online
+* Soft toys and plushies
 
 **Dislikes**  
 * Smoking
