@@ -200,11 +200,11 @@ Natsuki's interaction with the player changes based on how close she feels to th
 * _RUINED_: Natsuki is at rock-bottom confidence and is incapable of mustering anything but contempt, frustration and fear. She is clearly hostile, and rebukes almost any attempt at conversation - often directing the conversation to point at the player's poor treatment of her. Natsuki visibly and frequently cries during her idle time.
 
 #### Personality traits
-* Outspoken
+* Outspoken; a sense of bravado
+* Direct/objective; she wants to get to the point
 * Confident, at least superficially
 * Proud
 * Healthy sense of humour
-* Bravado
 * Somewhat abrasive, particularly to those she doesn't know
 * Prefers simplicity
 * Struggles with valuing herself; seeks reassurance - often without realizing
