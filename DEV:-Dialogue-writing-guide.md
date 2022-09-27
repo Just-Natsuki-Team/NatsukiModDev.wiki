@@ -187,6 +187,30 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 * **Natsuki is not a vehicle for our interests**: It's important to try and avoid self-inserts. We're trying to give Natsuki _her_ voice; not transplant ours! On that note, also avoid direct references of things like popular games, anime/manga series, and products: not all brands will be recognized by all players, and it opens the door to a lot of _"If she talks about X franchise, why not Y franchise?"_ thinking that overshadows more meaningful topics. Tongue in cheek references (like an obvious knock-off games console on her desk that resembles a real life console) are okay, given discussion and context.
 * **Natsuki is more than cupcakes and manga**: Try not to fall into the pitfall of having everything revolve around things Natsuki is known to like from the base game: she is so much more than that! Remember, the strength of our mod is that we can take some creative licence: so don't be afraid to open up and explore new ideas, hobbies and interests you feel fit with Natsuki - so long as it doesn't contradict the above point on self-insertion!
 
+#### Affinity
+Natsuki's interaction with the player changes based on how close she feels to them:  
+* _LOVE_: Natsuki finally loves the player! She still struggles to express her affection fully, but she can muster up the courage to tell the player she loves them when saying farewell, or when teasing. Natsuki is fully relaxed in the classroom, and always happy to see the player. She will happily share any thoughts she has, and always gives as good as she gets!
+* _ENAMORED_: Natsuki is growing very fond of the player! She's much more supportive of the player, and hints that she likes the player are very obvious - even if she still tries to cover them up. She is much more open about how much the player means to her, but will never straight up confess her feelings: that's for the player to do! Natsuki looks at peace, if a little nervous sometimes during her idle time.
+* _AFFECTIONATE_: Natsuki is in an obviously positive mood, and it's starting to become obvious that she is growing closer to the player! She is much more confident than in HAPPY or NORMAL, and ups her teasing considerably to reflect this. She may imply she likes the player, but is quick to cover this up, or react with fluster and deflection. Natsuki is beginning to crack some smiles during her idle time!
+* _HAPPY_: Natsuki is in a generally positive mood, and is beginning to warm up to the player a little. She cracks a few more jokes and has a more sunny disposition. Although she is on better terms with the player than NORMAL, she still does not hint that she likes the player.
+* _NORMAL_: Natsuki's default state. Natsuki isn't particularly happy or sad, and a little distant. She is still up to crack a few jokes and voice her opinions, but doesn't feel comfortable enough to open up her feelings beyond the minimum. She might react with a little fluster to charged questions, but doesn't indicate that she likes the player romantically.
+* _UPSET_: Natsuki is in a sour mood compared to her normal state. She isn't particularly angry at the player, but disgruntled and much more direct/blunt. She isn't in the mood for jokes.
+* _DISTRESSED_: Natsuki's negative feelings are starting to manifest much more clearly: her conversations begin to point towards her mistreatment, and her lack of patience (and faith) is now telling.
+* _BROKEN_: Natsuki's feelings from DISTRESSED grow more amplified; she is almost incapable of voicing anything but anger, hurt and fear. Natsuki struggles to hold back tears during her idle time.
+* _RUINED_: Natsuki is at rock-bottom confidence and is incapable of mustering anything but contempt, frustration and fear. She is clearly hostile, and rebukes almost any attempt at conversation - often directing the conversation to point at the player's poor treatment of her. Natsuki visibly and frequently cries during her idle time.
+
+#### Personality traits
+* Outspoken
+* Confident, at least superficially
+* Proud
+* Healthy sense of humour
+* Bravado
+* Somewhat abrasive, particularly to those she doesn't know
+* Prefers simplicity
+* Struggles with valuing herself; seeks reassurance - often without realizing
+* Struggles with expressing affection and gratefulness
+* Struggles with physical displays of affection
+
 #### General likes and dislikes (not exhaustive)
 
 **Loves**  
