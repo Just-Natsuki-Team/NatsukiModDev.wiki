@@ -215,9 +215,25 @@ Attempting to cheat at Snap will anger Natsuki and incur a cheating strike. Upon
 
 Just Natsuki features a dynamic weather system and day/night cycle: the classroom itself and weather outside will change based on player preferences, as well as the current time.
 
-If `Random Weather` is enabled under the `Settings`, the weather outside will change randomly every hour. Otherwise, it will remain as the weather type it was last set as.
+If enabled and configured, weather may also change according to the player's location.
 
-### Outfits
+#### Weather settings
+
+- `Disabled`: The weather outside will not change, outside of day/night cycles.
+- `Random`: The weather outside will change randomly, based on how Natsuki feels about the player.
+- `Real-time`: The weather outside will change based on the player's location. This option is only available after Natsuki brings up her topic about setting up the weather.
+
+#### Unlocking real-time weather
+
+If Natsuki is at HAPPY or higher affinity, she may randomly bring up the prospect of having the weather in her world match the player's world, through the use of the OpenWeatherMap API.
+
+Once unlocked, this topic can be accessed via `Talk -> Tell me again about... -> Setup -> Setting up the weather`.
+
+Natsuki will guide the player through setting up the weather, using the OpenWeatherMap site, Google Maps and/or latitude and longitude questions, as well as troubleshooting.
+
+Please note that this feature requires an internet connection to function.
+
+### Custom outfits
 [top](#All-features)
 
 Just Natsuki features a dynamic outfit system: Natsuki will change her outfit based on the time of day, the day of the week and her affinity with the player, so long as the `Auto Change` option is enabled under the `Settings`.
