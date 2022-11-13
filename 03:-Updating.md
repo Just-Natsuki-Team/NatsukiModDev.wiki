@@ -1,8 +1,10 @@
+# Updating
+
 Please note that until automatic updates are implemented, any updates released must be installed manually.
 
 **Read the instructions carefully and follow the steps that apply to your current setup.**
 
-#### Updating from the BETA to a RELEASE (1.0.0 onwards)
+## Updating from the BETA to a RELEASE (1.0.0 onwards)
 
 *Use these instructions if you have a BETA version of JN you are updating to a RELEASE.*
 
@@ -18,7 +20,7 @@ Please note that until automatic updates are implemented, any updates released m
 10. From the release files, copy the `update` folder into your JN installation.
 11. Finally, launch `DDLC.exe`.
 
-#### Updating from the a RELEASE (1.0.0) onwards
+## Updating from the a RELEASE (1.0.0) onwards
 
 *Use these instructions if you have a RELEASE version of JN you are updating to a later version.*
 
