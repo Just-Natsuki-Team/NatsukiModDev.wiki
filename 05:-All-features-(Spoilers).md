@@ -74,12 +74,38 @@ The player may choose to apologize for force-quitting the game to recover some a
 
 Under some circumstances, force-quits are blocked: these include events, during menus and when the player is inputting text. This is intentional behaviour.
 
-### Notifications
+### Notifications and player activity
 [top](#All-features)
 
-Natsuki may alert the player when she has something to talk about: on Windows, she will flash the game window and play a notification sound. On Linux and OSX, she will just play a notification sound.
+Natsuki may alert the player when she has something to talk about: on Windows, she will flash the game window and play a notification sound. On Linux and OSX, she will just play a notification sound. Aditionally, Natsuki will also record player activity internally and randomly react to applications the player is using, based off their title/window name.
 
 Notifications may be toggled on/off under `Settings -> Notifications`.
+
+The activities recognized by Natsuki are as follows:
+- coding (Visual Studio, Notepad++, Atom, Brackets, Vim, Eclipse, GitHub Desktop, SourceTree)
+- discord (Discord app)
+- music_applications (Spotify, Groove, iTunes, Zune)
+- gaming (Steam, Origin, Battle.net)
+- youtube (YouTube website)
+- github_jn (Official JN GitHub homepage)
+- artwork (Clip Studio Paint, Photoshop, Kira, Gimp, Paint.NET, Paint Tool Sai, Medibang)
+- anime_streaming (Crunchyroll)
+- work_applications (Word, Excel, PowerPoint, OpenOffice, LibreOffice)
+- twitter (Twitter website)
+- deviantart (Deviantart website)
+- manga (Mangadex, Mangasee, Mangakot)
+- ddlc_moe (DDLC.moe website)
+- takeaway_food (Uber Eats, Dominos, Deliveroo, Doordash, etc.)
+- instagram (Instagram website)
+- music_creation (Cubase, F1 Studio, Reaper, Mixcraft, Studio One, Logic Pro, Garageband, Cakewalk, Pro Tools)
+- reddit (Reddit website)
+- fourchan (4chan website)
+- monika_after_story (MAS app)
+- just_yuri (JY app)
+- forever_and_ever (FAE app)
+- video_applications (VLC)
+
+Some activities being detected may influence dialogue in topics where relevant.
 
 ## Content
 
@@ -202,37 +228,6 @@ Alongside any tracks the player added to the `custom_music` folder, the player m
 * **Default**: Resume playing the standard BGM.
 * **You pick!**: Natsuki will pick one of the player's music tracks at random.
 * **No music**: Natsuki will stop any music currently playing, leaving silence.
-
-### Notifications and player activity
-[top](#All-features)
-
-Once the player has reached a HAPPY or higher affinity level with Natsuki, she will start reacting to player activities, and letting the player know when she has something to say!
-
-The activities recognized by Natsuki are as follows:
-- coding (Visual Studio, Notepad++, Atom, Brackets, Vim, Eclipse, GitHub Desktop, SourceTree)
-- discord (Discord app)
-- music_applications (Spotify, Groove, iTunes, Zune)
-- gaming (Steam, Origin, Battle.net)
-- youtube (YouTube website)
-- github_jn (Official JN GitHub homepage)
-- artwork (Clip Studio Paint, Photoshop, Kira, Gimp, Paint.NET, Paint Tool Sai, Medibang)
-- anime_streaming (Crunchyroll)
-- work_applications (Word, Excel, PowerPoint, OpenOffice, LibreOffice)
-- twitter (Twitter website)
-- deviantart (Deviantart website)
-- manga (Mangadex, Mangasee, Mangakot)
-- ddlc_moe (DDLC.moe website)
-- takeaway_food (Uber Eats, Dominos, Deliveroo, Doordash, etc.)
-- instagram (Instagram website)
-- music_creation (Cubase, F1 Studio, Reaper, Mixcraft, Studio One, Logic Pro, Garageband, Cakewalk, Pro Tools)
-- reddit (Reddit website)
-- fourchan (4chan website)
-- monika_after_story (MAS app)
-- just_yuri (JY app)
-- forever_and_ever (FAE app)
-- video_applications (VLC)
-
-Some activities being detected may influence dialogue in topics where relevant.
 
 ### Minigames
 [top](#All-features)
