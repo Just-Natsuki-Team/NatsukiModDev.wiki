@@ -269,8 +269,18 @@ Please note that this feature requires an internet connection to function.
 ### Custom outfits
 [top](#All-features)
 
-Just Natsuki features a dynamic outfit system: Natsuki will change her outfit based on the time of day, the day of the week and her affinity with the player, so long as the `Auto Change` option is enabled under the `Settings`.
+If Natsuki is at HAPPY or higher affinity, she may randomly bring up the prospect of wearing clothing other than what she has previously worn in the clubroom (her uniform, casual outfit and pyjamas): this will unlock Custom Outfits as an option.
 
-Natsuki's outfit schedule follows that of a typical student: she will wear her uniform during school hours during the week, and switch to more casual clothing in the evening. On weekends, she will wear casual clothing throughout the day.
+The custom outfits functions can be accessed via `Talk -> About your outfit...`.
 
-At higher affinity levels, players may be treated to seeing Natsuki in her pyjamas during the late evening, or early morning.
+The following options exist:
+- _Can you wear a new outfit?_: Allows the player to ask Natsuki to wear a specific outfit, or a random one.
+- _Can I suggest a new outfit?_: Allows the player to design and save an outfit for Natsuki to wear.
+- _Can I remove an outfit I suggested?_: Allows the player to have a custom outfit removed.
+- _Can you search again for new outfits?_: Natsuki will search for new outfits, and attempt to load any new ones/reload old ones that may have failed to load.
+
+For information on how to add custom clothing and outfits, please see the dedicated [Custom outfit guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide).
+
+In addition, Just Natsuki features a dynamic outfit system: Natsuki will change her outfit based on the time of day, the day of the week and her affinity with the player, so long as the `Auto Change` option is enabled under the `Settings`.
+
+If `Auto Change` is enabled, Natsuki's outfit schedule follows that of a typical student: she will wear her uniform during school hours during the week, and switch to more casual clothing in the evening. On weekends, she will wear casual clothing throughout the day. At higher affinity levels, players may be treated to seeing Natsuki in her pyjamas during the late evening, or early morning.
