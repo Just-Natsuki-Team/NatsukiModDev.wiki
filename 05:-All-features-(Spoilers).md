@@ -46,13 +46,15 @@ Affinity is gained through the following actions (not an exhaustive list):
 * Complimenting Natsuki
 * Apologizing to Natsuki when an offence has been committed
 * Playing minigames - such as Snap - with Natsuki
+* Giving gifts (new clothing and/or outfits) to Natsuki
 
 Affinity is lost through the following actions (not an exhaustive list):
 * Infrequent visits; long absences between visits
 * Responding negatively, or rudely when given the chance in conversations to Natsuki
 * Assigning insulting or profanity-laden nicknames to Natsuki
-* Choosing to have Natsuki call the player by insulting or profanity-laden names
+* Choosing to have Natsuki call the player by insulting or profanity-laden names (including during the introduction)
 * Refusing to apologize directly to Natsuki when an offence has been committed
+* Closing the game without saying Goodbye
 
 #### Additional notes
 Affinity gain is generally _calculated_: this means a set amount is awarded based on the action, and then flexed (modified) based on relationship length and other factors. In effect, individual affinity gains are usually small.
@@ -125,6 +127,11 @@ Possible events include:
 * _Writing a poem_: Natsuki reacts with surprise and fluster at being caught trying to write poems again.
 * _Relationship doubts_: Natsuki expresses her disbelief and frustration with the relationship, if she is unhappy.
 * _Fiddling with the code_: Natsuki reacts with surprise after being caught trying to mess with game code.
+* _Not a morning person_: Natsuki struggles to rise in response to the player's arrival, and is caught with messy hair. Unlocks Ahoges as an outfit option, under `Headgear`.
+* _RenPy for dummies_: Natsuki struggles to understand Ren'Py code, even with the help of a new guidebook.
+* _A la mode_: Natsuki dives into a new manga that appeals to her inner fashion-queen. Manga artwork by AlmayArt.
+* _Staying hydrated_: Natsuki enjoys a nice, cool and relaxing strawberry milkshake... until the player arrives, anyway!
+* _Step by step_: Natsuki fawns over the latest addition to her manga repertoire: even if it is about self-help! Manga artwork by TheShunBun @ https://twitter.com/TheShunBun
 
 ### Admissions
 [top](#All-features)
@@ -195,6 +202,35 @@ Alongside any tracks the player added to the `custom_music` folder, the player m
 * **Default**: Resume playing the standard BGM.
 * **You pick!**: Natsuki will pick one of the player's music tracks at random.
 * **No music**: Natsuki will stop any music currently playing, leaving silence.
+
+### Notifications and player activity
+[top](#All-features)
+
+Once the player has reached a HAPPY or higher affinity level with Natsuki, she will start reacting to player activities, and letting the player know when she has something to say!
+
+The activities recognized by Natsuki are as follows:
+- coding (Visual Studio, Notepad++, Atom, Brackets, Vim, Eclipse, GitHub Desktop, SourceTree)
+- discord (Discord app)
+- music_applications (Spotify, Groove, iTunes, Zune)
+- gaming (Steam, Origin, Battle.net)
+- youtube (YouTube website)
+- github_jn (Official JN GitHub homepage)
+- artwork (Clip Studio Paint, Photoshop, Kira, Gimp, Paint.NET, Paint Tool Sai, Medibang)
+- anime_streaming (Crunchyroll)
+- work_applications (Word, Excel, PowerPoint, OpenOffice, LibreOffice)
+- twitter (Twitter website)
+- deviantart (Deviantart website)
+- manga (Mangadex, Mangasee, Mangakot)
+- ddlc_moe (DDLC.moe website)
+- takeaway_food (Uber Eats, Dominos, Deliveroo, Doordash, etc.)
+- instagram (Instagram website)
+- music_creation (Cubase, F1 Studio, Reaper, Mixcraft, Studio One, Logic Pro, Garageband, Cakewalk, Pro Tools)
+- reddit (Reddit website)
+- fourchan (4chan website)
+- monika_after_story (MAS app)
+- just_yuri (JY app)
+- forever_and_ever (FAE app)
+- video_applications (VLC)
 
 ### Minigames
 [top](#All-features)
