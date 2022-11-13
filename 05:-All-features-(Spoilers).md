@@ -269,7 +269,7 @@ Please note that this feature requires an internet connection to function.
 ### Custom outfits
 [top](#All-features)
 
-If Natsuki is at HAPPY or higher affinity, she may randomly bring up the prospect of wearing clothing other than what she has previously worn in the clubroom (her uniform, casual outfit and pyjamas): this will unlock Custom Outfits as an option.
+If Natsuki is at HAPPY or higher affinity, she may randomly bring up the prospect of wearing clothing other than what she has previously worn in the clubroom (her uniform, casual outfit and pyjamas): this will unlock the Custom Outfits feature.
 
 The custom outfits functions can be accessed via `Talk -> About your outfit...`.
 
