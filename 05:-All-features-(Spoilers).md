@@ -151,17 +151,6 @@ It should be noted that apologies to give to Natsuki build up as the player perf
 
 If the player has upset Natsuki and chooses not to apologize, or apologize indirectly, Natsuki will call the player out and request they apologize properly.
 
-### Screenshots
-[top](#All-features)
-
-**Please note that screenshot reactions are due to be retired in an upcoming update, and are no longer supported**
-
-The player may take screenshots at any time using the default screenshot hotkey. However, doing so without permission from Natsuki will incur penalties: Natsuki does not like having photographs taken without permission. Would you?
-
-To be able to request permission to take screenshots, the player must attempt to take a screenshot at least once. This will prompt Natsuki to ask the player what happened, before proceeding to ask that the player let her know when they wish to take screenshots. The option to ask Natsuki permission can be found under `Talk -> Let's talk about -> Photography -> Can I take a picture of you?` .
-
-Failure to ask Natsuki permission incurs an unwanted screenshot strike, and a loss of affinity. On exceeding three strikes, in-game screenshot functionality is disabled - Natsuki will intervene to stop the player, and will refuse to give the player her permission.
-
 ### Nicknames
 [top](#All-features)
 
