@@ -232,6 +232,8 @@ The activities recognized by Natsuki are as follows:
 - forever_and_ever (FAE app)
 - video_applications (VLC)
 
+Some activities being detected may influence dialogue in topics where relevant.
+
 ### Minigames
 [top](#All-features)
 
