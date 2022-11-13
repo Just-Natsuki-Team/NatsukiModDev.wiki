@@ -154,13 +154,26 @@ If the player has upset Natsuki and chooses not to apologize, or apologize indir
 ### Nicknames
 [top](#All-features)
 
-Once the player has reached an ENAMORED or higher affinity level with Natsuki, nicknames are unlocked: the topic to give Natsuki a nickname can be accessed via `Talk -> Let's talk about -> Can I give you a nickname?` , and allow the player to give Natsuki a nickname that will be used in menus and dialogue.
+#### Nicknaming Natsuki
+
+Once the player has reached an ENAMORED or higher affinity level with Natsuki, nicknames are unlocked for Natsuki: the topic to give Natsuki a nickname can be accessed via `Talk -> Let's talk about -> Natsuki -> Can I give you a nickname?`, and this allows the player to give Natsuki a nickname that will be used in menus and dialogue.
 
 Nicknames are checked to ensure they:
 * Are not a profanity, or contain a profanity
 * Are not insults, or a jab at Natsuki's issues/personality traits
 
 Nicknames that break these constraints incur a bad nickname strike - these are **persistent** across game sessions - as well as a loss of affinity. Upon exceeding three strikes, Natsuki will _permanently_ remove the ability to assign her a nickname: **this cannot be undone**.
+
+#### Player nicknames
+
+Once the player has reached an ENAMORED or higher affinity level with Natsuki, nicknames are unlocked for the player: the topic to ask Natsuki to call the player a nickname can be accessed via `Talk -> Let's talk about -> You -> Can you call me something else?`, and this allows the player to have Natsuki call them a nickname that will be used in menus and dialogue.
+
+Nicknames are checked to ensure they:
+* Are not a profanity, or contain a profanity
+* Are not insults, or self-deprecating
+* Are not names that carry an unpleasant connection to Natsuki, or her past
+
+Nicknames that break these constraints incur a bad nickname strike - these are **persistent** across game sessions - as well as a loss of affinity. Upon exceeding three strikes, Natsuki will _permanently_ remove the ability for the player to ask her to call them a nickname: **this cannot be undone**.
 
 ### Custom music
 [top](#All-features)
