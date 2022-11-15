@@ -13,6 +13,6 @@ We currently offer the following articles:
 * [Updating](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/03:-Updating)
 * [Frequently Asked Questions](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ)
 * [All features (Spoilers)](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/05:-All-features-(Spoilers))
-* [Custom clothing and outfitting guide (Spoilers)](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide-(Spoilers)
+* [Custom clothing and outfitting guide (Spoilers)](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide-(Spoilers))
 * [Dialogue writing guide (Dev)](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/DEV:-Dialogue-writing-guide)
 * [Handling updates and migrations (Dev)](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/DEV:-Handling-updates-and-migrations)
