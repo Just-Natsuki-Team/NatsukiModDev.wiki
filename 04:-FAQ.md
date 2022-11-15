@@ -58,10 +58,10 @@ Yes! You can see what we have planned [here](https://github.com/Just-Natsuki-Tea
 
 However we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
 
-### Will my progress be kept through updates, including release?
-Although we make every effort to prevent breaking saves, until the complete release of Just Natsuki we cannot guarantee saves will be valid between major updates.
+### Will my progress be kept through updates?
+Yes! We strive to ensure that players can be confident their save data will always carry through updates to the mod, given the update steps are followed correctly.
 
-Upon release, regardless of whether game saves made during the heavy development phase of the project are valid, we would highly encourage all users to restart to enjoy the full extent of the mod.
+Nonetheless, we always encourage our players to back up their save data before performing any update or modification.
 
 ***
 
