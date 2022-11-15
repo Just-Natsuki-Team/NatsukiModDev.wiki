@@ -6,8 +6,6 @@ Please be considerate and spoiler tag any discussion of topics listed here if yo
 
 ## Mechanics
 
----
-
 ### Affinity
 [top](#All-features)
 
@@ -115,8 +113,6 @@ The activities recognized by Natsuki are as follows:
 Some activities being detected may influence dialogue in topics where relevant.
 
 ## Content
-
----
 
 ### Introductory sequence
 [top](#All-features)
