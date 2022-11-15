@@ -284,7 +284,7 @@ The following options exist:
 - _Can I remove an outfit I suggested?_: Allows the player to have a custom outfit removed.
 - _Can you search again for new outfits?_: Natsuki will search for new outfits, and attempt to load any new ones/reload old ones that may have failed to load.
 
-For information on how to add custom clothing and outfits, please see the dedicated [Custom outfit guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide).
+For information on how to add custom clothing and outfits, please see the dedicated [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide).
 
 In addition, Just Natsuki features a dynamic outfit system: Natsuki will change her outfit based on the time of day, the day of the week and her affinity with the player, so long as the `Auto Change` option is enabled under the `Settings`.
 
