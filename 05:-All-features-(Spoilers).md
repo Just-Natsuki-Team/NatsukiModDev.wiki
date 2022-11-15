@@ -77,9 +77,13 @@ Under some circumstances, force-quits are blocked: these include events, during 
 ### Notifications and player activity
 [top](#All-features)
 
-Natsuki may alert the player when she has something to talk about: on Windows, she will flash the game window and play a notification sound. On Linux and OSX, she will just play a notification sound. Aditionally, Natsuki will also record player activity internally and randomly react to applications the player is using, based off their title/window name.
+Natsuki may alert the player when she has something to talk about: on Windows, she will flash the game window and play a notification sound. On Linux and OSX, she will just play a notification sound. Additionally, Natsuki will also record player activity internally and randomly react to applications the player is using, based off their title/window name.
 
 Notifications may be toggled on/off under `Settings -> Notifications`.
+
+Natsuki will only notify the player when she has something to talk if she feels HAPPY or higher.
+
+Natsuki will only notify the player about any activity she has noticed if she feels AFFECTIONATE or higher.
 
 The activities recognized by Natsuki are as follows:
 - `coding`: (Visual Studio, Notepad++, Atom, Brackets, Vim, Eclipse, GitHub Desktop, SourceTree)
