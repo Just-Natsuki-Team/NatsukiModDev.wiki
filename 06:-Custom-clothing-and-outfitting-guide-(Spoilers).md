@@ -36,6 +36,9 @@ The information contained in a clothing definition **must** include the followin
 **The clothing definition must be saved with a file name the same as the `reference_name`**; for example `blizzardsev_amazing_hairpin.json`.
 
 #### Example clothing definition JSON
+
+**blizzardsev_amazing_hairpin.json**:
+
 ```
 {
     "reference_name": "blizzardsev_amazing_hairpin",
@@ -135,6 +138,8 @@ The following are **optional**:
 **Note that vanilla JN wearables cannot be unlocked through custom outfits.**
 
 #### Example outfit definition JSON
+
+**blizzardsev_devilish_outfit.json**:
 
 ```
 {
