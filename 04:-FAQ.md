@@ -46,7 +46,7 @@ Please refer to the instructions listed [here](https://github.com/Just-Natsuki-T
 You may need to delete your persistent file: make a backup first, delete the original, then try launching `DDLC.exe`.
 
 ### Is there an automatic update function?
-Not yet - this is something we plan on adding prior to a complete release. For the time being, all updates must be performed manually.
+There is no automatic function capability at this point. For the time being, all updates must be performed manually.
 
 ### How often are updates released?
 As a community-driven passion project, we work for free and do our best to deliver content as and when the schedule of the team allows - as such there is no set schedule for updates.
