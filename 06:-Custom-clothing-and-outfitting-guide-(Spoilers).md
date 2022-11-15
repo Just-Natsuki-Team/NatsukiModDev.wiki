@@ -215,7 +215,7 @@ To add a pre-made clothing pack:
 2. Copy the `mod_assets` folder from the clothing pack into the `game` folder of your JN installation.
 3. Launch JN, or ask Natsuki to search for new clothing/outfits via `Talk -> About your outfit... -> Can you search again for new outfits?`.
 
-## Adding pre-made outfits
+## Adding pre-made custom outfits
 
 To add a pre-made outfit:
 1. Add any prerequisite clothing the outfit requires if specified: see the [Adding pre-made custom clothing](#adding-pre-made-custom-clothing) section for details.
