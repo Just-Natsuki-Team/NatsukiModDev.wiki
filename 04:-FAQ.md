@@ -118,7 +118,12 @@ You are free to view our codebase under the _Code_ tab; however we ask that any 
 Cheating includes actions/measures designed to bypass, defeat or eliminate intended game mechanics; including but not limited to affection/trust gain/loss, locked content, consequences for in-game actions and time travelling. Assisting other users in performing the actions listed previously is also considered cheating, and as such is liable to the withdrawal of support.
 
 ### Do you support submods/external content?
+
 Submod support is something we are looking to introduce when time permits.
+
+### How do I gift Natsuki new clothing/an outfit?
+
+Please refer to the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide).
 
 ***
 
