@@ -40,6 +40,7 @@ The affinity levels are as follows, from highest to lowest:
 #### Ways to gain/lose affinity
 
 Affinity is gained through the following actions (not an exhaustive list):
+* Talking to Natsuki
 * Frequent visits; absences of less than a week between visits
 * Responding positively when given the chance in conversations to Natsuki
 * Assigning positive nicknames to Natsuki
@@ -49,7 +50,7 @@ Affinity is gained through the following actions (not an exhaustive list):
 * Giving gifts (new clothing and/or outfits) to Natsuki
 
 Affinity is lost through the following actions (not an exhaustive list):
-* Infrequent visits; long absences between visits
+* Infrequent visits; long (of a week or more) between visits
 * Responding negatively, or rudely when given the chance in conversations to Natsuki
 * Assigning insulting or profanity-laden nicknames to Natsuki
 * Choosing to have Natsuki call the player by insulting or profanity-laden names (including during the introduction)
