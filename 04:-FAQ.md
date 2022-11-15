@@ -5,21 +5,27 @@ Welcome to the Frequently Asked Questions page!
 Here is where we list answers to common questions we receive regarding mod installation, content, and so on.
 
 ## Installation
+
 ### How do I install the mod?
+
 Please refer to the instructions listed [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Installation).
 
 ### I downloaded and installed the mod files, but the game is still vanilla DDLC.
+
 Double check your installation - remember that mod files must be extracted/unzipped, as well as the DDLC base game files.
 
 ### I downloaded and installed the mod files, but the game is nothing like the screenshots on the website.
+
 You may have installed the discontinued distribution of Just Natsuki: delete your installation and retry with the instructions above. Remember: the only official mod files are from GitHub!
 
 ### I downloaded the mod, but not from GitHub. Is it legitimate?
+
 **No** - we never distribute our mod outside of GitHub. Any distributions or downloads of our mod that are not from the official JN GitHub are not recognized by the team, and action may be taken where we deem necessary to remove such files.
 
 There is no way to guarantee the safety or how up to date any unofficial distribution is, so we **strongly recommend** all users only download mod files from the official JN GitHub.
 
 ### Do I need to pay for the mod?
+
 **No** - and any websites (such as itch.io) requesting payment or donations on our behalf are a **scam**.
 
 _Alongside this, there is no guarantee that any files hosted elsewhere will be up to date, or free from tampering by third parties._
@@ -27,11 +33,13 @@ _Alongside this, there is no guarantee that any files hosted elsewhere will be u
 Please report any findings of requests for payment to the team, and remember: the only official mod files are from GitHub!
 
 ### What operating systems does the mod support?
+
 We offer support for all the major desktop operating system: Windows, Linux and Macintosh.
 
 Please be aware that due to limitations with the engine, not all side features are functional on all platforms. We do however aim to ensure that all major features work equally well across each platform.
 
 ### Is there mobile support/a mobile port?
+
 There is no official mobile port, nor are there plans to introduce one at this time.
 
 Please be aware that any mobile port of the mod is unofficial and therefore not eligible for support by the Just Natsuki team.
@@ -39,26 +47,33 @@ Please be aware that any mobile port of the mod is unofficial and therefore not 
 ***
 
 ## Updates
+
 ### How do I update the mod?
+
 Please refer to the instructions listed [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Updating). 
 
 ### I downloaded and installed newer mod files, and now my game won't launch.
+
 You may need to delete your persistent file: make a backup first, delete the original, then try launching `DDLC.exe`.
 
 ### Is there an automatic update function?
+
 There is no automatic function capability at this point. For the time being, all updates must be performed manually.
 
 ### How often are updates released?
+
 As a community-driven passion project, we work for free and do our best to deliver content as and when the schedule of the team allows - as such there is no set schedule for updates.
 
 Please remember that the team are people too, and have their own lives beyond working on the project - don't message them directly for information!
 
 ### Can I see what the team are working on?
+
 Yes! You can see what we have planned [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/issues), and what is currently awaiting addition to the mod [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/pulls). 
 
 However we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
 
 ### Will my progress be kept through updates?
+
 Yes! We strive to ensure that players can be confident their save data will always carry through updates to the mod, given the update steps are followed correctly.
 
 Nonetheless, we always encourage our players to back up their save data before performing any update or modification.
@@ -66,7 +81,9 @@ Nonetheless, we always encourage our players to back up their save data before p
 ***
 
 ## Backups and restores
+
 ### Can I back up my save data? / How do I find my persistent?
+
 You will first need to locate your persistent; this will differ based on the operating system you are using.
 
 To locate your persistent, enter the following into the search bar of your file manager, based on your operating system:
@@ -79,19 +96,25 @@ Once you have located the persistent file, this should be **copied** and saved t
 ***
 
 ## Reporting bugs and making suggestions
+
 ### How do I report a bug with the mod?
+
 Please log a bug report through the _Issues_ on GitHub, clicking _New issue_, then selecting _Report Bug_. Only **one** bug per report, please!
 
 ### How do I request support for the mod?
+
 Please log a support request through the _Issues_ on GitHub, clicking _New issue_, then selecting _Support Request_. Only **one** item per request, please!
 
 ### Where can I make suggestions for the mod?
+
 Please log a feature request through the _Issues_ on GitHub, clicking _New issue_, then selecting _Feature Request_. Please note we do not take suggestions from any other avenue of communication. Only **one** suggestion per request, please!
 
 ***
 
 ## Mod content
+
 ### How do I progress in the mod/unlock a specific feature?
+
 Simply put, all good things take time.
 
 Visit Natsuki often, explore all of your options and most importantly, treat her well!
@@ -101,14 +124,17 @@ Please remember - this is a *long-term* mod, with relationship progression happe
 We release updates whenever we can, so be sure to check in and update often!
 
 ### Natsuki isn't talking often enough/Natsuki is talking too much.
+
 You may wish to adjust the random chatter frequency: you may find this under the _Settings_ menu in-game.
 
 ### Natsuki isn't talking at all.
+
 If Natsuki isn't talking anymore, and the chat frequency is **not** set to _Never_, then she may have run out of things to talk to you about for the time being: she will mention this directly at least once to the player if this is the case. Bear in mind that more topics are unlocked as you spend time together, visit repeatedly and perform other activities within and outside of the mod, so be sure to keep up your visits!
 
 If you wish for Natsuki to keep talking, you may enable _Repeat Topics_ under the _Settings_ menu in-game: Natsuki will then talk about whatever comes to her mind.
 
-### I have security concerns about the mod. Can I view and/or edit the source code?
+### I have security concerns about the mod. Can I view the source code?
+
 Yes! As an open-source project, we pride ourselves on transparency.
 
 You are free to view our codebase under the _Code_ tab; however we ask that any discoveries made regarding features, mechanics and so on are kept private: **please do not spoil the mod experience for your fellow players**.
@@ -119,7 +145,15 @@ Cheating includes actions/measures designed to bypass, defeat or eliminate inten
 
 ### Do you support submods/external content?
 
-Submod support is something we are looking to introduce when time permits.
+Official submod support/tooling is something we are looking to introduce when time permits.
+
+You are however welcome to add your own custom clothing and outfits! Please see the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide).
+
+### I want to modify my installation. Can you help me if something goes wrong?
+
+In the interest of balancing the needs of the community in terms of support with our commitment to delivering new content and fixes, we unfortunately do not offer support for users modifying their installation.
+
+You are welcome to do so, but this is at your own risk: and please be aware that distributing tools/guides for cheating **will not be tolerated**.
 
 ### How do I gift Natsuki new clothing/an outfit?
 
@@ -130,11 +164,13 @@ Please refer to the [Custom clothing and outfitting guide](https://github.com/Ju
 ## Community
 
 ### Can I join the team?
+
 Invitation to join our team is based on visible contributions to Just Natsuki and/or related DDLC mods, skillset, and participation in the DDLC community as judged by the team.
 
 Please do not ask to join directly!
 
 ### Do you have a Discord server?
+
 Yes, we do! You can join us here:
 <br>
 <p align="center">
