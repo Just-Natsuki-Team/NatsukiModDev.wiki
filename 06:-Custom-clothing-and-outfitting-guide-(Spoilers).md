@@ -4,6 +4,8 @@ This page details how to use the custom outfit and wearable features included in
 
 Please note that this feature requires an affinity of HAPPY or above, as well as Natsuki having brought up (and therefore unlocking) the custom outfit features.
 
+**Please also note that changes are in progress that involve modifications to the proportions of Natsuki: we highly recommend waiting until these are completed to avoid redoing outfit assets!**
+
 ## Creating new custom clothing
 
 This section is for those interested in creating _new_ custom clothing for JN: if you are  looking for instructions on how to add a pre-made custom clothing item, please see the [Adding pre-made custom clothing](#adding-pre-made-custom-clothing) section.
