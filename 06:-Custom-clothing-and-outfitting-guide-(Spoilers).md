@@ -278,7 +278,7 @@ One or more of the attributes in the clothing definition file have not been form
 
 The value for `reference_name` in the clothing definition file contains a reserved namespace: ensure that the value for the reference name does not start with `jn_`.
 
-#### Cannot load wearable as the reference name contains one or more restricted characters._
+#### Cannot load wearable as the reference name contains one or more restricted characters.
 
 The value for `reference_name` in the clothing definition file contains a restricted character: ensure that the value for the reference name contains no spaces, with words separated by underscores (`_`), and contains no other special characters.
 
