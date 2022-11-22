@@ -148,7 +148,6 @@ The following are **optional**:
     "reference_name": "blizzardsev_devilish_outfit",
     "display_name": "Blizzardsev's devilish outfit",
     "unlocked": true,
-    "category": "accessory",
     "clothes": "blizzardsev_awesome_tshirt",
     "hairstyle": "jn_hair_ponytail",
     "accessory": "blizzardsev_amazing_hairpin",
