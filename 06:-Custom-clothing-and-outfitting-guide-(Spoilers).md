@@ -210,6 +210,37 @@ _The following are the reference names of vanilla wearables unlocked by default:
 - `jn_necklace_plain_choker`
 - `jn_necklace_black_choker`
 
+### Vanilla unlockable items (Spoilers)
+<details>
+<summary>Spoilers</summary> 
+
+#### Clothing
+
+_TBA_
+
+#### Hairstyles
+
+_TBA_
+
+#### Accessories
+
+_TBA_
+
+#### Eyewear
+
+_TBA_
+
+#### Headgear
+
+- `jn_headgear_ahoge_curly`: Unlocked via `event_not_ready_yet` introduction event
+- `jn_headgear_ahoge_small`: Unlocked via `event_not_ready_yet` introduction event
+- `jn_headgear_ahoge_swoop`: Unlocked via `event_not_ready_yet` introduction event
+
+#### Necklaces
+_TBA_
+    
+</details>
+
 ## Adding pre-made custom clothing
 
 To add a pre-made clothing pack:
