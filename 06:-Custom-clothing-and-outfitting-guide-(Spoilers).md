@@ -211,6 +211,9 @@ _The following are the reference names of vanilla wearables unlocked by default:
 - `jn_necklace_black_choker`
 
 ### Vanilla unlockable items (Spoilers)
+
+_The following are the reference names of vanilla wearables unlocked by experiencing certain in-game events, performing certain actions, or other criteria: you may wish to use these when designing your own custom outfits._
+
 <details>
 <summary>Spoilers</summary> 
 
