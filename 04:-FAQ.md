@@ -147,7 +147,7 @@ Cheating includes actions/measures designed to bypass, defeat or eliminate inten
 
 Official submod support/tooling is something we are looking to introduce when time permits.
 
-You are however welcome to add your own custom clothing and outfits! Please see the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide).
+You are however welcome to add your own custom clothing and outfits! Please see the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide-(Spoilers)).
 
 ### I want to modify my installation. Can you help me if something goes wrong?
 
@@ -157,7 +157,7 @@ You are welcome to do so, but this is at your own risk: and please be aware that
 
 ### How do I gift Natsuki new clothing/an outfit?
 
-Please refer to the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide).
+Please refer to the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide-(Spoilers)).
 
 ***
 
