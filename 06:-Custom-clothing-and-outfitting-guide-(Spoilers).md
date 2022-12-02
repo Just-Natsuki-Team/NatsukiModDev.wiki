@@ -163,31 +163,35 @@ _The following are the reference names of vanilla wearables unlocked by default:
 
 #### Clothing
 
-- `jn_clothes_school_uniform`
+- `jn_clothes_bunny_pajamas`
 - `jn_clothes_casual`
-- `jn_clothes_star_pajamas`
-- `jn_clothes_nya_sweater`
 - `jn_clothes_hoodie_not_cute`
 - `jn_clothes_hoodie_turtleneck`
+- `jn_clothes_nya_sweater`
+- `jn_clothes_qeeb_sweater`
+- `jn_clothes_qt_sweater`
+- `jn_clothes_school_uniform`
+- `jn_clothes_star_pajamas`
 
 #### Hairstyles
 
 - `jn_hair_bedhead`
 - `jn_hair_bun`
-- `jn_hair_twintails`
+- `jn_hair_down_long`
 - `jn_hair_down`
+- `jn_hair_low_bun`
 - `jn_hair_messy_bun`
+- `jn_hair_pigtails`
+- `jn_hair_pixie_cut`
 - `jn_hair_ponytail`
 - `jn_hair_princess_braids`
-- `jn_hair_low_bun`
-- `jn_hair_pigtails`
 - `jn_hair_twin_buns`
-- `jn_hair_down_long`
-- `jn_hair_pixie_cut`
 - `jn_hair_twintails_long`
+- `jn_hair_twintails`
 
 #### Accessories
 
+- `jn_accessory_hairband_cat`
 - `jn_accessory_hairband_gray`
 - `jn_accessory_hairband_green`
 - `jn_accessory_hairband_hot_pink`
@@ -197,17 +201,20 @@ _The following are the reference names of vanilla wearables unlocked by default:
 
 #### Eyewear
 
-- `jn_eyewear_circles`
+_No eyewear is currently unlocked by default._
 
 #### Headgear
 
 - `jn_headgear_basic_white_headband`
 - `jn_headgear_black_beanie`
+- `jn_headgear_cat_headband`
+- `jn_headgear_sleep_mask`
 
 #### Necklaces
 
-- `jn_necklace_plain_choker`
+- `jn_necklace_bell_collar`
 - `jn_necklace_black_choker`
+- `jn_necklace_plain_choker`
 
 ### Vanilla unlockable items (Spoilers)
 
@@ -218,29 +225,46 @@ _The following are the reference names of vanilla wearables unlocked by experien
 
 #### Clothing
 
-_TBA_
+- `jn_clothes_autumn_off_shoulder_sweater`: Unlocked via `talk_favourite_season` topic (Happy+ required)
+- `jn_clothes_bee_off_shoulder_sweater`: Unlocked via `talk_favourite_season` topic (Happy+ required)
+- `jn_clothes_cosy_cardigan`: Unlocked via `event_warm_package` introduction 
+- `jn_clothes_creamsicle_off_shoulder_sweater`: Unlocked via `talk_favourite_season` topic (Happy+ required)
+- `jn_clothes_nightbloom_off_shoulder_sweater`: Unlocked via `talk_favourite_season` topic (Happy+ required)
+- `jn_clothes_sango_cosplay`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
+- `jn_clothes_skater_shirt`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
+- `jn_clothes_trainer_cosplay`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 
 #### Hairstyles
 
-_TBA_
+- `jn_hair_twintails_white_ribbons`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
 
 #### Accessories
 
-_TBA_
+- `jn_accessory_double_white_hairbands`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
 
 #### Eyewear
 
-_TBA_
+- `jn_eyewear_rectangular_glasses_black`: Unlocked via `event_eyewear_problems` introduction event
+- `jn_eyewear_rectangular_glasses_red`: Unlocked via `event_eyewear_problems` introduction event
+- `jn_eyewear_round_glasses_black`: Unlocked via `event_eyewear_problems` introduction event
+- `jn_eyewear_round_glasses_brown`: Unlocked via `event_eyewear_problems` introduction event
+- `jn_eyewear_round_glasses_red`: Unlocked via `event_eyewear_problems` introduction event
+- `jn_eyewear_round_sunglasses`: Unlocked via `event_eyewear_problems` introduction event
 
 #### Headgear
 
 - `jn_headgear_ahoge_curly`: Unlocked via `event_not_ready_yet` introduction event
 - `jn_headgear_ahoge_small`: Unlocked via `event_not_ready_yet` introduction event
 - `jn_headgear_ahoge_swoop`: Unlocked via `event_not_ready_yet` introduction event
+- `jn_headgear_teddy_hairpins`: Unlocked via `event_warm_package` introduction event
+- `jn_headgear_trainer_hat`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 
 #### Necklaces
-_TBA_
-    
+
+- `jn_necklace_pink_scarf`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
+- `jn_necklace_sango_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
+- `jn_necklace_twirled_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
+
 </details>
 
 ## Adding pre-made custom clothing
