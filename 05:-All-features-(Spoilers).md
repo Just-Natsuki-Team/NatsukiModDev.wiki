@@ -50,7 +50,7 @@ Affinity is gained through the following actions (not an exhaustive list):
 * Giving gifts (new clothing and/or outfits) to Natsuki
 
 Affinity is lost through the following actions (not an exhaustive list):
-* Infrequent visits; long (of a week or more) between visits
+* Infrequent visits; long (of two weeks or more) between visits
 * Responding negatively, or rudely when given the chance in conversations to Natsuki
 * Assigning insulting or profanity-laden nicknames to Natsuki
 * Choosing to have Natsuki call the player by insulting or profanity-laden names (including during the introduction)
@@ -163,6 +163,10 @@ Possible events include:
 * _A la mode_: Natsuki dives into a new manga that appeals to her inner fashion-queen. Manga artwork by AlmayArt.
 * _Staying hydrated_: Natsuki enjoys a nice, cool and relaxing strawberry milkshake... until the player arrives, anyway!
 * _Step by step_: Natsuki fawns over the latest addition to her manga repertoire: even if it is about self-help! Manga artwork by TheShunBun @ https://twitter.com/TheShunBun
+* _Eyewear problems_: Natsuki finds her old glasses case! But do they still fit...?
+* _Out of juice_: Natsuki discovers why you should always save your game regularly...
+* _Game over_: Natsuki was doing so well in her game... until the player throws off her groove!
+* _Warm package_: Natsuki discovers that the classroom isn't the warmest place to be! 
 
 ### Admissions
 [top](#All-features)
@@ -289,3 +293,16 @@ For information on how to add custom clothing and outfits, or how to gift Natsuk
 In addition, Just Natsuki features a dynamic outfit system: Natsuki will change her outfit based on the time of day, the day of the week and her affinity with the player, so long as the `Auto Change` option is enabled under the `Settings`.
 
 If `Auto Change` is enabled, Natsuki's outfit schedule follows that of a typical student: she will wear her uniform during school hours during the week, and switch to more casual clothing in the evening. On weekends, she will wear casual clothing throughout the day. At higher affinity levels, players may be treated to seeing Natsuki in her pyjamas during the late evening, or early morning.
+
+From `1.0.1` onwards, players may also save an outfit as a temporary outfit! Natsuki will only wear these until she decides she wants to wear something else, or the game is restarted.
+
+### Extras
+[top](#All-features)
+
+#### Headpats
+
+From LOVE affinity, players can finally give Natsuki the headpats she deserves!
+
+The headpat feature can be accessed via `Extras -> Headpats`.
+
+Natsuki will slowly grow more comfortable with headpats as she receives more of them, with dialogue at specific milestones.
