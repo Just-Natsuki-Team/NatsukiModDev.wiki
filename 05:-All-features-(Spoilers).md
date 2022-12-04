@@ -50,7 +50,7 @@ Affinity is gained through the following actions (not an exhaustive list):
 * Giving gifts (new clothing and/or outfits) to Natsuki
 
 Affinity is lost through the following actions (not an exhaustive list):
-* Infrequent visits; long (of two weeks or more) between visits
+* Infrequent visits; long gaps (of two weeks or more) between visits
 * Responding negatively, or rudely when given the chance in conversations to Natsuki
 * Assigning insulting or profanity-laden nicknames to Natsuki
 * Choosing to have Natsuki call the player by insulting or profanity-laden names (including during the introduction)
