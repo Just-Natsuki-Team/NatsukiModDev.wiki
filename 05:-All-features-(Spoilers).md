@@ -84,7 +84,7 @@ Notifications may be toggled on/off under `Settings -> Notifications`.
 
 Natsuki will only notify the player when she has something to talk if she feels HAPPY or higher.
 
-Natsuki will only notify the player about any activity she has noticed if she feels AFFECTIONATE or higher.
+Natsuki will only notify the player about any activity she has noticed if she feels AFFECTIONATE or higher, with a random chance of occurrence.
 
 The activities recognized by Natsuki are as follows:
 - `coding`: (Visual Studio, Notepad++, Atom, Brackets, Vim, Eclipse, GitHub Desktop, SourceTree)
