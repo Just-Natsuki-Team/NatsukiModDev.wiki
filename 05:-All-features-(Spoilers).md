@@ -306,3 +306,9 @@ From LOVE affinity, players can finally give Natsuki the headpats she deserves!
 The headpat feature can be accessed via `Extras -> Headpats`.
 
 Natsuki will slowly grow more comfortable with headpats as she receives more of them, with dialogue at specific milestones.
+
+To give Natsuki headpats, move your mouse in steady circles/motions over Natsuki's hair above her forehead: *not* by clicking. This must be done _while_ in the headpat interaction; it cannot be done while Natsuki is idling or in the _Talk_ menu.
+
+If your mouse is in the correct general area for headpats, it will change to a special graphic to indicate this.
+
+A total headpat count is displayed when in the headpat view.
