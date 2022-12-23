@@ -312,3 +312,5 @@ To give Natsuki headpats, move your mouse in steady circles/motions over Natsuki
 If your mouse is in the correct general area for headpats, it will change to a special graphic to indicate this.
 
 A total headpat count is displayed when in the headpat view.
+
+**Please note that headpats have only been designed to work in the game's native 1280x720 resolution. Headpats in full-screen mode currently do not work - this is a known issue.**
