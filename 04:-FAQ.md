@@ -8,7 +8,7 @@ Here is where we list answers to common questions we receive regarding mod insta
 
 ### How do I install the mod?
 
-Please refer to the instructions listed [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Installation).
+Please refer to the instructions listed [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/03:-Updating).
 
 ### I downloaded and installed the mod files, but the game is still vanilla DDLC.
 
@@ -50,7 +50,7 @@ Please be aware that any mobile port of the mod is unofficial and therefore not 
 
 ### How do I update the mod?
 
-Please refer to the instructions listed [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/Updating). 
+Please refer to the instructions listed [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/03:-Updating). 
 
 ### I downloaded and installed newer mod files, and now my game won't launch.
 
