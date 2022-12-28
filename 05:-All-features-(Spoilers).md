@@ -104,10 +104,10 @@ The activities recognized by Natsuki are as follows:
 - `instagram`: (Instagram website)
 - `music_creation`: (Cubase, F1 Studio, Reaper, Mixcraft, Studio One, Logic Pro, Garageband, Cakewalk, Pro Tools)
 - `reddit`: (Reddit website)
-- `fourchan`: (4chan website)
-- `monika_after_story`: (MAS app)
-- `just_yuri`: (JY app)
-- `forever_and_ever`: (FAE app)
+- `fourchan`: (4chan website - no reaction; recorded only)
+- `monika_after_story`: (MAS app - no reaction; recorded only)
+- `just_yuri`: (JY app - no reaction; recorded only)
+- `forever_and_ever`: (FAE app - no reaction; recorded only)
 - `video_applications`: (VLC)
 
 Some activities being detected may influence dialogue in topics where relevant.
