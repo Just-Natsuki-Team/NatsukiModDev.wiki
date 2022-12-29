@@ -231,6 +231,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_clothes_sango_cosplay`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_clothes_skater_shirt`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
 - `jn_clothes_trainer_cosplay`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
+- `jn_clothes_lolita_christmas_dress`: Unlocked via `holiday_christmas_day` holiday event (Happy+ required) 
 
 #### Hairstyles
 
@@ -256,6 +257,10 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_headgear_ahoge_swoop`: Unlocked via `event_not_ready_yet` introduction event
 - `jn_headgear_teddy_hairpins`: Unlocked via `event_warm_package` introduction event
 - `jn_headgear_trainer_hat`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
+- `jn_headgear_santa_hat`: Unlocked via `holiday_christmas_eve` holiday event (Happy+ required)
+- `jn_headgear_pompoms`: Unlocked via `holiday_christmas_day` holiday event (Happy+ required)
+- `jn_headgear_new_year_headband`: Unlocked via `holiday_new_years_day` holiday event (Happy+ required)
+- `jn_headgear_classic_party_hat`: Unlocked via `holiday_player_birthday` holiday event (Affectionate+ required)
 
 #### Necklaces
 
