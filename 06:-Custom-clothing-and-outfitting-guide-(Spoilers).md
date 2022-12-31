@@ -23,7 +23,7 @@ The clothing definition is a single `.json` file that describes to the game a pi
 The information contained in a clothing definition **must** include the following:
 
 - `reference_name`: A unique name for the clothing for handling save data regarding the clothing for use in outfits, etc. You should supply a reference name that includes your name/handle, with any words separated by underscores (`_`). A reference name **cannot** use the `jn_` prefix, as this is **reserved**. **The reference name must not be changed once added to the game.**
-- `display_name`: The name given to the clothing by Natsuki, and referred to in the game by in menus, etc. 
+- `display_name`: The name given to the clothing by Natsuki, and referred to in the game by menus, etc. 
 - `unlocked`: Whether this clothing is locked or unlocked by default. Unless you plan to submod and unlock this clothing as part of your content, this should **always** be `true`.
 - `category`: Defines what slot Natsuki wears this clothing in, and **must** be one of the following:
     - `hairstyle`: A hairstyle for Natsuki, like her twintails.
@@ -123,7 +123,7 @@ The outfit definition file is a single `.json` file that describes to the game a
 The information contained in a clothing definition **must** include the following:
 
 - `reference_name`: A unique name for the outfit for handling save data regarding the outfit. You should supply a reference name that includes your name/handle, with any words separated by underscores (`_`). A reference name **cannot** use the `jn_` prefix, as this is **reserved**. **The reference name must not be changed once added to the game.**
-- `display_name`: The name given to the outfit by Natsuki, and referred to in the game by in menus, etc. 
+- `display_name`: The name given to the outfit by Natsuki, and referred to in the game by menus, etc. 
 - `unlocked`: Whether this outfit is locked or unlocked by default. Unless you plan to submod and unlock this clothing as part of your content, this should **always** be `true`.
 - `hairstyle`: The `reference_name` of a hairstyle for Natsuki, like her twintails.
 - `clothes`: The `reference_name` of an item Natsuki wears to cover her body, like a t-shirt.
