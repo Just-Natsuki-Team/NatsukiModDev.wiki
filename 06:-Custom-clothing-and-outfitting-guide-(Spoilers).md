@@ -235,8 +235,8 @@ _The following are the reference names of vanilla wearables unlocked by experien
 
 #### Hairstyles
 
-- `jn_hair_twintails_white_ribbons`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
 - `jn_hair_super_messy`: Unlocked via `event_not_ready_yet` introduction event
+- `jn_hair_twintails_white_ribbons`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
 
 #### Accessories
 
