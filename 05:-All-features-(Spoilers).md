@@ -259,6 +259,8 @@ In specific circumstances, Natsuki may see fit to show or gift a poem to the pla
 
 If at least one poem has been seen by the player, and Natsuki is at least at NORMAL affinity or higher, then the player may request to see the list of unlocked poems, and select one to read again. Unlocked poems can be accessed via `Talk -> Let's talk about... -> Can I see a poem you've written for me?`.
 
+Please note that no vanilla DDLC or DDLC+ poems are currently featured or unlockable.
+
 _The following poems are unlockable through gameplay:_
 
 <details>
