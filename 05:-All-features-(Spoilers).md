@@ -45,7 +45,7 @@ Affinity is gained through the following actions (not an exhaustive list):
 * Responding positively when given the chance in conversations to Natsuki
 * Assigning positive nicknames to Natsuki
 * Complimenting Natsuki
-* Apologizing to Natsuki when an offence has been committed
+* Apologizing to Natsuki when an offense has been committed
 * Playing minigames - such as Snap - with Natsuki
 * Giving gifts (new clothing and/or outfits) to Natsuki
 
@@ -54,7 +54,7 @@ Affinity is lost through the following actions (not an exhaustive list):
 * Responding negatively, or rudely when given the chance in conversations to Natsuki
 * Assigning insulting or profanity-laden nicknames to Natsuki
 * Choosing to have Natsuki call the player by insulting or profanity-laden names (including during the introduction)
-* Refusing to apologize directly to Natsuki when an offence has been committed
+* Refusing to apologize directly to Natsuki when an offense has been committed
 * Closing the game without saying Goodbye
 
 #### Additional notes
@@ -73,7 +73,7 @@ Force-quitting the game is a **painful** experience for Natsuki: doing so will r
 
 The player may choose to apologize for force-quitting the game to recover some affinity.
 
-Under some circumstances, force-quits are blocked: these include events, during menus and when the player is inputting text. This is intentional behaviour.
+Under some circumstances, force-quits are blocked: these include events, during menus and when the player is inputting text. This is intentional behavior.
 
 ### Notifications and player activity
 [top](#All-features)
@@ -251,6 +251,24 @@ Unlocking Snap requires the player has access to the _Admissions_ feature: Snap 
 Beating Natsuki consecutively will result in Natsuki increasing the effort she puts into the game in an attempt to beat the player; she will make less mistakes and react faster with each win in a streak.
 
 Attempting to cheat at Snap will anger Natsuki and incur a cheating strike. Upon exceeding three strikes, Natsuki will call an end to the game and refuse to play again until an apology is made.
+
+### Poems
+[top](#All-features)
+
+In specific circumstances, Natsuki may see fit to show or gift a poem to the player!
+
+If at least one poem has been seen by the player, and Natsuki is at least at NORMAL affinity or higher, then the player may request to see the list of unlocked poems, and select one to read again. Unlocked poems can be accessed via `Talk -> Let's talk about... -> Can I see a poem you've written for me?`.
+
+_The following poems are unlockable through gameplay:_
+
+<details>
+<summary>Spoilers</summary> 
+
+- _Cakes and Candles_: Unlocked via `holiday_player_birthday` holiday event (AFFECTIONATE+ required)
+- _Evergreen_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
+- _Gingerbread House_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
+
+</details>
 
 ### Weather
 [top](#All-features)
