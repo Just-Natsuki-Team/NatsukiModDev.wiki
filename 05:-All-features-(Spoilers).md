@@ -179,10 +179,11 @@ Please note that some holidays require higher affinity levels than others to acc
 
 Holidays include:
 - _New Year's Day_ (HAPPY+ required).
-- _Christmas Eve_ (HAPPY+ required).
-- _Christmas Day_ (HAPPY+ required).
 - _Valentine's Day_ (AFFECTIONATE+ required).
 - _Player's birthday_ (AFFECTIONATE+ required, and sharing of player's birthday with Natsuki.)
+- _Christmas Eve_ (HAPPY+ required).
+- _Christmas Day_ (HAPPY+ required).
+- _New Year's Eve_ (HAPPY+ required).
 
 ### Admissions
 [top](#All-features)
