@@ -8,6 +8,8 @@ Please note that this feature requires an affinity of HAPPY or above, as well as
 
 This section is for those interested in creating _new_ custom clothing for JN: if you are  looking for instructions on how to add a pre-made custom clothing item, please see the [Adding pre-made custom clothing](#adding-pre-made-custom-clothing) section.
 
+**Please check out the clothing pack for creators under the latest release [here](https://github.com/Just-Natsuki-Team/NatsukiModDev/releases)!**
+
 ### Overview
 
 Clothing (also known as a `wearable`) is defined as any single item Natsuki can wear in one of her outfit slots.
@@ -32,6 +34,8 @@ The information contained in a clothing definition **must** include the followin
     - `clothes`: An item Natsuki wears to cover her body, like a t-shirt.
     - `headgear`: An item Natsuki wears on top of her head, like a beanie hat.
     - `necklace`: An item Natsuki wears around her neck, like a locket.
+    - `facewear`: An item Natsuki wears on her face, like stickers.
+    - `back`: An item Natsuki wears on her back, like a cape.
 
 **The clothing definition must be saved with a file name the same as the `reference_name`**; for example `blizzardsev_amazing_hairpin.json`.
 
@@ -55,8 +59,8 @@ The clothing assets are what the player will actually see Natsuki wearing, and c
 Clothing assets must obey the following criteria:
 - The file type of any asset must be `.png`.
 - Any asset must be _1280 pixels wide_, and _720 pixels high_, to be properly aligned with Natsuki's body.
-- Enough assets must exist to cover all of the poses Natsuki has in the version of the game, as each pose requires a matching asset for the clothing to be loaded. For example, assets for `v1.0.0` only require a `sitting` asset, as this is the only pose that exists.
-- Each asset file must be _saved under a folder_ matching the reference name of the clothing it corresponds to, and be _named_ after the pose it corresponds to; for example `sitting/accessory/blizzardsev_amazing_hairpin/sitting.png` for the `sitting` pose.
+- Enough assets must exist to cover all of the poses Natsuki has in the version of the game, as each pose requires a matching asset for the clothing to be loaded. For example, assets for `v1.0.0` only require a `sitting` asset, as this is the only pose that exists: please refer to the full list below.
+- Each asset file must be _saved under a folder_ matching the reference name of the clothing it corresponds to, and be _named_ after the pose it corresponds to; for example `accessory/blizzardsev_amazing_hairpin/sitting.png` for the `sitting` pose.
 
 When creating mod assets, you should work on them in a folder outside of your JN installation.
 
@@ -64,6 +68,55 @@ Clothing assets should be saved under `mod_assets/natsuki` in your creation fold
 
 #### Current pose list
 - `sitting`: Natsuki's default pose.
+- `arms_crossed_body`: Natsuki has her arms crossed over her body, but behind her desk.
+- `arms_crossed_desk`: Natsuki has her arms crossed, and on top of the desk.
+- `fingers_on_desk`: Natsuki rests her fingers on the desk.
+
+#### What sprites do I need for a specific wearable?
+- _Accessory_: A single sprite is required.
+- _Back_: A single sprite is required.
+- _Clothes_: Clothing is now split into two sets: clothing, and sleeves. Both sets must have a sprite for each pose, meaning eight sprites are required.
+- _Eyewear_: A single sprite is required.
+- _Facewear_: A single sprite is required.
+- _Hair_: Two sprites are required, for both the front and back portions of Natsuki’s hair.
+- _Headgear_: A single sprite is required.
+- _Necklace_: A single sprite is required.
+
+#### How do I arrange the sprites in the mod_assets folder?
+
+As before, all sprites are kept under the natsuki folder, but different wearables must be placed in based on their type as given in their definition (json) file.
+
+##### Accessory
+- `mod_assets/natsuki/accessory/your_wearable_name/sitting.png`
+
+##### Back
+- `mod_assets/natsuki/back/your_wearable_name/sitting.png`
+
+##### Clothes 
+- `mod_assets/natsuki/clothes/your_wearable_name/sitting.png`
+- `mod_assets/natsuki/clothes/your_wearable_name/arms_crossed_body.png`
+- `mod_assets/natsuki/clothes/your_wearable_name/arms_crossed_desk.png`
+- `mod_assets/natsuki/clothes/your_wearable_name/fingers_on_desk.png`
+- `mod_assets/natsuki/sleeves/your_wearable_name/sitting.png`
+- `mod_assets/natsuki/sleeves/your_wearable_name/arms_crossed_body.png`
+- `mod_assets/natsuki/sleeves/your_wearable_name/arms_crossed_desk.png`
+- `mod_assets/natsuki/sleeves/your_wearable_name/fingers_on_desk.png`
+
+##### Eyewear
+- `mod_assets/natsuki/back/your_wearable_name/sitting.png`
+
+##### Facewear
+- `mod_assets/natsuki/facewear/your_wearable_name/sitting.png`
+
+##### Hair
+- `mod_assets/natsuki/hair/your_wearable_name/sitting/bangs.png`
+- `mod_assets/natsuki/hair/your_wearable_name/sitting/back.png`
+
+##### Headgear
+- `mod_assets/natsuki/headgear/your_wearable_name/sitting.png`
+
+##### Necklace
+- `mod_assets/natsuki/necklace/your_wearable_name/sitting.png`
 
 #### Example asset list/structure
 
@@ -72,10 +125,9 @@ _where / indicates a folder_:
 ```
 mod_assets/
     natsuki/
-        sitting/
-            accessory/
-                blizzardsev_amazing_hairpin/
-                    sitting.png
+        accessory/
+            blizzardsev_amazing_hairpin/
+                sitting.png
 ```
 
 ### Walkthrough
@@ -96,10 +148,9 @@ Blizzardsev's amazing hairpin/
     blizzardsev_amazing_hairpin.json
     mod_assets/
         natsuki/
-            sitting/
-                accessory/
-                    blizzardsev_amazing_hairpin/
-                        sitting.png
+            accessory/
+                blizzardsev_amazing_hairpin/
+                    sitting.png
 ```
 
 You are now ready to add the custom outfit to JN!
@@ -134,6 +185,8 @@ The following are **optional**:
 - `accessory`: The `reference_name` of an item Natsuki wears over her hair, like a pin, or ribbons.
 - `headgear`: The `reference_name` of an item Natsuki wears on top of her head, like a beanie hat.
 - `necklace`: The `reference_name` of an item Natsuki wears around her neck, like a locket.
+- `facewear`: The `reference_name` of an item Natsuki wears on her face, like stickers.
+- `back`: The `reference_name` of an item Natsuki wears on her back, like a cape.
 
 **Note that vanilla JN wearables cannot be unlocked through custom outfits.**
 
@@ -214,6 +267,14 @@ _No eyewear is currently unlocked by default._
 - `jn_necklace_black_choker`
 - `jn_necklace_plain_choker`
 
+#### Facewear
+
+_No facewear is currently unlocked by default._
+
+#### Back
+
+_No back items are currently unlocked by default._
+
 ### Vanilla unlockable items (Spoilers)
 
 _The following are the reference names of vanilla wearables unlocked by experiencing certain in-game events, performing certain actions, or other criteria: you may wish to use these when designing your own custom outfits._
@@ -231,7 +292,8 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_clothes_sango_cosplay`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_clothes_skater_shirt`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
 - `jn_clothes_trainer_cosplay`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
-- `jn_clothes_lolita_christmas_dress`: Unlocked via `holiday_christmas_day` holiday event (Happy+ required) 
+- `jn_clothes_lolita_christmas_dress`: Unlocked via `holiday_christmas_day` holiday event (Happy+ required)
+- `jn_clothes_ruffle_neck_sweater`: Unlocked via `holiday_valentines_day` holiday event (Affectionate+ required)
 
 #### Hairstyles
 
@@ -268,6 +330,10 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_necklace_pink_scarf`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_necklace_sango_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_necklace_twirled_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
+
+#### Facewear
+
+- `jn_facewear_plasters`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
 
 </details>
 
@@ -322,7 +388,7 @@ Contact the author of the clothing pack to check if this is intentional.
 
 #### Cannot load outfit as one or more attributes are the wrong data type.
 
-One or more of the attributes in the outfit definition file have not been formatted correctly - ensure that `reference_name`, `display_name`, `hairstyle`, `eyewear`, `accessory`, `clothes`, `headgear`, `necklace` and their values are surrounded by quotation marks (`"`), and that `unlocked` is surrounded by quotation marks with a value of either `true` or `false`.
+One or more of the attributes in the outfit definition file have not been formatted correctly - ensure that `reference_name`, `display_name`, `hairstyle`, `eyewear`, `accessory`, `clothes`, `headgear`, `necklace`, `facewear`, `back` and their values are surrounded by quotation marks (`"`), and that `unlocked` is surrounded by quotation marks with a value of either `true` or `false`.
 
 #### Cannot load outfit as the reference name contains a reserved namespace.
 
