@@ -168,6 +168,22 @@ Possible events include:
 * _Game over_: Natsuki was doing so well in her game... until the player throws off her groove!
 * _Warm package_: Natsuki discovers that the classroom isn't the warmest place to be! 
 
+### Holidays
+[top](#All-features)
+
+Once the player has reached a HAPPY or higher affinity level with Natsuki, they may celebrate holidays with her! 
+
+Each holiday is only celebrated once per year.
+
+Please note that some holidays require higher affinity levels than others to access, and may be dependent on other conditions being met.
+
+Holidays include:
+- _New Year's Day_ (HAPPY+ required).
+- _Christmas Eve_ (HAPPY+ required).
+- _Christmas Day_ (HAPPY+ required).
+- _Valentine's Day_ (AFFECTIONATE+ required).
+- _Player's birthday_ (AFFECTIONATE+ required, and sharing of player's birthday with Natsuki.)
+
 ### Admissions
 [top](#All-features)
 
