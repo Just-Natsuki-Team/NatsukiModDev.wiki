@@ -109,6 +109,10 @@ Please log a support request through the _Issues_ on GitHub, clicking _New issue
 
 Please log a feature request through the _Issues_ on GitHub, clicking _New issue_, then selecting _Feature Request_. Please note we do not take suggestions from any other avenue of communication. Only **one** suggestion per request, please!
 
+### My game states that a problem has occurred/Natsuki is not at her desk.
+
+Please log a support request through the _Issues_ on GitHub, clicking _New issue_, then selecting _Support Request_. Be sure to provide your persistent and log files as an attachment.
+
 ***
 
 ## Mod content
@@ -149,11 +153,13 @@ Official submod support/tooling is something we are looking to introduce when ti
 
 You are however welcome to add your own custom clothing and outfits! Please see the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide-(Spoilers)).
 
-### I want to modify my installation. Can you help me if something goes wrong?
+### I want to modify/have already modified my installation. Can you help me if something goes wrong?
 
 In the interest of balancing the needs of the community in terms of support with our commitment to delivering new content and fixes, we unfortunately do not offer support for users modifying their installation.
 
 You are welcome to do so, but this is at your own risk: and please be aware that distributing tools/guides for cheating **will not be tolerated**.
+
+We retain the right to revoke our offer of support to users we deem to have cheated: you may be blacklisted from raising issues, including for new features and support requests/bug reports.
 
 ### How do I gift Natsuki new clothing/an outfit?
 
