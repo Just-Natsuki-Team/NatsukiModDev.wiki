@@ -39,6 +39,8 @@ The information contained in a clothing definition **must** include the followin
 
 **The clothing definition must be saved with a file name the same as the `reference_name`**; for example `blizzardsev_amazing_hairpin.json`.
 
+Definition files are loaded by JN under the `custom_wearables` directory in the `DDLC` folder.
+
 #### Example clothing definition JSON
 
 **blizzardsev_amazing_hairpin.json**:
@@ -64,7 +66,7 @@ Clothing assets must obey the following criteria:
 
 When creating mod assets, you should work on them in a folder outside of your JN installation.
 
-Clothing assets should be saved under `mod_assets/natsuki` in your creation folder, to be copied into the `mod_assets` folder of JN when ready to add.
+Clothing assets should be saved under `mod_assets/natsuki` in your creation folder, to be copied into the `game/mod_assets` folder of JN when ready to add.
 
 #### Current pose list
 - `sitting`: Natsuki's default pose.
@@ -84,7 +86,7 @@ Clothing assets should be saved under `mod_assets/natsuki` in your creation fold
 
 #### How do I arrange the sprites in the mod_assets folder?
 
-As before, all sprites are kept under the natsuki folder, but different wearables must be placed in based on their type as given in their definition (json) file.
+As before, all sprites are kept under the `game/mod_assets/natsuki` folder, but different wearables must be placed in based on their type as given in their definition (json) file.
 
 ##### Accessory
 - `mod_assets/natsuki/accessory/your_wearable_name/sitting.png`
