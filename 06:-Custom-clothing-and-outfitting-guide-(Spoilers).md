@@ -296,6 +296,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_clothes_trainer_cosplay`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_clothes_lolita_christmas_dress`: Unlocked via `holiday_christmas_day` holiday event (Happy+ required)
 - `jn_clothes_ruffle_neck_sweater`: Unlocked via `holiday_valentines_day` holiday event (Affectionate+ required)
+- `jn_clothes_heart_sweater` : Unlocked via `holiday_valentines_day` holiday event (Love required)
 
 #### Hairstyles
 
