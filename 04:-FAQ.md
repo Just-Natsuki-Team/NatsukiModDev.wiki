@@ -145,6 +145,8 @@ As a team we feel that it devalues the relationship between Natsuki and the play
 
 We also wish to avoid competition with players around comparing affinity values, as has been seen with similar mods. Enjoy your time with Natsuki - a relationship isn't a race!
 
+Remember - you can always ask Natsuki how she feels about you through the _Talk_ menu, and keep an eye out for visual clues. If she likes you, you'll know!
+
 ### I have security concerns about the mod. Can I view the source code?
 
 Yes! As an open-source project, we pride ourselves on transparency.
