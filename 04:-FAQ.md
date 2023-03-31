@@ -137,6 +137,14 @@ If Natsuki isn't talking anymore, and the chat frequency is **not** set to _Neve
 
 If you wish for Natsuki to keep talking, you may enable _Repeat Topics_ under the _Settings_ menu in-game: Natsuki will then talk about whatever comes to her mind.
 
+### Can I view my affinity/affection / Do you plan on adding a way to check affinity/affection?
+
+No, there is neither a way to check your affinity or any plans to introduce a means to do so.
+
+As a team we feel that it devalues the relationship between Natsuki and the player by tying actions to a solid number - furthermore, the log already offers reassurance that affinity gains/losses/cap changes are taking place. As with any other internal game data, it exists primarily for driving functionality: we wish to use it to _show, not tell_.
+
+We also wish to avoid competition with players around comparing affinity values, as has been seen with similar mods. Enjoy your time with Natsuki - a relationship isn't a race!
+
 ### I have security concerns about the mod. Can I view the source code?
 
 Yes! As an open-source project, we pride ourselves on transparency.
