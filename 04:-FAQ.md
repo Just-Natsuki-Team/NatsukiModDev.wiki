@@ -179,6 +179,9 @@ To dismiss this warning, delete all source code (`.rpy`) files and reinstall the
 
 **Please note that we do not offer technical support to those running modified installations of JN.**
 
+If you understand the risks associated with modifying your installation and wish to dismiss the source code warning, you may use the following snippet:
+`persistent._jn_scw = False`
+
 ### How do I gift Natsuki new clothing/an outfit?
 
 Please refer to the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide-(Spoilers)).
