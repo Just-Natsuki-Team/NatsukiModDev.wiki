@@ -171,6 +171,14 @@ You are welcome to do so, but this is at your own risk: and please be aware that
 
 We retain the right to revoke our offer of support to users we deem to have cheated: you may be blacklisted from raising issues, including for new features and support requests/bug reports.
 
+### Why is my game warning me about running source (.rpy) files?
+
+This warning is shown when the game detects uncompiled Ren'Py source code in your `game` folder: this generally happens when you are running source code instead of a true release, or if you have a modified installation.
+
+To dismiss this warning, delete all source code (`.rpy`) files and reinstall the mod using the files distributed in the latest release.
+
+**Please note that we do not offer technical support to those running modified installations of JN.**
+
 ### How do I gift Natsuki new clothing/an outfit?
 
 Please refer to the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide-(Spoilers)).
