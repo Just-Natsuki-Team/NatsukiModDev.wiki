@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://justnatsuki.club/img/logos/jn_1-0-0_logo.png" height="300"/>
+    <img src="https://justnatsuki.club/img/logos/jn_1-1-0_logo.png" height="300"/>
 </p>
 <br>
 
