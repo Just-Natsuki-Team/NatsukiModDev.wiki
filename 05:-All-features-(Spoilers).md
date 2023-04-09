@@ -180,6 +180,7 @@ Please note that some holidays require higher affinity levels than others to acc
 Holidays include:
 - _New Year's Day_ (HAPPY+ required).
 - _Valentine's Day_ (AFFECTIONATE+ required).
+- _Easter_ (HAPPY+ required).
 - _Player's birthday_ (AFFECTIONATE+ required, and sharing of player's birthday with Natsuki.)
 - _Christmas Eve_ (HAPPY+ required).
 - _Christmas Day_ (HAPPY+ required).
@@ -284,6 +285,7 @@ _The following poems are unlockable through gameplay:_
 <summary>Spoilers</summary> 
 
 - _Cakes and Candles_: Unlocked via `holiday_player_birthday` holiday event (AFFECTIONATE+ required)
+- _Sakura in Bloom_: Unlocked via `holiday_easter` holiday event (HAPPY+ required)
 - _Evergreen_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
 - _Gingerbread House_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
 
