@@ -229,6 +229,7 @@ _The following are the reference names of vanilla wearables unlocked by default:
 #### Hairstyles
 
 - `jn_hair_bedhead`
+- `jn_hair_braided_twintails`
 - `jn_hair_bun`
 - `jn_hair_down_long`
 - `jn_hair_down`
@@ -239,6 +240,7 @@ _The following are the reference names of vanilla wearables unlocked by default:
 - `jn_hair_ponytail`
 - `jn_hair_princess_braids`
 - `jn_hair_twin_buns`
+- `jn_hair_twintails_down`
 - `jn_hair_twintails_long`
 - `jn_hair_twintails`
 
@@ -288,6 +290,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 
 - `jn_clothes_autumn_off_shoulder_sweater`: Unlocked via `talk_favourite_season` topic (Happy+ required)
 - `jn_clothes_bee_off_shoulder_sweater`: Unlocked via `talk_favourite_season` topic (Happy+ required)
+- `jn_clothes_chocolate_plaid_dress`: Unlocked via `talk_chocolate_preference` topic (Affectionate+ required)
 - `jn_clothes_cosy_cardigan`: Unlocked via `event_warm_package` introduction 
 - `jn_clothes_creamsicle_off_shoulder_sweater`: Unlocked via `talk_favourite_season` topic (Happy+ required)
 - `jn_clothes_nightbloom_off_shoulder_sweater`: Unlocked via `talk_favourite_season` topic (Happy+ required)
@@ -297,6 +300,8 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_clothes_lolita_christmas_dress`: Unlocked via `holiday_christmas_day` holiday event (Happy+ required)
 - `jn_clothes_ruffle_neck_sweater`: Unlocked via `holiday_valentines_day` holiday event (Affectionate+ required)
 - `jn_clothes_heart_sweater`: Unlocked via `holiday_valentines_day` holiday event (Love required)
+- `jn_clothes_chick_dress`: Unlocked via `holiday_easter` holiday event (Happy+ required)
+- `jn_clothes_cherry_blossom_dress`: Unlocked via `holiday_easter` holiday event (Happy+ required)
 
 #### Hairstyles
 
@@ -306,6 +311,8 @@ _The following are the reference names of vanilla wearables unlocked by experien
 #### Accessories
 
 - `jn_accessory_double_white_hairbands`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
+- `jn_accessory_fried_egg_hairpin`: Unlocked via `holiday_easter` holiday event (Happy required)
+- `jn_accessory_cherry_blossom_hairpin`: Unlocked via `holiday_easter` holiday event (Happy required)
 
 #### Eyewear
 
@@ -321,6 +328,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_headgear_ahoge_curly`: Unlocked via `event_not_ready_yet` introduction event
 - `jn_headgear_ahoge_small`: Unlocked via `event_not_ready_yet` introduction event
 - `jn_headgear_ahoge_swoop`: Unlocked via `event_not_ready_yet` introduction event
+- `jn_headgear_chocolate_plaid_bow`: Unlocked via `talk_chocolate_preference` topic (Affectionate+ required)
 - `jn_headgear_teddy_hairpins`: Unlocked via `event_warm_package` introduction event
 - `jn_headgear_trainer_hat`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_headgear_santa_hat`: Unlocked via `holiday_christmas_eve` holiday event (Happy+ required)
@@ -330,9 +338,11 @@ _The following are the reference names of vanilla wearables unlocked by experien
 
 #### Necklaces
 
+- `jn_necklace_golden_necklace`: Unlocked via `talk_chocolate_preference` topic (Affectionate+ required)
 - `jn_necklace_pink_scarf`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_necklace_sango_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_necklace_twirled_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
+- `jn_necklace_bunny_necklace`: Unlocked via `holiday_easter` holiday event (Happy required)
 
 #### Facewear
 
