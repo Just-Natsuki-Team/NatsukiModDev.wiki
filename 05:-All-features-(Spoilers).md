@@ -314,6 +314,37 @@ Natsuki will guide the player through setting up the weather, using the OpenWeat
 
 Please note that this feature requires an internet connection to function.
 
+### Daily jokes
+[top](#All-features)
+
+If Natsuki is at HAPPY or higher affinity, she may randomly find a jokes book to share it's content with the player. From this point on Natsuki will bring up daily jokes, unless she is told to stop, which can also be reversed by telling her to start it again.
+
+The jokes function to tell her to stop/start telling jokes can be accessed via `Let's talk about... -> Jokes`.
+
+### Idles
+[top](#All-features)
+
+Natsuki will engage in a number of activities by herself if not interacted with for an extended period of time, if enabled in the Settings.
+
+_The following idles are available at NORMAL or higher affinity:_
+
+- `idle_daydreaming`
+
+_The following idles are unlockable through gameplay:_
+
+<details>
+<summary>Spoilers</summary> 
+
+- `idle_twitch_playing` (Requires having seen the `event_wintendo_twitch_battery_dead` or `event_wintendo_twitch_game_over` events)
+- `idle_reading_parfait_girls` (Requires having seen the `event_caught_reading_manga` event)
+- `idle_reading_renpy_for_dummies` (Requires having seen the `event_renpy_for_dummies` event)
+- `idle_reading_a_la_mode` (Requires having seen the `event_reading_a_la_mode` event)
+- `idle_reading_step_by_step` (Requires having seen the `event_step_by_step_manga` event)
+- `idle_poetry_attempts` (Requires having seen the `event_caught_writing_poetry` event)
+- `idle_naptime` (Requires AFFECTIONATE+)
+
+</details>
+
 ### Custom outfits
 [top](#All-features)
 
