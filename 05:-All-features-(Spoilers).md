@@ -256,6 +256,7 @@ Once the player has reached a HAPPY or higher affinity level with Natsuki, custo
 The unlock process for custom music is as follows: Natsuki will randomly spark a one-time-only conversation, where she finds a music player in her desk and explains how custom music works. Following this, the player may change the music at any time, assuming they remain at or above the HAPPY affinity level. Please note chat frequency must **not** be set to `Never` in order for this to take place.
 
 Custom music must be added to the `custom_music` folder in the main directory, and all tracks must be in one of the following formats to be found by Natsuki:
+
 * MP3 (.mp3, .MP3)
 * OGG (.ogg, .OGG)
 * WAV (.wav, .WAV)
@@ -268,6 +269,14 @@ Alongside any tracks the player added to the `custom_music` folder, the player m
 * **Default**: Resume playing the standard BGM.
 * **You pick!**: Natsuki will pick one of the player's music tracks at random.
 * **No music**: Natsuki will stop any music currently playing, leaving silence.
+
+#### Random music
+
+If custom music has been unlocked, players may also ask Natsuki to play music randomly!
+
+The options to ask Natsuki to start/stop playing random music can be accessed via `Talk -> Let's talk about -> Music`.
+
+Random music is only available if at least two music tracks exist in the custom music folder.
 
 ### Minigames
 
