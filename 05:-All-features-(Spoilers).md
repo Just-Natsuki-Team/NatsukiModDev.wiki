@@ -272,7 +272,7 @@ Alongside any tracks the player added to the `custom_music` folder, the player m
 
 #### Random music
 
-If custom music has been unlocked, players may also ask Natsuki to play music randomly!
+If custom music has been unlocked and Natsuki is at an AFFECTIONATE or higher affinity level, players may also ask Natsuki to play music randomly!
 
 The options to ask Natsuki to start/stop playing random music can be accessed via `Talk -> Let's talk about -> Music`.
 
