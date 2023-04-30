@@ -189,6 +189,7 @@ Holidays include:
 - _New Year's Day_ (HAPPY+ required).
 - _Valentine's Day_ (AFFECTIONATE+ required).
 - _Easter_ (HAPPY+ required).
+- _Natsuki's birthday_ (HAPPY+ required, `party_supplies.nats` in characters folder.)
 - _Player's birthday_ (AFFECTIONATE+ required, and sharing of player's birthday with Natsuki.)
 - _Christmas Eve_ (HAPPY+ required).
 - _Christmas Day_ (HAPPY+ required).
@@ -278,6 +279,8 @@ The options to ask Natsuki to start/stop playing random music can be accessed vi
 
 Random music is only available if at least two music tracks exist in the custom music folder.
 
+If random music has been enabled, the game will start with random music tracks upon loading instead of the default theme.
+
 ### Minigames
 
 [top](#All-features)
@@ -313,6 +316,7 @@ _The following poems are unlockable through gameplay:_
 - _Sakura in Bloom_: Unlocked via `holiday_easter` holiday event (HAPPY+ required)
 - _Evergreen_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
 - _Gingerbread House_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
+- _Flight_: Unlocked via `holiday_natsuki_birthday` holiday event (HAPPY+ required, `party_supplies.nats` in characters folder.)
 
 </details>
 
@@ -361,6 +365,7 @@ Idles are only active at NORMAL affinity or higher.
 _The following idles are unlocked by default:_
 
 - `idle_daydreaming`
+- `idle_whistling`
 
 _The following idles are unlockable through gameplay:_
 
@@ -374,6 +379,7 @@ _The following idles are unlockable through gameplay:_
 - `idle_reading_step_by_step` (Requires having seen the `event_step_by_step_manga` event)
 - `idle_poetry_attempts` (Requires having seen the `event_caught_writing_poetry` event)
 - `idle_naptime` (Requires AFFECTIONATE+)
+- `idle_vibing_headphones` (Requires HAPPY+ and custom music must be unlocked)
 
 </details>
 
