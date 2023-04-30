@@ -302,6 +302,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_clothes_heart_sweater`: Unlocked via `holiday_valentines_day` holiday event (Love required)
 - `jn_clothes_chick_dress`: Unlocked via `holiday_easter` holiday event (Happy+ required)
 - `jn_clothes_cherry_blossom_dress`: Unlocked via `holiday_easter` holiday event (Happy+ required)
+- `jn_clothes_pastel_goth_overalls`: Unlocked via `talk_fitting_clothing` topic (Affectionate+ required)
 
 #### Hairstyles
 
@@ -313,6 +314,8 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_accessory_double_white_hairbands`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
 - `jn_accessory_fried_egg_hairpin`: Unlocked via `holiday_easter` holiday event (Happy required)
 - `jn_accessory_cherry_blossom_hairpin`: Unlocked via `holiday_easter` holiday event (Happy required)
+- `jn_accessory_gold_star_hairpin`: Unlocked via `holiday_natsuki_birthday` holiday event (HAPPY+ required, `party_supplies.nats` in characters folder - 50/50 chance between pink/gold.)
+- `jn_accessory_pink_star_hairpin`: Unlocked via `holiday_natsuki_birthday` holiday event (HAPPY+ required, `party_supplies.nats` in characters folder - 50/50 chance between pink/gold.)
 
 #### Eyewear
 
@@ -335,6 +338,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_headgear_pompoms`: Unlocked via `holiday_christmas_day` holiday event (Happy+ required)
 - `jn_headgear_new_year_headband`: Unlocked via `holiday_new_years_day` holiday event (Happy+ required)
 - `jn_headgear_classic_party_hat`: Unlocked via `holiday_player_birthday` holiday event (Affectionate+ required)
+- `jn_headgear_spiked_headband`: Unlocked via `talk_fitting_clothing` topic (Affectionate+ required)
 
 #### Necklaces
 
@@ -343,10 +347,12 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_necklace_sango_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_necklace_twirled_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_necklace_bunny_necklace`: Unlocked via `holiday_easter` holiday event (Happy required)
+- `jn_necklace_spiked_choker`: Unlocked via `talk_fitting_clothing` topic (Affectionate+ required)
 
 #### Facewear
 
 - `jn_facewear_plasters`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
+- `jn_facewear_sprinkles`: Unlocked via `talk_fitting_clothing` topic (Affectionate+ required)
 
 </details>
 
