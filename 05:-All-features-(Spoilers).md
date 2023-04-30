@@ -91,6 +91,10 @@ Natsuki will only notify the player when she has something to talk if she feels 
 Natsuki will only notify the player about any activity she has noticed if she feels AFFECTIONATE or higher, with a random chance of occurrence.
 
 The activities recognized by Natsuki are as follows:
+
+<details>
+<summary>Spoilers</summary> 
+
 - `coding`: (Visual Studio, Notepad++, Atom, Brackets, Vim, Eclipse, GitHub Desktop, SourceTree)
 - `discord`: (Discord app)
 - `music_applications`: (Spotify, Groove, iTunes, Zune)
@@ -113,6 +117,8 @@ The activities recognized by Natsuki are as follows:
 - `just_yuri`: (JY app - no reaction; recorded only)
 - `forever_and_ever`: (FAE app - no reaction; recorded only)
 - `video_applications`: (VLC)
+
+</details>
 
 Some activities being detected may influence dialogue in topics where relevant.
 
@@ -161,6 +167,10 @@ Once the player has progressed past the introductory sequence, and has returned 
 Each event is a one-time sequence, and each event has specific unlock criteria that determine if it can be shown: much like topics. An event cannot be seen again if it has already been witnessed by the player.
 
 Possible events include:
+
+<details>
+<summary>Spoilers</summary> 
+
 * _Reading manga_: Natsuki reacts with surprise at being caught reading Parfait Girls.
 * _Writing a poem_: Natsuki reacts with surprise and fluster at being caught trying to write poems again.
 * _Relationship doubts_: Natsuki expresses her disbelief and frustration with the relationship, if she is unhappy.
@@ -173,7 +183,9 @@ Possible events include:
 * _Eyewear problems_: Natsuki finds her old glasses case! But do they still fit...?
 * _Out of juice_: Natsuki discovers why you should always save your game regularly...
 * _Game over_: Natsuki was doing so well in her game... until the player throws off her groove!
-* _Warm package_: Natsuki discovers that the classroom isn't the warmest place to be! 
+* _Warm package_: Natsuki discovers that the classroom isn't the warmest place to be!
+
+</details>
 
 ### Holidays
 
@@ -186,6 +198,10 @@ Each holiday is only celebrated once per year.
 Please note that some holidays require higher affinity levels than others to access, and may be dependent on other conditions being met.
 
 Holidays include:
+
+<details>
+<summary>Spoilers</summary> 
+
 - _New Year's Day_ (HAPPY+ required).
 - _Valentine's Day_ (AFFECTIONATE+ required).
 - _Easter_ (HAPPY+ required).
@@ -194,6 +210,8 @@ Holidays include:
 - _Christmas Eve_ (HAPPY+ required).
 - _Christmas Day_ (HAPPY+ required).
 - _New Year's Eve_ (HAPPY+ required).
+
+</details>
 
 ### Admissions
 
