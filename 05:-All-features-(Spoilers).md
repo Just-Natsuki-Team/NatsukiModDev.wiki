@@ -334,7 +334,7 @@ _The following poems are unlockable through gameplay:_
 - _Sakura in Bloom_: Unlocked via `holiday_easter` holiday event (HAPPY+ required)
 - _Evergreen_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
 - _Gingerbread House_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
-- _Flight_: Unlocked via `holiday_natsuki_birthday` holiday event (HAPPY+ required, `party_supplies.nats` in characters folder.)
+- _Flight_: Unlocked via `holiday_natsuki_birthday` holiday event (ENAMORED+ required, `party_supplies.nats` in characters folder.)
 
 </details>
 
