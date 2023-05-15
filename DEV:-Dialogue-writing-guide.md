@@ -187,6 +187,8 @@ Be sure to watch out for the following pitfalls when picking which spritecodes t
 - _Unconventional expressions_: 
     - If you can't see Natsuki ever pulling that face... then don't use it!
     - Remember, we want to keep things in the bounds of reality as much as we can, and wacky expressions make our work harder to take seriously.
+- _Affinity != Face!_:
+    - When writing dialogue for a particular affinity, don't let her affinity override the writing: just because Natsuki is in love with the player doesn't mean she's constantly blushing, showing hearts and throwing puppy-dog eyes!
 
 When using spritecodes, it's important to keep things in line with the dialogue, the _mood_ of the dialogue, and Natsuki's character: if she's happy, show her grinning! 
 
@@ -224,7 +226,8 @@ Now you have a cursive understanding of writing dialogue using the capabilities 
 
 #### Affinity
 
-Natsuki's interaction with the player changes based on how close she feels to them:  
+Natsuki's interaction with the player changes based on how close she feels to them:
+
 * _LOVE_: Natsuki finally loves the player! She still struggles to express her affection fully, but she can muster up the courage to tell the player she loves them when saying farewell, or when teasing. Natsuki is fully relaxed in the classroom, and always happy to see the player. She will happily share any thoughts she has, and always gives as good as she gets!
 * _ENAMORED_: Natsuki is growing very fond of the player! She's much more supportive of the player, and hints that she likes the player are very obvious - even if she still tries to cover them up. She is much more open about how much the player means to her, but will never straight up confess her feelings: that's for the player to do! Natsuki looks at peace, if a little nervous sometimes during her idle time.
 * _AFFECTIONATE_: Natsuki is in an obviously positive mood, and it's starting to become obvious that she is growing closer to the player! She is much more confident than in HAPPY or NORMAL, and ups her teasing considerably to reflect this. She may imply she likes the player, but is quick to cover this up, or react with fluster and deflection. Natsuki is beginning to crack some smiles during her idle time!
@@ -234,6 +237,8 @@ Natsuki's interaction with the player changes based on how close she feels to th
 * _DISTRESSED_: Natsuki's negative feelings are starting to manifest much more clearly: her conversations begin to point towards her mistreatment, and her lack of patience (and faith) is now telling.
 * _BROKEN_: Natsuki's feelings from DISTRESSED grow more amplified; she is almost incapable of voicing anything but anger, hurt and fear. Natsuki struggles to hold back tears during her idle time.
 * _RUINED_: Natsuki is at rock-bottom confidence and is incapable of mustering anything but contempt, frustration and fear. She is clearly hostile, and rebukes almost any attempt at conversation - often directing the conversation to point at the player's poor treatment of her. Natsuki visibly and frequently cries during her idle time.
+
+Remember, Natsuki's affinity when she is close to the player should compliment rather than totally overshadow her personality: she's still Natsuki, regardless of how much she admires the player!
 
 #### Personality traits
 
