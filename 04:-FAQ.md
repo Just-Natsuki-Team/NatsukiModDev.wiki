@@ -147,6 +147,10 @@ We also wish to avoid competition with players around comparing affinity values,
 
 Remember - you can always ask Natsuki how she feels about you through the _Talk_ menu, and keep an eye out for visual clues. If she likes you, you'll know!
 
+### My log says affinity is blocked. What do I do?
+
+Tell Natsuki how you feel!
+
 ### I have security concerns about the mod. Can I view the source code?
 
 Yes! As an open-source project, we pride ourselves on transparency.
@@ -162,6 +166,8 @@ Cheating includes actions/measures designed to bypass, defeat or eliminate inten
 Official submod support/tooling is something we are looking to introduce when time permits.
 
 You are however welcome to add your own custom clothing and outfits! Please see the [Custom clothing and outfitting guide](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/06:-Custom-clothing-and-outfitting-guide-(Spoilers)).
+
+You may wish to make your own changes to JN, however please note we don't offer support to users modifying their own installation - please see the terms of our [license](https://github.com/Just-Natsuki-Team/NatsukiModDev/blob/master/LICENSE.md) for details.
 
 ### I want to modify/have already modified my installation. Can you help me if something goes wrong?
 
