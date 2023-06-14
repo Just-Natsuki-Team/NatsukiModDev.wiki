@@ -311,6 +311,8 @@ The player and Natsuki can play the simple card game of Snap together, where eac
 
 Unlocking Snap requires the player has access to the _Admissions_ feature: Snap is unlocked after the player tells Natsuki they're feeling bored using the admissions menu.
 
+Once Snap has been unlocked, it can be accessed via `Talk -> Let's talk about -> Games`.
+
 Beating Natsuki consecutively will result in Natsuki increasing the effort she puts into the game in an attempt to beat the player; she will make less mistakes and react faster with each win in a streak.
 
 Attempting to cheat at Snap will anger Natsuki and incur a cheating strike. Upon exceeding three strikes, Natsuki will call an end to the game and refuse to play again until an apology is made.
