@@ -15,6 +15,7 @@ This section is for those interested in creating _new_ custom clothing for JN: i
 Clothing (also known as a `wearable`) is defined as any single item Natsuki can wear in one of her outfit slots.
 
 Any piece of custom clothing has two portions:
+
 - **Clothing definition**: A single `.json` file that describes the clothing so it can be registered and loaded in the game.
 - **Clothing assets**: `.png` files containing the graphics of the outfit. An outfit must have assets for every pose Natsuki has in the current version of the game.
 
@@ -69,18 +70,23 @@ When creating mod assets, you should work on them in a folder outside of your JN
 Clothing assets should be saved under `mod_assets/natsuki` in your creation folder, to be copied into the `game/mod_assets` folder of JN when ready to add.
 
 #### Current pose list
+
 - `sitting`: Natsuki's default pose.
 - `arms_crossed_body`: Natsuki has her arms crossed over her body, but behind her desk.
 - `arms_crossed_desk`: Natsuki has her arms crossed, and on top of the desk.
 - `fingers_on_desk`: Natsuki rests her fingers on the desk.
+- `finger_touching`: Natsuki presses her index fingers together behind her desk.
+- `pointy_finger`: Natsuki rests one arm across the table, confidently pointing to the air with her free hand.
+- `hand_on_chin`: Natsuki rests one arm across the table, supporting her chin with her free hand.
 
 #### What sprites do I need for a specific wearable?
+
 - _Accessory_: A single sprite is required.
 - _Back_: A single sprite is required.
-- _Clothes_: Clothing is now split into two sets: clothing, and sleeves. Both sets must have a sprite for each pose, meaning eight sprites are required.
+- _Clothes_: Clothing is now split into two sets: clothing, and sleeves. Both sets must have a sprite for each pose to account for differences that may result from Natsuki's arm positions (I.E crumpled/folded fabric).
 - _Eyewear_: A single sprite is required.
 - _Facewear_: A single sprite is required.
-- _Hair_: Two sprites are required, for both the front and back portions of Natsuki’s hair.
+- _Hair_: Two sprites are required, for both the front and back portions of Natsuki's hair.
 - _Headgear_: A single sprite is required.
 - _Necklace_: A single sprite is required.
 
@@ -89,35 +95,50 @@ Clothing assets should be saved under `mod_assets/natsuki` in your creation fold
 As before, all sprites are kept under the `game/mod_assets/natsuki` folder, but different wearables must be placed in based on their type as given in their definition (json) file.
 
 ##### Accessory
+
 - `mod_assets/natsuki/accessory/your_wearable_name/sitting.png`
 
 ##### Back
+
 - `mod_assets/natsuki/back/your_wearable_name/sitting.png`
 
 ##### Clothes 
+
 - `mod_assets/natsuki/clothes/your_wearable_name/sitting.png`
 - `mod_assets/natsuki/clothes/your_wearable_name/arms_crossed_body.png`
 - `mod_assets/natsuki/clothes/your_wearable_name/arms_crossed_desk.png`
 - `mod_assets/natsuki/clothes/your_wearable_name/fingers_on_desk.png`
+- `mod_assets/natsuki/clothes/your_wearable_name/finger_touching.png`
+- `mod_assets/natsuki/clothes/your_wearable_name/pointy_finger.png`
+- `mod_assets/natsuki/clothes/your_wearable_name/hand_on_chin.png`
+
 - `mod_assets/natsuki/sleeves/your_wearable_name/sitting.png`
 - `mod_assets/natsuki/sleeves/your_wearable_name/arms_crossed_body.png`
 - `mod_assets/natsuki/sleeves/your_wearable_name/arms_crossed_desk.png`
 - `mod_assets/natsuki/sleeves/your_wearable_name/fingers_on_desk.png`
+- `mod_assets/natsuki/sleeves/your_wearable_name/finger_touching.png`
+- `mod_assets/natsuki/sleeves/your_wearable_name/pointy_finger.png`
+- `mod_assets/natsuki/sleeves/your_wearable_name/hand_on_chin.png`
 
 ##### Eyewear
+
 - `mod_assets/natsuki/back/your_wearable_name/sitting.png`
 
 ##### Facewear
+
 - `mod_assets/natsuki/facewear/your_wearable_name/sitting.png`
 
 ##### Hair
+
 - `mod_assets/natsuki/hair/your_wearable_name/sitting/bangs.png`
 - `mod_assets/natsuki/hair/your_wearable_name/sitting/back.png`
 
 ##### Headgear
+
 - `mod_assets/natsuki/headgear/your_wearable_name/sitting.png`
 
 ##### Necklace
+
 - `mod_assets/natsuki/necklace/your_wearable_name/sitting.png`
 
 #### Example asset list/structure
@@ -184,11 +205,11 @@ The information contained in a clothing definition **must** include the followin
 The following are **optional**:
 
 - `eyewear`: The `reference_name` of an item Natsuki wears over her eyes, like glasses.
-- `accessory`: The `reference_name` of an item Natsuki wears over her hair, like a pin, or ribbons.
+- `accessory`: The `reference_name` of an item Natsuki wears over her hair, like a hairpin or ribbons.
 - `headgear`: The `reference_name` of an item Natsuki wears on top of her head, like a beanie hat.
-- `necklace`: The `reference_name` of an item Natsuki wears around her neck, like a locket.
+- `necklace`: The `reference_name` of an item Natsuki wears around her neck, like a locket, choker or scarf.
 - `facewear`: The `reference_name` of an item Natsuki wears on her face, like stickers.
-- `back`: The `reference_name` of an item Natsuki wears on her back, like a cape.
+- `back`: The `reference_name` of an item Natsuki wears on her back completely behind her body, like a cape or cloak.
 
 **Note that vanilla JN wearables cannot be unlocked through custom outfits.**
 
@@ -229,7 +250,6 @@ _The following are the reference names of vanilla wearables unlocked by default:
 #### Hairstyles
 
 - `jn_hair_bedhead`
-- `jn_hair_braided_twintails`
 - `jn_hair_bun`
 - `jn_hair_down_long`
 - `jn_hair_down`
@@ -240,6 +260,7 @@ _The following are the reference names of vanilla wearables unlocked by default:
 - `jn_hair_ponytail`
 - `jn_hair_princess_braids`
 - `jn_hair_twin_buns`
+- `jn_hair_twintails_braided`
 - `jn_hair_twintails_down`
 - `jn_hair_twintails_long`
 - `jn_hair_twintails`
@@ -303,11 +324,14 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_clothes_chick_dress`: Unlocked via `holiday_easter` holiday event (Happy+ required)
 - `jn_clothes_cherry_blossom_dress`: Unlocked via `holiday_easter` holiday event (Happy+ required)
 - `jn_clothes_pastel_goth_overalls`: Unlocked via `talk_fitting_clothing` topic (Affectionate+ required)
+- `jn_clothes_office_blazer`: Unlocked via `talk_work_experience` topic (Enamored+)
+- `jn_clothes_magical_girl`: Unlocked via `holiday_halloween` holiday event (Happy+)
 
 #### Hairstyles
 
 - `jn_hair_super_messy`: Unlocked via `event_not_ready_yet` introduction event
 - `jn_hair_twintails_white_ribbons`: Unlocked via `talk_skateboarding` topic (Affectionate+ required)
+- `jn_hair_wavy`: Unlocked via `talk_work_experience` topic (Enamored+)
 
 #### Accessories
 
@@ -316,6 +340,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_accessory_cherry_blossom_hairpin`: Unlocked via `holiday_easter` holiday event (Happy required)
 - `jn_accessory_gold_star_hairpin`: Unlocked via `holiday_natsuki_birthday` holiday event (HAPPY+ required, `party_supplies.nats` in characters folder - 50/50 chance between pink/gold.)
 - `jn_accessory_pink_star_hairpin`: Unlocked via `holiday_natsuki_birthday` holiday event (HAPPY+ required, `party_supplies.nats` in characters folder - 50/50 chance between pink/gold.)
+- `jn_accessory_hairband_stars`: Unlocked via `holiday_halloween` holiday event (Happy+)
 
 #### Eyewear
 
@@ -339,6 +364,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_headgear_new_year_headband`: Unlocked via `holiday_new_years_day` holiday event (Happy+ required)
 - `jn_headgear_classic_party_hat`: Unlocked via `holiday_player_birthday` holiday event (Affectionate+ required)
 - `jn_headgear_spiked_headband`: Unlocked via `talk_fitting_clothing` topic (Affectionate+ required)
+- `jn_headgear_hairtie`: Unlocked via `holiday_halloween` holiday event (Happy+)
 
 #### Necklaces
 
@@ -348,6 +374,7 @@ _The following are the reference names of vanilla wearables unlocked by experien
 - `jn_necklace_twirled_choker`: Unlocked via `talk_are_you_into_cosplay` topic (Affectionate+ required)
 - `jn_necklace_bunny_necklace`: Unlocked via `holiday_easter` holiday event (Happy required)
 - `jn_necklace_spiked_choker`: Unlocked via `talk_fitting_clothing` topic (Affectionate+ required)
+- `jn_necklace_formal_necktie`: Unlocked via `talk_work_experience` topic (Enamored+)
 
 #### Facewear
 
@@ -394,9 +421,9 @@ The value for `reference_name` in the clothing definition file contains a reserv
 
 The value for `reference_name` in the clothing definition file contains a restricted character: ensure that the value for the reference name contains no spaces, with words separated by underscores (`_`), and contains no other special characters.
 
-#### Cannot load wearable as one or more sprites are missing.
+#### Cannot load wearable as one or more sprites are missing: does this item support X.X? / Cannot load wearable as one or more sprites are missing.
 
-One or more asset files required for the clothing are missing: ensure that the clothing pack is up to date, with all assets copied to the correct locations.
+One or more asset files required for the clothing are missing: ensure that the clothing pack is up to date, supports the current version of JN, and with all assets copied to the correct locations.
 
 #### The outfit loaded, but isn't appearing in the game.
 
@@ -428,7 +455,8 @@ One or more of the clothing items specified as a part of this outfit do not matc
 #### The outfit loaded, but the log says it was locked.
 
 The outfit contains one or more pieces of clothing that have not been unlocked yet. 
-This is intentional, and serves to ensure outfits cannot be used to bypass unlock criteria for clothing items.
+
+This is intentional, and serves to ensure outfits cannot be used to bypass unlock criteria for clothing items (cheating).
 
 #### Natsuki says she can't delete an outfit after I ask her to remove one.
 
