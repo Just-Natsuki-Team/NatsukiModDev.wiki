@@ -40,23 +40,26 @@ The affinity levels are as follows, from highest to lowest:
 #### Ways to gain/lose affinity
 
 Affinity is gained through the following actions (not an exhaustive list):
+
 * Talking to Natsuki
 * Frequent visits; absences of less than a week between visits
 * Responding positively when given the chance in conversations to Natsuki
 * Assigning positive nicknames to Natsuki
 * Complimenting Natsuki
 * Apologizing to Natsuki when an offense has been committed
-* Playing minigames - such as Snap - with Natsuki
+* Playing minigames - such as Snap or Blackjack - with Natsuki
 * Giving gifts (new clothing and/or outfits) to Natsuki
 * Listening to Natsuki's daily jokes
 
 Affinity is lost through the following actions (not an exhaustive list):
-* Infrequent visits; long gaps (of two weeks or more) between visits
-* Responding negatively, or rudely when given the chance in conversations to Natsuki
+
+* Infrequent visits; long gaps (of two weeks or more) between visits without letting Natsuki know in advance, or returning later than Natsuki expects if given advance
+* Responding negatively or rudely when given the chance in conversations to Natsuki
 * Assigning insulting or profanity-laden nicknames to Natsuki
 * Choosing to have Natsuki call the player by insulting or profanity-laden names (including during the introduction)
 * Refusing to apologize directly to Natsuki when an offense has been committed
 * Closing the game without saying Goodbye
+* Cheating in minigames
 
 #### Additional notes
 
@@ -117,6 +120,8 @@ The activities recognized by Natsuki are as follows:
 - `just_yuri`: (JY app - no reaction; recorded only)
 - `forever_and_ever`: (FAE app - no reaction; recorded only)
 - `video_applications`: (VLC)
+- `e_commerce`: (Amazon, eBay)
+- `recording_software`: (OBS, Bandicam, FRAPS, XSplit Broadcaster, Lightstream Studio)
 
 </details>
 
@@ -133,6 +138,7 @@ The introductory sequence is the first interaction the player will have with Nat
 Contrary to any other point in the game, the player may force quit at any point during the introduction sequence without negative repercussions.
 
 The introductory sequence has the following phases:
+
 1. New game/restoration; the player restores Natsuki from deletion.
 2. First meeting; Natsuki first interacts with the player, learning the player's name.
 3. Collecting thoughts; Natsuki comes to realize her current position, with support from the player.
@@ -148,6 +154,7 @@ Once the introduction is complete, the music fades in, the glitchy sky fades awa
 The player may talk to Natsuki about any number of topics. The player can either directly ask Natsuki about something via `Talk -> Let's talk about...` , ask Natsuki to go over something she has already discussed via `Talk -> Tell me again about...` , or wait for Natsuki to bring up something herself (if she hasn't run out of things to say).
 
 Topics are unlocked based on any combination of the following (not an exhaustive list):
+
 * Affinity, or how much Natsuki likes the player
 * Total time spent with Natsuki
 * Total individual visits to see Natsuki
@@ -171,19 +178,22 @@ Possible events include:
 <details>
 <summary>Spoilers</summary> 
 
-* _Reading manga_: Natsuki reacts with surprise at being caught reading Parfait Girls.
-* _Writing a poem_: Natsuki reacts with surprise and fluster at being caught trying to write poems again.
-* _Relationship doubts_: Natsuki expresses her disbelief and frustration with the relationship, if she is unhappy.
-* _Fiddling with the code_: Natsuki reacts with surprise after being caught trying to mess with game code.
-* _Not a morning person_: Natsuki struggles to rise in response to the player's arrival, and is caught with messy hair. Unlocks Ahoges as an outfit option, under `Headgear`.
-* _RenPy for dummies_: Natsuki struggles to understand Ren'Py code, even with the help of a new guidebook.
-* _A la mode_: Natsuki dives into a new manga that appeals to her inner fashion-queen. Manga artwork by AlmayArt.
-* _Staying hydrated_: Natsuki enjoys a nice, cool and relaxing strawberry milkshake... until the player arrives, anyway!
-* _Step by step_: Natsuki fawns over the latest addition to her manga repertoire: even if it is about self-help! Manga artwork by TheShunBun @ https://twitter.com/TheShunBun
-* _Eyewear problems_: Natsuki finds her old glasses case! But do they still fit...?
-* _Out of juice_: Natsuki discovers why you should always save your game regularly...
-* _Game over_: Natsuki was doing so well in her game... until the player throws off her groove!
-* _Warm package_: Natsuki discovers that the classroom isn't the warmest place to be!
+* _Reading manga_: (NORMAL+ required, 2 or more days playtime) Natsuki reacts with surprise at being caught reading Parfait Girls.
+* _Writing a poem_: (AFFECTIONATE+ required, 7 or more days playtime) Natsuki reacts with surprise and fluster at being caught trying to write poems again.
+* _Relationship doubts_: (DISTRESSED- required, 5 or more days playtime) Natsuki expresses her disbelief and frustration with the relationship, if she is unhappy.
+* _Fiddling with the code_ (NORMAL+ required, 3 or more days playtime): Natsuki reacts with surprise after being caught trying to mess with game code.
+* _Not a morning person_: (HAPPY+ required, must be morning) Natsuki struggles to rise in response to the player's arrival, and is caught with messy hair. Unlocks Ahoges as an outfit option, under `Headgear`.
+* _RenPy for dummies_: (NORMAL+ required, 5 or more days playtime) Natsuki struggles to understand Ren'Py code, even with the help of a new guidebook.
+* _A la mode_: (HAPPY+ required, 5 or more days playtime) Natsuki dives into a new manga that appeals to her inner fashion-queen. Manga artwork by AlmayArt.
+* _Staying hydrated_: (HAPPY+ required, 5 or more days playtime) Natsuki enjoys a nice, cool and relaxing strawberry milkshake... until the player arrives, anyway!
+* _Step by step_: (AFFECTIONATE+ required, 14 or more days playtime) Natsuki fawns over the latest addition to her manga repertoire: even if it is about self-help! Manga artwork by TheShunBun @ https://twitter.com/TheShunBun
+* _Eyewear problems_: (HAPPY+ required, custom outfits unlocked) Natsuki finds her old glasses case! But do they still fit...?
+* _Out of juice_: (AFFECTIONATE+ required, 7 days or more playtime) Natsuki discovers why you should always save your game regularly...
+* _Game over_: (AFFECTIONATE+ required, 14 days or more playtime) Natsuki was doing so well in her game... until the player throws off her groove!
+* _Warm package_: (AFFECTIONATE+ required, 7 days or more playtime, custom outfits unlocked) Natsuki discovers that the classroom isn't the warmest place to be!
+* _Sanjo_: (AFFECTIONATE+ required, 7 days or more playtime) Natsuki discovers a (slightly prickly) friend!
+* _House of cards_: (AFFECTIONATE+ required, Snap unlocked) Natsuki tries building a house of cards! What could go wrong?
+* _Blackjack!_: (AFFECTIONATE+ required, Snap unlocked) Natsuki finally discovers a new card game she only needs one other player for, and you're going to hear all about it!
 
 </details>
 
@@ -207,6 +217,7 @@ Holidays include:
 - _Easter_ (HAPPY+ required).
 - _Natsuki's birthday_ (HAPPY+ required, `party_supplies.nats` in characters folder.)
 - _Player's birthday_ (AFFECTIONATE+ required, and sharing of player's birthday with Natsuki.)
+- _Halloween_ (HAPPY+ required).
 - _Christmas Eve_ (HAPPY+ required).
 - _Christmas Day_ (HAPPY+ required).
 - _New Year's Eve_ (HAPPY+ required).
@@ -250,6 +261,7 @@ If the player has upset Natsuki and chooses not to apologize, or apologize indir
 Once the player has reached an ENAMORED or higher affinity level with Natsuki, nicknames are unlocked for Natsuki: the topic to give Natsuki a nickname can be accessed via `Talk -> Let's talk about -> Natsuki -> Can I give you a nickname?`, and this allows the player to give Natsuki a nickname that will be used in menus and dialogue.
 
 Nicknames are checked to ensure they:
+
 * Are not a profanity, or contain a profanity
 * Are not insults, or a jab at Natsuki's issues/personality traits
 
@@ -260,6 +272,7 @@ Nicknames that break these constraints incur a bad nickname strike - these are *
 Once the player has reached an ENAMORED or higher affinity level with Natsuki, nicknames are unlocked for the player: the topic to ask Natsuki to call the player a nickname can be accessed via `Talk -> Let's talk about -> You -> Can you call me something else?`, and this allows the player to have Natsuki call them a nickname that will be used in menus and dialogue.
 
 Nicknames are checked to ensure they:
+
 * Are not a profanity, or contain a profanity
 * Are not insults, or self-deprecating
 * Are not names that carry an unpleasant connection to Natsuki, or her past
@@ -285,9 +298,20 @@ Custom music must be added to the `custom_music` folder in the main directory, a
 If the folder did not already exist, Natsuki will create it automatically. If the player's `Music` setting is currently at zero, Natsuki will inform them of this before proceeding.
 
 Alongside any tracks the player added to the `custom_music` folder, the player may also choose from the following:
+
 * **Default**: Resume playing the standard BGM.
 * **You pick!**: Natsuki will pick one of the player's music tracks at random.
 * **No music**: Natsuki will stop any music currently playing, leaving silence.
+* **Space Classroom**: The standard space classroom BGM from Act 3 of DDLC.
+
+The following tracks may be unlocked through gameplay:
+
+<details>
+<summary>Spoilers</summary> 
+
+- _Vacation!_: After seeing and completing at least one event or holiday.
+
+</details>
 
 #### Random music
 
@@ -317,6 +341,20 @@ Beating Natsuki consecutively will result in Natsuki increasing the effort she p
 
 Attempting to cheat at Snap will anger Natsuki and incur a cheating strike. Upon exceeding three strikes, Natsuki will call an end to the game and refuse to play again until an apology is made.
 
+#### Blackjack
+
+The player and Natsuki can play the more advanced card game of Blackjack together, where both players must get a hand with a total sum of 21 without going bust.
+
+Blackjack is unlocked after experiencing the Blackjack intro event, which itself is seen randomly when loading the game after reaching at least AFFECTIONATE or higher and having already unlocked Snap.
+
+Once Blackjack has been unlocked, it can be accessed via `Talk -> Let's talk about -> Games`.
+
+Blackjack games will repeat endlessly until the player decides to stop: no penalty is given for stopping a game early unless the player has already committed to a move, which is considered a loss (giving up).
+
+Blackjack features no wagers or bets - instead, Natsuki keeps a permanent record of the scores on her notepad, as well as a mental note of any winning streaks by either the player or herself.
+
+It is possible to toggle whether a sum of each hand is shown (minus Natsuki's first card) using the `Hand total` option under _Blackjack_ on the settings menu.
+
 ### Poems
 
 [top](#All-features)
@@ -337,6 +375,8 @@ _The following poems are unlockable through gameplay:_
 - _Evergreen_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
 - _Gingerbread House_: Unlocked via `holiday_christmas_day` holiday event (HAPPY+ required)
 - _Flight_: Unlocked via `holiday_natsuki_birthday` holiday event (ENAMORED+ required, `party_supplies.nats` in characters folder.)
+- _Sakura in Bloom_: Unlocked via `holiday_easter` holiday event (HAPPY+ required)
+- _Hallow's End_: Unlocked via `holiday_halloween` holiday event (LOVE+ required)
 
 </details>
 
@@ -370,9 +410,93 @@ Please note that this feature requires an internet connection to function.
 
 If Natsuki is at HAPPY or higher affinity, she will discover her homeroom's old joke book - and she's more than willing to share some top quality humor: unlocking the daily jokes feature!
 
-Once unlocked, Natsuki will bring up a joke once every twenty four hours, unless asked not to do so. Please note that Natsuki will only bring these up of her own accord: she _cannot_ be asked to do so manually.
+Once unlocked, Natsuki will bring up a new joke once every twenty four hours, unless asked not to do so.
 
-Requests for Natsuki to start/stop telling daily jokes can be accessed via via `Let's talk about... -> Jokes`.
+In addition, Natsuki may also be asked to tell the player a previously seen joke. However, she will not tell the player any new jokes on demand.
+
+Requests for Natsuki to start/stop telling daily jokes or to recall an old joke can be accessed via via `Let's talk about... -> Jokes`.
+
+_The following jokes are unlockable through gameplay:_
+
+<details>
+<summary>Spoilers</summary>
+
+- _Action_
+- _Anime_
+- _Atomic theory_
+- _Author pulled over_
+- _Bakers_
+- _Baking and baseball_
+- _Ball sports_
+- _Barista_
+- _Basic chemistry_
+- _Befriending sharks_
+- _Burned tongues_
+- _Cannery_
+- _Cinderella_
+- _Clock and the watch_
+- _Con-crete_
+- _Cover story_
+- _Cows and stairs_
+- _Cults_
+- _Cute chicks_
+- _Developers_
+- _Dishwashing_
+- _Dog walkers_
+- _Eating clocks_
+- _Eight-legged cat_
+- _Entomology_
+- _Escape artist_
+- _Ex-press_
+- _Fish eyesight_
+- _Fishermen video calls_
+- _Guitarist_
+- _Horse hairstyles_
+- _Hot air_
+- _Keymakers_
+- _Lighthouse keeper_
+- _Logging out_
+- _Lumberjacks_
+- _Measuring snakes_
+- _Meeting walls_
+- _Mountain climbers_
+- _Movie theater_
+- _Multiple choice_
+- _Nailed it_
+- _Neutrons_
+- _No bell_
+- _Ocean greetings_
+- _Out of control_
+- _Packaging_
+- _Pencils_
+- _Pirate hygiene_
+- _Pizza_
+- _Plans_
+- _Psychic meals_
+- _Rabbit lottery_
+- _Ravioli_
+- _Scarecrows_
+- _School_
+- _Shark literature_
+- _Shaving as a skater_
+- _Shoemakers_
+- _Skeletal communication_
+- _Skeletal music_
+- _Snake mathematics_
+- _Sound tracks_
+- _Spices_
+- _Tallest building_
+- _Tentacles_
+- _The drill_
+- _Tiger's stripes_
+- _Tofu_
+- _Tractor-trailer_
+- _Tube cuisine_
+- _Typists_
+- _Upsetting a cat_
+- _Vegetarian moods_
+
+</details>
 
 ### Idles
 
@@ -400,6 +524,9 @@ _The following idles are unlockable through gameplay:_
 - `idle_poetry_attempts` (Requires having seen the `event_caught_writing_poetry` event)
 - `idle_naptime` (Requires AFFECTIONATE+)
 - `idle_vibing_headphones` (Requires HAPPY+ and custom music must be unlocked)
+- `idle_laptop`: (Requires HAPPY+)
+- `idle_math_attempts`: (Requires NORMAL+ and having seen the `talk_favorite_subject` topic at least once)
+- `idle_plantcare`: (Requires AFFECTIONATE+ and having seen the `event_sanjo` event)
 
 </details>
 
@@ -412,6 +539,7 @@ If Natsuki is at HAPPY or higher affinity, she may randomly bring up the prospec
 The custom outfits functions can be accessed via `Talk -> About your outfit...`.
 
 The following options exist:
+
 - _Can you wear a new outfit?_: Allows the player to ask Natsuki to wear a specific outfit, or a random one.
 - _Can I suggest a new outfit?_: Allows the player to design and save an outfit for Natsuki to wear.
 - _Can I remove an outfit I suggested?_: Allows the player to have a custom outfit removed.
@@ -441,5 +569,3 @@ To give Natsuki headpats, move your mouse in steady circles/motions over Natsuki
 If your mouse is in the correct general area for headpats, it will change to a special graphic to indicate this.
 
 A total headpat count is displayed when in the headpat view.
-
-**Please note that headpats have only been designed to work in the game's native 1280x720 resolution. Headpats in full-screen mode currently do not work - this is a known issue.**
