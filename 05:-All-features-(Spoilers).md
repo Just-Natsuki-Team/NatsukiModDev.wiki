@@ -453,6 +453,7 @@ _The following jokes are unlockable through gameplay:_
 - _Guitarist_
 - _Horse hairstyles_
 - _Hot air_
+- _Instant coffee_
 - _Keymakers_
 - _Lighthouse keeper_
 - _Logging out_
