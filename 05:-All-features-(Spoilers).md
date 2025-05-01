@@ -215,8 +215,8 @@ Holidays include:
 - _New Year's Day_ (HAPPY+ required).
 - _Valentine's Day_ (AFFECTIONATE+ required).
 - _Easter_ (HAPPY+ required).
-- _Natsuki's birthday_ (HAPPY+ required, `party_supplies.nats` in characters folder.)
-- _Player's birthday_ (AFFECTIONATE+ required, and sharing of player's birthday with Natsuki.)
+- _Natsuki's birthday_ (HAPPY+ required, `party_supplies.nats` in characters folder, May 1st).
+- _Player's birthday_ (AFFECTIONATE+ required, and sharing of player's birthday with Natsuki).
 - _Halloween_ (HAPPY+ required).
 - _Christmas Eve_ (HAPPY+ required).
 - _Christmas Day_ (HAPPY+ required).
